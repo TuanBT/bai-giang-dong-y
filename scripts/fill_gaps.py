@@ -11,7 +11,7 @@ import tempfile
 import mlx_whisper
 
 import whisper_transcribe as engine  # dùng chung mô hình và gợi ý thuật ngữ
-from transcript import HALLUCINATION, ROOT, caption_tokens, load_videos
+from transcript import HALLUCINATION, ROOT, caption_tokens, load_all_videos
 
 MIN_GAP = 14     # giây không có phụ đề thì coi là nghi bị sót
 MIN_WORDS = 6    # ít hơn thường chỉ là tiếng đệm
@@ -39,9 +39,10 @@ def gaps(video):
 def main():
     out_path = ROOT / "data" / "whisper" / "gaps.json"
     done = json.loads(out_path.read_text()) if out_path.exists() else {}
-    for video in load_videos():
+    for video in load_all_videos():
         if video["nguon_loi"] != "youtube" or video["id"] in done:
             continue
+        engine.use_prompt(video["bo"])
         words = []
         for start, end in gaps(video):
             with tempfile.NamedTemporaryFile(suffix=".wav") as clip:
@@ -65,7 +66,7 @@ def main():
                 found = []
             if len(found) >= MIN_WORDS:
                 words += found
-            print(f"bài {video['so']} {int(start)}-{int(end)}s: {len(found)} từ |",
+            print(f"{video['bo']} bài {video['so']} {int(start)}-{int(end)}s: {len(found)} từ |",
                   " ".join(w for _, w in found)[:160], flush=True)
         done[video["id"]] = words
         out_path.write_text(json.dumps(done, ensure_ascii=False, separators=(",", ":")))

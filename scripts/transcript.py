@@ -8,15 +8,27 @@ ROOT = Path(__file__).resolve().parent.parent
 SENTENCE_END = re.compile(r"[.?!…][\"”')\]]*$")
 NOISE = re.compile(r"\[[^\]]*\]|>>")
 # Câu Whisper hay tự bịa ra khi gặp đoạn nhạc hoặc im lặng.
-HALLUCINATION = re.compile(r"(?i)subscribe cho kênh|đăng ký kênh|video hấp dẫn|^Bài giảng Đông y")
+HALLUCINATION = re.compile(
+    r"(?i)subscribe cho kênh|đăng ký kênh|video hấp dẫn|^\s*Bài giảng Đông y|Đông y về (?:Hoàng Đế|Thần Nông)")
 
 MIN_WORDS = 55   # đủ dài thì ngắt ở cuối câu
 MAX_WORDS = 130  # quá dài thì ngắt dù chưa hết câu
 PAUSE = 2.5      # khoảng lặng (giây) được coi là chỗ chuyển ý
 
 
-def load_videos():
-    return json.loads((ROOT / "data" / "videos.json").read_text())
+def load_courses():
+    """Các bộ giảng, khai báo trong data/courses.json."""
+    return json.loads((ROOT / "data" / "courses.json").read_text())
+
+
+def load_videos(course="noi-kinh"):
+    entry = next(c for c in load_courses() if c["id"] == course)
+    return json.loads((ROOT / "data" / entry["tep_video"]).read_text())
+
+
+def load_all_videos():
+    """Video của mọi bộ, mỗi video thêm trường "bo"."""
+    return [{**v, "bo": c["id"]} for c in load_courses() for v in load_videos(c["id"])]
 
 
 def load_corrections():

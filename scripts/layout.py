@@ -3,12 +3,23 @@ import html
 import json
 import unicodedata
 
-from transcript import ROOT
+from transcript import ROOT, load_courses
 
-DOCS = ROOT / "docs"
+SITE = ROOT / "docs"            # gốc của trang web: trang chủ, assets, các bộ giảng
+DOCS = SITE / "noi-kinh"        # bộ có phần biên soạn (build.py, synthesis.py ghi vào đây)
 CHANNEL_URL = "https://www.youtube.com/@Coyky"
-SITE_NAME = "Hoàng Đế Nội Kinh"
-SITE_SUB = "Bài giảng của thầy Ni Hải Hạ"
+SITE_NAME = "Chép lời bài giảng Đông y"
+SITE_SUB = "Bài giảng Đông y từ kênh Cổ Y Ký, chép thành chữ có mốc thời gian, kèm video và tìm kiếm."
+SITE_SEAL = "古醫"
+_MENU_FULL = (("start", "index.html", "Bắt đầu"), ("topics", "chuyen-de.html", "Chuyên đề"),
+              ("lessons", "bai-giang.html", "Bài giảng"), ("lookup", "tra-cuu.html", "Tra cứu"))
+_MENU_BASIC = (("lessons", "index.html", "Các tập"), ("lookup", "tra-cuu.html", "Tra cứu"))
+# Các bộ giảng: khai báo trong data/courses.json, mỗi bộ ở một thư mục con của docs/.
+COURSES = {
+    c["id"]: {**c, "thu_muc": c["id"] + "/", "menu": _MENU_FULL if c["bien_soan"] else _MENU_BASIC}
+    for c in load_courses()
+}
+NOI_KINH = COURSES["noi-kinh"]
 DISCLAIMER = (
     "Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, "
     "không thay thế việc khám và chữa bệnh."
@@ -49,18 +60,27 @@ def write(path, content):
     path.write_text(content)
 
 
-def page(title, body, depth=0, active="", scripts=()):
-    base = "../" * depth
-    nav = "".join(
-        f'<a href="{base}{href}"{" aria-current=page" if key == active else ""}>{label}</a>'
-        for key, href, label in (
-            ("start", "index.html", "Bắt đầu"),
-            ("topics", "chuyen-de.html", "Chuyên đề"),
-            ("lessons", "bai-giang.html", "Bài giảng"),
-            ("lookup", "tra-cuu.html", "Tra cứu"),
+def page(title, body, depth=0, active="", scripts=(), course="noi-kinh"):
+    """`depth`: số thư mục từ trang tới gốc của bộ giảng (hoặc tới docs/ nếu `course` là None: trang chung)."""
+    here = COURSES[course] if course else None
+    base = "../" * depth                 # tới gốc của bộ giảng
+    root = base + ("../" if here else "")  # tới docs/
+    if here:
+        brand = (f'<a class="brand" href="{base}index.html"><span class="seal" aria-hidden="true">{here["an"]}</span>'
+                 f'{here["ten"]}</a>')
+        nav = "".join(
+            f'<a href="{base}{href}"{" aria-current=page" if key == active else ""}>{label}</a>'
+            for key, href, label in here["menu"]
         )
-    )
-    tags = "".join(f'<script src="{base}assets/{s}" defer></script>' for s in scripts)
+        menu = (f'<a class="switch" href="{root}index.html" title="Xem các bộ giảng khác">'
+                f'<span class="long">Tất cả bộ giảng</span><span class="short">Các bộ</span></a>'
+                f'<nav style="--n:{len(here["menu"])}">{nav}</nav>')
+    else:
+        brand = (f'<a class="brand" href="{root}index.html"><span class="seal" aria-hidden="true">{SITE_SEAL}</span>'
+                 f'{SITE_NAME}</a>')
+        menu = ""
+    body_tag = "<body>" if here else '<body class="home">'
+    tags = "".join(f'<script src="{root}assets/{s}" defer></script>' for s in scripts)
     return f"""<!doctype html>
 <html lang="vi">
 <head>
@@ -68,15 +88,15 @@ def page(title, body, depth=0, active="", scripts=()):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script src="{base}assets/theme.js"></script>
+<script src="{root}assets/theme.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Lora:wght@600;700&display=swap">
-<link rel="stylesheet" href="{base}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css">
 {tags}
 </head>
-<body>
+{body_tag}
 <header class="top">
-<a class="brand" href="{base}index.html"><span class="seal" aria-hidden="true">內經</span>{SITE_NAME}</a>
-<div class="actions"><nav>{nav}</nav>{THEME_BUTTON}</div>
+{brand}
+<div class="actions">{menu}{THEME_BUTTON}</div>
 </header>
 <main>
 {body}

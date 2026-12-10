@@ -25,6 +25,7 @@ const clock = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s 
 // Mỗi chuỗi cần tìm giữ sẵn bản chữ thường và bản không dấu.
 const field = (text) => ({ text, low: lower(text) });
 const data = window.SEARCH_DATA;
+const unit = data.unit || "Bài"; // Nội Kinh gọi là bài, Thần Nông gọi là tập
 const terms = data.terms.map((t) => ({
   ...t, name: field(t.ten), forms: t.mau.map(field), definition: field(t.dinh_nghia),
 }));
@@ -144,7 +145,7 @@ function findNotes(find) {
   return notes.flatMap((note) => {
     const spans = find(note.body);
     return spans.length
-      ? [`<div class="hit"><a class="ts" href="bai/${note.s}.html#y-${note.k}">Bài ${note.n}</a>` +
+      ? [`<div class="hit"><a class="ts" href="bai/${note.s}.html#y-${note.k}">${unit} ${note.n}</a>` +
         `<p>${marked(note.text, spans)}</p></div>`]
       : [];
   });
@@ -155,7 +156,7 @@ function findLessons(find) {
     const hits = lesson.p.flatMap((para) => {
       const spans = find(para.body);
       return spans.length
-        ? [`<div class="hit"><a class="ts" href="bai/${lesson.s}.html#${para.anchor}">Bài ${lesson.n} · ${clock(para.t)}</a>` +
+        ? [`<div class="hit"><a class="ts" href="bai/${lesson.s}.html#${para.anchor}">${unit} ${lesson.n} · ${clock(para.t)}</a>` +
           `<p>${snippet(para.body.text, spans)}</p></div>`]
         : [];
     });
@@ -180,7 +181,7 @@ function run(query) {
   if (paragraphs) {
     const all = append(results, group("Lời giảng", `${paragraphs} đoạn · ${foundLessons.length} bài`), [], 0, "");
     for (const { n, hits } of foundLessons) {
-      append(all, `<h3>Bài ${n} <small class="meta">${hits.length} đoạn</small></h3>`, hits, PER_LESSON, "đoạn");
+      append(all, `<h3>${unit} ${n} <small class="meta">${hits.length} đoạn</small></h3>`, hits, PER_LESSON, "đoạn");
     }
   }
   statusLine.textContent = results.childElementCount

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "noi-kinh",
+  "ten": "Hoàng Đế Nội Kinh",
+  "ngan": "Nội Kinh",
+  "an": "內經",
+  "mo_ta": "Bài giảng của thầy Ni Hải Hạ về sách Tố Vấn",
+  "don_vi": "Bài",
+  "vi_du": "âm dương, mạch huyền",
+  "tieu_de": "Hoàng Đế Nội Kinh",
+  "nguon": "https://www.youtube.com/@Coyky/videos",
+  "tep_video": "videos.json",
+  "bien_soan": true,
+  "prompt": "Bài giảng Đông y về Hoàng Đế Nội Kinh của thầy Ni Hải Hạ. Hoàng Đế hỏi, Kỳ Bá đáp. Âm dương, ngũ hành, khí huyết, tạng phủ, kinh lạc, châm cứu, Tố Vấn, Linh Khu, Thượng Cổ Thiên Chân Luận, thái dương, thiếu âm, quyết âm, tỳ vị, tam tiêu."
+ },
+ {
+  "id": "than-nong",
+  "ten": "Thần Nông Bản Thảo Kinh",
+  "ngan": "Thần Nông",
+  "an": "本草",
+  "mo_ta": "Bài giảng của thầy Nghê Hải Hạ về sách vị thuốc cổ Thần Nông Bản Thảo Kinh",
+  "don_vi": "Tập",
+  "vi_du": "nhân sâm, quế chi",
+  "tieu_de": "Thần Nông Bản Thảo Kinh",
+  "nguon": "https://www.youtube.com/playlist?list=PLfcKviJWADw4",
+  "tep_video": "than-nong/videos.json",
+  "bien_soan": false,
+  "prompt": "Bài giảng Đông y về Thần Nông Bản Thảo Kinh của thầy Nghê Hải Hạ. Thượng phẩm, trung phẩm, hạ phẩm, quân thần tá sứ, tính vị, hàn nhiệt ôn lương, nhân sâm, cam thảo, hoàng kỳ, phục linh, quế chi, ma hoàng, đại hoàng, phụ tử, bán hạ, thược dược, khí huyết, tạng phủ."
+ }
+]

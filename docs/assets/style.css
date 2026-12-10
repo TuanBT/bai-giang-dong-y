@@ -30,6 +30,11 @@ h3 { font-size: 1.05rem; margin: 0 0 .3em; }
 .seal { font-size: .8rem; line-height: 1; padding: .4rem .35rem; border-radius: 4px; background: var(--accent); color: var(--panel); }
 .actions { display: flex; align-items: center; gap: 1.2rem; }
 .top nav { display: flex; gap: 1.2rem; }
+/* Nút sang bộ giảng khác. */
+.switch { padding: .2rem .8rem; border: 1px solid var(--line); border-radius: 99px; font-size: .85rem;
+  color: var(--ink); text-decoration: none; white-space: nowrap; }
+.switch .short { display: none; }
+.switch:hover { border-color: var(--accent); color: var(--accent); }
 .theme { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; padding: 0; border-radius: 50%;
   border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
 .theme:hover { border-color: var(--accent); color: var(--accent); }
@@ -71,6 +76,11 @@ footer { max-width: 1180px; margin: 0 auto; padding: 1.2rem 1rem 3rem; border-to
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr)); gap: .8rem; }
 .card { color: inherit; text-decoration: none; }
 .card:hover { border-color: var(--accent); }
+/* Bộ chưa có mục lục: mỗi tập một ô nhỏ. */
+.cards.tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: .6rem; }
+.tiles .card { flex-direction: column; gap: .1rem; padding: .7rem .9rem; }
+.tiles .num { flex: none; font-size: 1.35rem; line-height: 1.3; }
+.tiles .eyebrow { font-size: .8rem; }
 .card h3 { font-weight: 600; font-size: 1rem; }
 .sections { margin: 0; font-size: .85rem; color: var(--soft); }
 .terms { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
@@ -155,6 +165,16 @@ td:first-child { font-weight: 600; }
 .shortcuts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 1rem; }
 .shortcuts .danger { border-color: var(--accent); background: var(--accent-soft); }
 .entries { margin: 1.5rem 0 2rem; }
+/* Trang chủ chung: mỗi bộ giảng một thẻ. */
+.courses { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.course { display: flex; gap: 1rem; padding: 1.2rem; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 12px; color: inherit; text-decoration: none; }
+.course:hover { border-color: var(--accent); }
+.course .seal { flex: none; align-self: flex-start; padding: .6rem .5rem; font-size: 1.05rem; }
+.course h2 { margin: 0 0 .3rem; font-size: 1.2rem; }
+.course .chip { border-radius: 10px; }
+.course p { margin: 0 0 .4rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .alert { display: block; margin-top: 1.5rem; padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: 10px;
   background: var(--accent-soft); color: var(--ink); font-size: .93rem; text-decoration: none; }
 .alert strong { color: var(--accent); }
@@ -202,9 +222,15 @@ td:first-child { font-weight: 600; }
   body { padding-bottom: calc(3.4rem + env(safe-area-inset-bottom)); }
   main { padding-left: 1rem; padding-right: 1rem; }
   /* Menu chuyển xuống đáy màn hình, luôn trong tầm ngón cái. */
-  .top { padding: .5rem 1rem; }
+  .top { padding: .5rem 1rem; column-gap: .5rem; }
+  .brand { font-size: .9rem; gap: .5rem; }
+  .actions { gap: .4rem; }
+  .switch { padding: .2rem .65rem; }
+  .switch .long { display: none; }
+  .switch .short { display: inline; }
+  .home { padding-bottom: 0; }
   .top nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; gap: 0;
-    grid-template-columns: repeat(4, 1fr); background: var(--panel); border-top: 1px solid var(--line);
+    grid-template-columns: repeat(var(--n, 4), 1fr); background: var(--panel); border-top: 1px solid var(--line);
     padding-bottom: env(safe-area-inset-bottom); }
   .top nav a { text-align: center; padding: .85rem .1rem; font-size: .82rem; line-height: 1.5; }
   .top nav a[aria-current] { box-shadow: inset 0 3px 0 var(--accent); }

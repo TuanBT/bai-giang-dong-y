@@ -6,10 +6,15 @@ import json
 import re
 import shutil
 
+import course
+import home
 import synthesis
-from layout import (DISCLAIMER, DOCS, SITE_NAME, SITE_SUB, SOURCE_LABEL, esc, hours, nfc, page, read,
-                    watch_url, write, write_redirect)
+from layout import (COURSES, DISCLAIMER, DOCS, NOI_KINH, SITE, SOURCE_LABEL, esc, hours, nfc, page, read,
+                    watch_url, write)
 from transcript import ROOT, clock, load_videos, paragraphs
+
+NAME = NOI_KINH["ten"]
+LEAD = NOI_KINH["mo_ta"]
 
 def lesson_data():
     outline = read("outline.json")
@@ -108,7 +113,7 @@ def build_lesson(lesson, prev, nxt, count, topics):
 </div>
 """
     write(DOCS / "bai" / f"{lesson['slug']}.html",
-          page(f"Bài {n} · {SITE_NAME}", content, depth=1, active="lessons", scripts=("lesson.js", "tabs.js")))
+          page(f"Bài {n} · {NAME}", content, depth=1, active="lessons", scripts=("lesson.js", "tabs.js")))
 
 
 def transcript_markdown(lesson):
@@ -138,8 +143,8 @@ def build_start(lessons):
     )
     content = f"""
 <section class="hero">
-<h1>{SITE_NAME}</h1>
-<p class="lead">{SITE_SUB} về sách Tố Vấn: {len(lessons)} bài, {round(total / 3600)} giờ.</p>
+<h1>{NAME}</h1>
+<p class="lead">{LEAD}: {len(lessons)} bài, {round(total / 3600)} giờ.</p>
 <form class="searchbar" action="tra-cuu.html">
 <input type="search" name="q" placeholder="Tìm: âm dương, mạch huyền…" aria-label="Từ cần tìm">
 <button>Tìm</button>
@@ -153,7 +158,7 @@ def build_start(lessons):
 <a class="alert" href="he-thong/than-trong.html"><strong>Cần thận trọng:</strong> {warnings} điều nên đọc trước khi áp dụng.</a>
 </article>
 """
-    write(DOCS / "index.html", page(f"{SITE_NAME} · {SITE_SUB}", content, active="start"))
+    write(DOCS / "index.html", page(f"{NAME} · {LEAD}", content, active="start"))
 
 
 def build_lessons_index(lessons, chapters):
@@ -186,7 +191,7 @@ def build_lessons_index(lessons, chapters):
 <section data-panel="thien"><ol class="chapters">{''.join(blocks)}</ol></section>
 """
     write(DOCS / "bai-giang.html",
-          page(f"Bài giảng · {SITE_NAME}", content, active="lessons", scripts=("tabs.js",)))
+          page(f"Bài giảng · {NAME}", content, active="lessons", scripts=("tabs.js",)))
 
 
 def plain_text(lines):
@@ -226,7 +231,7 @@ def build_search_data(lessons, groups):
         for l in lessons
     ]
     data = {"terms": terms, "topics": topics, "notes": notes, "lessons": paras}
-    write(DOCS / "assets" / "search-index.js",
+    write(SITE / "assets" / "search-index.js",
           "window.SEARCH_DATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 
@@ -289,7 +294,7 @@ def build_lookup(lessons, groups):
 <div id="results"></div>
 <div id="glossary">{glossary}</div>
 """
-    write(DOCS / "tra-cuu.html", page(f"Tra cứu · {SITE_NAME}", content, active="lookup",
+    write(DOCS / "tra-cuu.html", page(f"Tra cứu · {NAME}", content, active="lookup",
                                       scripts=("search-index.js", "search.js")))
 
 
@@ -308,12 +313,18 @@ def main():
     build_lessons_index(lessons, chapters)
     build_lookup(lessons, terms)
     synthesis.build(lessons, chapters, terms)
-    for old, new in (("tong-hop.html", "chuyen-de.html"), ("tim-kiem.html", "tra-cuu.html"),
-                     ("thuat-ngu.html", "tra-cuu.html")):
-        write_redirect(DOCS / old, new)
-    write(DOCS / ".nojekyll", "")
-    print(f"Xong: {len(lessons)} bài, {sum(len(l['paras']) for l in lessons)} đoạn, "
-          f"{sum(l['so_tu'] for l in lessons)} chữ")
+    # Các bộ chưa có phần biên soạn dùng chung một cách dựng (sau khi đã xoá transcripts/ ở trên).
+    built = {"noi-kinh": lessons}
+    for c in COURSES.values():
+        if not c["bien_soan"]:
+            built[c["id"]] = course.build(c["id"])
+    home.build(built)
+    home.redirects()
+    write(SITE / ".nojekyll", "")
+    for c in COURSES.values():
+        items = built[c["id"]]
+        print(f"{c['ten']}: {len(items)} {c['don_vi'].lower()}, {sum(len(l['paras']) for l in items)} đoạn, "
+              f"{sum(l['so_tu'] for l in items)} chữ")
 
 
 if __name__ == "__main__":

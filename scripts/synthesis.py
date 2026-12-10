@@ -8,7 +8,7 @@ Mốc không hợp lệ làm việc dựng web dừng lại.
 import re
 import unicodedata
 
-from layout import DOCS, SITE_NAME, esc, nfc, page, read, watch_url, write
+from layout import DOCS, NOI_KINH, esc, nfc, page, read, watch_url, write
 from transcript import ROOT, clock
 
 DATA = ROOT / "data" / "tonghop"
@@ -333,7 +333,7 @@ def note_box(base="", text=NOTE):
 
 def _shell(title, content, path, depth=1):
     note = note_box("" if depth else "he-thong/")
-    write(DOCS / path, page(f"{title} · {SITE_NAME}", note + content, depth=depth, active="topics"))
+    write(DOCS / path, page(f"{title} · {NOI_KINH['ten']}", note + content, depth=depth, active="topics"))
 
 
 def build(lessons, chapters, terms):
@@ -428,7 +428,7 @@ def export(lessons, chapters, order):
     def convert(text, default=None):
         return CITE.sub(lambda m: link(m, default), text)
 
-    out = [f"# {SITE_NAME}: tổng hợp bài giảng", "", f"> {NOTE}", "", "# Tổng kết", "",
+    out = [f"# {NOI_KINH['ten']}: tổng hợp bài giảng", "", f"> {NOTE}", "", "# Tổng kết", "",
            convert((DATA / "tong-ket.md").read_text())]
     for topic in order:
         out += [f"# {topic['ten']}", "", f"> {topic['mo_ta']}", convert(topic["body"]), ""]

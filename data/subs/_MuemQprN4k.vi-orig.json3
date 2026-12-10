@@ -1,0 +1,4450 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 238792,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 300,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Về"
+    }, {
+      "utf8": " cách",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sử",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " dụng",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " các",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " thuốc",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " lợi",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " thủy",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 1790,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1800,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "khi"
+    }, {
+      "utf8": " giảng",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " giải",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " cuốn",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Kim",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Quy",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Y",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Lược.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 5390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5400,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Chúng"
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sẽ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tìm",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " hiểu",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " kỹ",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " hơn,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " những",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " phần",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 7290,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 7300,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "còn"
+    }, {
+      "utf8": " thiếu",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sẽ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " bổ",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " sung",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " thuốc",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " để",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 8690,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8700,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "trị"
+    }, {
+      "utf8": " chứng",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " phù",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " thũng",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " thận",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 11090,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11100,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "hoặc"
+    }, {
+      "utf8": " chứng",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " chướng",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " nước",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " gan",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " gây",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " ra,",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 12690,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12700,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tôi"
+    }, {
+      "utf8": " sẽ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " giới",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " thiệu",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " chi",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " tiết",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " vị.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 14790,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 14800,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Đến"
+    }, {
+      "utf8": " đây",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " việc",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " giảng",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " giải",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " bộ",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " sách",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Thần",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 16390,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16400,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Nông"
+    }, {
+      "utf8": " Bản",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Thảo",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Kinh",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " xin",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " kết",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " thúc.",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 18190,
+    "dDurationMs": 1210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18200,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Rất"
+    }, {
+      "utf8": " vinh",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " hạnh",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " cùng",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " nghiên",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 19390,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19400,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cứu"
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " y.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 21490,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 21500,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Tôi"
+    }, {
+      "utf8": " xin",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " nhấn",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " mạnh",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " một",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " điều,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 23290,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23300,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tuyệt"
+    }, {
+      "utf8": " đối",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " đúng",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " đắn,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " quan",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " trọng",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " là quý",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 24890,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 24900,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "có"
+    }, {
+      "utf8": " biết",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " cách",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " ứng",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " dụng",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " hay",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " không.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Cho",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " nên",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 26390,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 26400,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ngay"
+    }, {
+      "utf8": " từ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " đầu",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " nếu",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " chúng",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " dùng",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " và",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 27790,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 27800,
+    "dDurationMs": 4299,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "không"
+    }, {
+      "utf8": " mở",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " hộp",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đen",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " ra,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " tôi",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " xin",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " nhấn",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " mạnh",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 29590,
+    "dDurationMs": 2509,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 29600,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lại"
+    }, {
+      "utf8": " lần",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " nữa.",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 32089,
+    "dDurationMs": 1311,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 32099,
+    "dDurationMs": 3101,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Trong"
+    }, {
+      "utf8": " cơ",
+      "tOffsetMs": 101
+    }, {
+      "utf8": " thể",
+      "tOffsetMs": 201
+    }, {
+      "utf8": " mỗi",
+      "tOffsetMs": 301
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " chúng",
+      "tOffsetMs": 701
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 801
+    }, {
+      "utf8": " đều",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 1201
+    } ]
+  }, {
+    "tStartMs": 33390,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33400,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sẵn"
+    }, {
+      "utf8": " tế",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " bào",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thư.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Tôi",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " viết",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " một",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " bài",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 35190,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 35200,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "báo"
+    }, {
+      "utf8": " còn",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " dở",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " dang,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " hãy",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " nhìn",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " vào",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 36790,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 36800,
+    "dDurationMs": 2600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "trang"
+    }, {
+      "utf8": " đầu",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tiên.",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 41090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 41100,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Ở"
+    }, {
+      "utf8": " phía",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " dưới",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " cùng",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tiêu",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " đề",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Tây",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 42690,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 42700,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "kết"
+    }, {
+      "utf8": " hợp",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " thể",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " chữa",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " khỏi.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 46190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 46200,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Bài"
+    }, {
+      "utf8": " viết",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " một",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " bác",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " sĩ",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Tây",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " và",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " một",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 47790,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 47800,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thầy"
+    }, {
+      "utf8": " thuốc",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " hợp",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tác",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " chưa",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " hoàn",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 49290,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 49300,
+    "dDurationMs": 2800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "chỉnh"
+    }, {
+      "utf8": " nên",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " tôi",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đã",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " dùng",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " bút",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đỏ",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " bổ",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " sung",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 50690,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 50700,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thêm."
+    } ]
+  }, {
+    "tStartMs": 52090,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 52100,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Nhưng"
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thể",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " thấy",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " ngay",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " bên",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " dưới",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 53690,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 53700,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "chính"
+    }, {
+      "utf8": " Tây",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " cũng",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thừa",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " nhận",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " rằng",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " để",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " khối",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 55390,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 55400,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "u"
+    }, {
+      "utf8": " lớn",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " bằng",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " móng",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tay",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " mất",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " ít",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " nhất",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 57090,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 57100,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "năm."
+    } ]
+  }, {
+    "tStartMs": 59090,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 59100,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Phải"
+    }, {
+      "utf8": " mất",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " thời",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " gian",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " 15",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " khối",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " u",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " trong",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " cơ",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 60390,
+    "dDurationMs": 910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 60400,
+    "dDurationMs": 1900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thể"
+    }, {
+      "utf8": " mới",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " phát",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " triển",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đến",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " kích",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " thước",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " bằng",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 61290,
+    "dDurationMs": 1010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 61300,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "móng"
+    }, {
+      "utf8": " tay.",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Nếu",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " đụng",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " chạm",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " vào",
+      "tOffsetMs": 900
+    } ]
+  }, {
+    "tStartMs": 62290,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 62300,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "nó"
+    }, {
+      "utf8": " thì",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " suốt",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 100",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " năm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " nó",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " cũng",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " chỉ",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " bằng",
+      "tOffsetMs": 1899
+    } ]
+  }, {
+    "tStartMs": 64290,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 64300,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "10"
+    }, {
+      "utf8": " cái",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " móng",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " tay.",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 65990,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 66000,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Nhưng"
+    }, {
+      "utf8": " nếu",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " thiệp",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " mổ",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " xẻ",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " thì",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " tế",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 67590,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 67600,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "bào"
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " sẽ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " di",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " căn",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " ra",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " khắp",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " toàn",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " thân.",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 69990,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 70000,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Đừng"
+    }, {
+      "utf8": " bao",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " giờ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " mở",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " chiếc",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " hộp",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " đen",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " ra,",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tự",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 71790,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 71800,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ý"
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " thiệp",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " chỉ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " khiến",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " bệnh",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " sớm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " lìa",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 73190,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 73200,
+    "dDurationMs": 2500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "đời"
+    }, {
+      "utf8": " mà",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " thôi.",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 77190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 77200,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Theo"
+    }, {
+      "utf8": " lý",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " luận",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " của",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " chúng",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " ta,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " từ",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 78790,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 78800,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "kinh"
+    }, {
+      "utf8": " điển",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Hoàng",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Đế",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Nội",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Kinh",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " đến",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " các",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 80390,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80400,
+    "dDurationMs": 2800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cuộc"
+    }, {
+      "utf8": " khảo",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sát",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " thực",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " tế",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 83390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 83400,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "người"
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " đã",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " nghiên",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " cứu",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " thọ",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " mệnh",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " của",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " con",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 84790,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 84800,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "người"
+    }, {
+      "utf8": " và",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " theo",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " thì",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " con",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 86790,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 86800,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thể"
+    }, {
+      "utf8": " sống",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " tới",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " 125",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tuổi.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 90990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 91000,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Nhưng"
+    }, {
+      "utf8": " độ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " tuổi",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 125",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " này",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " dựa",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " trên",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " cuộc",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 92890,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 92900,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sống"
+    }, {
+      "utf8": " ngày",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " xưa",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " ở",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " chốn",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " vùng",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " quê",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " trong",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 94390,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 94400,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lành,"
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " bồn",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " cầu",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tự",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " động,",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 97090,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 97100,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "không"
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " thiết",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " bị",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " điện",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " tử,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " tâm",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " trí",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 98690,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 98700,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lạc,"
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " bị",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " ô",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " nhiễm",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " khí",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " cũng",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " như",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 100390,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 100400,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ô"
+    }, {
+      "utf8": " nhiễm",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " nguồn",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " nước.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 103090,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 103100,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Còn"
+    }, {
+      "utf8": " bây",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " giờ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " nông",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thôn,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " nguồn",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " nước",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " liệu",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 104690,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 104700,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "có"
+    }, {
+      "utf8": " còn",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " uống",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " nữa",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " hay",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " không?",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Chưa",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " kể",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 106390,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 106400,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "trời"
+    }, {
+      "utf8": " mưa",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " xuống",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " toàn",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " mưa",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " axit,",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " nước",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 108290,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 108300,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "mưa"
+    }, {
+      "utf8": " làm",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " xe",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " cộ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " bám",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " bẩn",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " đen",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " kịt,",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " khí",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 109990,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 110000,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "bị"
+    }, {
+      "utf8": " ô",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " nhiễm",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " nặng",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " nề.",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 114190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 114200,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Tất"
+    }, {
+      "utf8": " cả những",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " yếu",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " tố",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " đều",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " đang",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " rút",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " ngắn",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 115890,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 115900,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tuổi"
+    }, {
+      "utf8": " thọ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " trong",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " cuộc",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " sống",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " thực",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tế",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " của",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 117290,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 117300,
+    "dDurationMs": 3492,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "chúng"
+    }, {
+      "utf8": " ta.",
+      "tOffsetMs": 100
+    } ]
+  }, {
+    "tStartMs": 119090,
+    "dDurationMs": 1702,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 119100,
+    "dDurationMs": 3392,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Tiêu"
+    }, {
+      "utf8": " chuẩn",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " thọ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " mệnh",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " đặt",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " ra",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 120782,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 120792,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "người"
+    }, {
+      "utf8": " sống",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " nhiên",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " nơi",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " thôn",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " quê,",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 122482,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 122492,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "bon"
+    }, {
+      "utf8": " chen",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " với",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đời.",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 124082,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 124092,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Mặt"
+    }, {
+      "utf8": " trời",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " mọc",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " thì",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " đi",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " làm,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " mặt",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " trời",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " lặn",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 125782,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 125792,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thì"
+    }, {
+      "utf8": " nghỉ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " ngơi,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " xem",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " những",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " tin",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " tức",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 127582,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 127592,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "truyền"
+    }, {
+      "utf8": " hình",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " toàn",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " đưa",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " tin",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " chính",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " trị",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tăm",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 128982,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 128992,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tối"
+    }, {
+      "utf8": " làm",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " tức",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " giận,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " vừa",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " uống",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 130582,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 130592,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thuốc"
+    }, {
+      "utf8": " uất",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " kim",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " giúp",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " giải",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " uất",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " xong,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " xem",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 132282,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 132292,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "xong"
+    }, {
+      "utf8": " tin",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tức",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " tức",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " giận",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " coi",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " như công",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 133782,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 133792,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cốc"
+    }, {
+      "utf8": " rồi",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " tiếp",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tục",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " uống",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " thuốc.",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 136082,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 136092,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Như"
+    }, {
+      "utf8": " vậy",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " rất",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " phiền",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " phức.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Môi",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " trường",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " khiến",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 137982,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 137992,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "con"
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " bị",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " giảm",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tuổi",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " thọ",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " nên",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 139582,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 139592,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "vị"
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " giữ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " cái",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " hình.",
+      "tOffsetMs": 700
+    } ]
+  }, {
+    "tStartMs": 142282,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 142292,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Thân"
+    }, {
+      "utf8": " tại",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " thân",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " bất",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " tại,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " khi",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " đã thấu",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " hiểu",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 143582,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 143592,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "rồi"
+    }, {
+      "utf8": " thì",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " thân",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " xác",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tuy ở",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " cõi",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đời",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " này",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " nhưng",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 145382,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 145392,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tâm"
+    }, {
+      "utf8": " thần",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " nên",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " hướng",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " về",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " chốn",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " sơn",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " lâm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " thanh",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 146682,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 146692,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tĩnh,"
+    }, {
+      "utf8": " vì",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " vậy",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " cần",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " thanh",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " tâm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " quả",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " dục,",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 148482,
+    "dDurationMs": 910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 148492,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "giữ"
+    }, {
+      "utf8": " [hắng giọng]",
+      "tOffsetMs": 194
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tâm",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " trí",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " luôn",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 149382,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 149392,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thái"
+    }, {
+      "utf8": " vui",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " vẻ.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 151182,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 151192,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Chuyện"
+    }, {
+      "utf8": " của",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " phó",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " mã",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " kia",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " ra",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " sao",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " mà",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " kệ,",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 152582,
+    "dDurationMs": 3510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 152592,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "giữ"
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tâm",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " hồn",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " cởi",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " mở",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " rất",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tốt.",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 157282,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 157292,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Hãy"
+    }, {
+      "utf8": " sống",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " chan",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " hòa",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " rộng",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " lượng,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đừng",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " cuốn",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 158882,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 158892,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "vào"
+    }, {
+      "utf8": " những",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " cuộc",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " đấu",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đá",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " chính",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " trị,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " cũng",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 160482,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 160492,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "đừng"
+    }, {
+      "utf8": " đi",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " biểu",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tình",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " làm",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " gì.",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 163282,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 163292,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Điều đó"
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " cần",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " thiết,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " hãy",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " giữ",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " bản",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 164682,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 164692,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thân"
+    }, {
+      "utf8": " mình",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " sống",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thọ",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " hơn.",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 168082,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 168092,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cách"
+    }, {
+      "utf8": " thức",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " kết",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " hợp",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Đông",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Tây",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " nên",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " làm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " thế",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 169482,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 169492,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "nào?"
+    }, {
+      "utf8": " Tôi",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " đã",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đăng",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tải",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " trên",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " mạng",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " mọi",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 171282,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 171292,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "người"
+    }, {
+      "utf8": " cùng",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tham",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " khảo.",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 174082,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 174092,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Qua"
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " vị",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " có",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " thể",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " thấy",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " chính",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Tây",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 175682,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 175692,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "định"
+    }, {
+      "utf8": " nghĩa",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " về",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " khối",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " u",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " mất",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " 10",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 177482,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 177492,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "năm"
+    }, {
+      "utf8": " mới",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " phát",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " triển",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đến",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " mức đó.",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 180082,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 180092,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cho"
+    }, {
+      "utf8": " nên",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " tôi",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " mới",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " đưa",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " lên",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " trang",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " nhất",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " để",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 181382,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 181392,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "mọi"
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " thấy",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Tây",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " y nói.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Vậy",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 183182,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 183192,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tại"
+    }, {
+      "utf8": " sao",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sau",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " khi",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " phẫu",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " thuật",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " và",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " hóa",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " trị",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 184582,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 184592,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thì"
+    }, {
+      "utf8": " khối",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " u",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " bùng",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " phát",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " nhanh",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " như",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " thế?",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 186082,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 186092,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Khối"
+    }, {
+      "utf8": " u",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " còn",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " phát",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " triển",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " vừa",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " vừa",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " dữ",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 187682,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 187692,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "dội"
+    }, {
+      "utf8": " đúng",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " không",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " nào?",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Tại",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " sao",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " suốt",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " 24",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " năm",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 189582,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 189592,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "qua"
+    }, {
+      "utf8": " tại",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Đài",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Loan",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 192282,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 192292,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cơ quan"
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tế",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " hôm",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " nay",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " công",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " bố",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " trong",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 193882,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 193892,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "24"
+    }, {
+      "utf8": " năm",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " qua",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " tỷ",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " lệ",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " tử",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " vong",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " vì",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " trên",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 196082,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 196092,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "toàn"
+    }, {
+      "utf8": " thế",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " giới",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " đều",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " giảm,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " riêng",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Đài",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Loan",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 197582,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 197592,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lại"
+    }, {
+      "utf8": " tăng",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " lên,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " chỉ",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " duy",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " nhất",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Đài",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Loan",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tăng",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 199382,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 199392,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "với"
+    }, {
+      "utf8": " năm",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " loại",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " hàng",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " đầu",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 200682,
+    "dDurationMs": 3510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 200692,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gan,"
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " dạ",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " dày,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " trực",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " tràng,",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 204182,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 204192,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ung"
+    }, {
+      "utf8": " thư tuyến",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " tụy",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " và",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " thư",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " phổi",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " liên",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 205482,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 205492,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tục"
+    }, {
+      "utf8": " gia",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tăng.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Nếu",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đường",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " hướng",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " học",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " mà",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 207282,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 207292,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cơ"
+    }, {
+      "utf8": " quan",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " y",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " tế",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " thúc",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " đẩy",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đúng",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " đắn",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 210382,
+    "dDurationMs": 1210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 210392,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thì"
+    }, {
+      "utf8": " tại",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sao",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tỷ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " lệ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tử",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " vong",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " gia",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tăng",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 211582,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 211592,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "như"
+    }, {
+      "utf8": " vậy?",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Chắc",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " chắn",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " là có",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " điều",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " gì",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " đó",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " sai",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 213082,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 213092,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lầm"
+    }, {
+      "utf8": " ở đây.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Chúng",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " khiêm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tốn",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " nhìn",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 214682,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 214692,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "nhận"
+    }, {
+      "utf8": " sai",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " sót.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Đây",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " là một",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " bài",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " học",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " đắt",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 216282,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 216292,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "giá."
+    } ]
+  }, {
+    "tStartMs": 218282,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 218292,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Suốt"
+    }, {
+      "utf8": " hơn",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " 20",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " năm",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " qua",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " tỷ",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " lệ",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tử",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " vong",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " ung",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 220082,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 220092,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "thư"
+    }, {
+      "utf8": " liên",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tục",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " tăng",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " cao",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " mà",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " chưa",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " từng",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " giảm",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 221582,
+    "dDurationMs": 1210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 221592,
+    "dDurationMs": 2600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "xuống."
+    } ]
+  }, {
+    "tStartMs": 222782,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 222792,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Đây"
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " điều",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " mà",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " chúng",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " sau",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " này",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " cần",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " phải",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 224182,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 224192,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "nỗ"
+    }, {
+      "utf8": " lực",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " làm",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " cho",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " dân",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " bởi",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " đời",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " người",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 225982,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 225992,
+    "dDurationMs": 2400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "là"
+    }, {
+      "utf8": " hữu",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " hạn.",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 229082,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 229092,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cống"
+    }, {
+      "utf8": " hiến",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " được",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " vào",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " lúc",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " này",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " là",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " tốt",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " nhất.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 230782,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 230792,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Bài"
+    }, {
+      "utf8": " giảng",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " hôm",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " nay",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " dừng",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " ở",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " đây.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Đến",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " cuối",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 232582,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 232592,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "năm"
+    }, {
+      "utf8": " khi",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " giảng",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " về",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " cuốn",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Thương",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Hàn",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Luận",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 235182,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 235192,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "chúng"
+    }, {
+      "utf8": " ta",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sẽ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " gặp",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " lại",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " nhau.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Xin",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " cảm",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " ơn",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " quý",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 236582,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 236592,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "vị."
+    } ]
+  } ]
+}
