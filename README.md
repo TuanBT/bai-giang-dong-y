@@ -7,7 +7,7 @@ Các bộ bài giảng từ kênh [Cổ Y Ký](https://www.youtube.com/@Coyky), 
 | Hoàng Đế Nội Kinh | 29 bài, khoảng 14 giờ | thư mục `noi-kinh/` | có |
 | [Thần Nông Bản Thảo Kinh](https://www.youtube.com/playlist?list=PLfcKviJWADw4) | 60 tập, khoảng 30 giờ | thư mục `than-nong/` | chưa, mới có lời giảng kèm video và tìm kiếm |
 
-**Xem web:** <https://tuanbt.github.io/hoang-de-noi-kinh/>
+**Xem web:** <https://tuanbt.github.io/bai-giang-dong-y/>
 
 > Chữ được chép tự động và chưa hiệu đính, có thể sai tên huyệt, vị thuốc, liều lượng
 > hoặc thuật ngữ. Nội dung chỉ để học tập, tham khảo, không thay thế việc thăm khám,
@@ -50,7 +50,7 @@ chưa được người có chuyên môn rà soát.
 
 ## Chuyên đề
 
-[Đọc trên web](https://tuanbt.github.io/hoang-de-noi-kinh/noi-kinh/chuyen-de.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
+[Đọc trên web](https://tuanbt.github.io/bai-giang-dong-y/noi-kinh/chuyen-de.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
 
 | File trong `data/tonghop/` | Nội dung |
 | --- | --- |
