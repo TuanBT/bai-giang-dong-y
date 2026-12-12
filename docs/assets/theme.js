@@ -10,6 +10,7 @@
   function apply() {
     const dark = theme() === "dark";
     document.documentElement.dataset.theme = theme();
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#17140f" : "#f7f2e7");
     const button = document.getElementById("theme");
     if (!button) return;
     const label = dark ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối";

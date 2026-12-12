@@ -278,3 +278,9 @@ h3.letter { margin: 1.4rem 0 .5rem; padding-bottom: .2rem; border-bottom: 1px so
 @media (max-width: 640px) {
   .letters a { min-width: 2.4rem; padding: .45rem .5rem; }
 }
+
+/* Nút "Cài về máy": chỉ hiện khi trình duyệt cho cài trang như app. */
+.install { display: block; margin: .8rem 0 0; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 99px;
+  background: var(--panel); color: var(--accent); font: inherit; font-size: .9rem; cursor: pointer; }
+.install:hover { border-color: var(--accent); }
+@media (display-mode: standalone) { .install { display: none; } }
