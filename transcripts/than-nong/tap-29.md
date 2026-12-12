@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 29
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt
+
+Hết phần đường mía; mật ong, sáp ong, mẫu lệ, quy giáp, tang phiêu tiêu, hải cáp, văn cáp; mở đầu cá chép (lý ngư).
+
 Video: https://www.youtube.com/watch?v=5HqbM1ym73I
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Thạch mật và đường mía (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=0s) Bạn bôi đường thì tất nhiên kiến sẽ bò tới, đây là hiện tượng rất bình thường vì những gì kiến không thể mù ăn thì con người tuyệt đối không nên ăn. Thấy kiến bò tới thì ta cứ cẩn thận một chút là được.
 
@@ -55,6 +61,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:24`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=384s) Rụng tóc, suy giảm trí nhớ, nhiều người phương Tây lão hóa rất nhanh. Mới hơn 30 tuổi đã suy giảm sức khỏe. Lý do là vì tiêu thụ quá nhiều đường nhân tạo.
 
+## Vị thứ 122: mật ong
+
 [`06:44`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=404s) Và thực phẩm chế biến công nghiệp ta nên dành thời gian. Tự mua thực phẩm tươi về nấu nướng. Bởi thực phẩm công nghiệp chứa nhiều nguy hại. Tiếp theo là vị thứ 120 mật ong. Mật ong được thu hoạch từ các tổ ong.
 
 [`07:05`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=425s) Ngày xưa khi Đông y bào chế dạng thuốc hoàn. Khi làm viên hoàn. Khi chế biến dạng thuốc hoàn. Người ta thường sử dụng mật ong. Mật ong đun cô đặc cho bớt nước rồi trộn với bột thuốc.
@@ -91,6 +99,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:50`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=710s) Theo Hoàng Đế Nội Kinh, đông y có phương pháp bảo hộ giúp phòng lây nhiễm hiệu quả khi tiếp xúc người bệnh. Ứng dụng lâm sàng thực tế luôn là điều quan trọng nhất.
 
+## Vị thứ 123: mật lạp (sáp ong)
+
 [`12:11`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=731s) Tiếp theo, vị 123 Mật Lạp. Mật Lạp hay Phòng Lạp. Vị Mật Lạp chính là sáp tổ ong, đây là Phòng Lạp không phải nhựa thông hoa thạch.
 
 [`12:30`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=750s) Như đã đề cập sáp ong trị dọa sảy thai. Tương tự Phòng Lạp, Thần Nông Bản Thảo Kinh, phần Thượng Kinh nguyên bản chỉ có 120 vị thuốc.
@@ -98,6 +108,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:45`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=765s) Do thất lạc văn bản hậu thế thêm bớt dần khiến số kinh tăng lên hơn 140 vị, số lượng tăng là do trùng lặp hoặc dị bản tên gọi.
 
 [`12:59`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=779s) Dù đã giảm tới vị thứ 123 nhưng chưa hết phần Thượng Kinh. Dù nguyên gốc Thượng Kinh chỉ có 120 vị. Tiếp theo là vị Mẫu Lệ.
+
+## Vị thứ 124: mẫu lệ
 
 [`13:15`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=795s) Mẫu Lệ dùng nhiều trong Kinh Phương của Trương Trọng Cảnh. Vị thứ 124 Mẫu Lệ. Mẫu Lệ là vỏ của con hào biển. Vỏ hào rửa sạch tạo bỏ tạp chất chính là vị thuốc Mẫu Lệ.
 
@@ -119,6 +131,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:29`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=989s) Rắc bột mẫu lệ lên người như phấn rôm giúp cầm mồ hôi. Cũng dùng trị chứng mồ hôi vùng âm hộ ẩm ướt. Sách Dược Trưng của Đông Động Cát ghi, ngực bụng hồi hộp dùng Hoàng Liên, dưới rốn hồi hộp dùng Mẫu Lệ.
 
+## Vị thứ 125: quy giáp
+
 [`16:59`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1019s) Khi ngực bụng bồn chồn bứt rứt thì dùng Mẫu Lệ. Đây là tác phẩm nổi tiếng của trường phái Kinh Phương. Vị thứ 125.
 
 [`17:15`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1035s) Quỳ Giáp. Quỳ Giáp là mai con rùa. Quỳ Giáp vị mặn, tính bình, phá trưng hà. Trị sốt rét, ho lâu ngày, giải u bướu cứng. Mai rùa có đặc tính tiềm dương rất mạnh.
@@ -137,6 +151,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:41`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1181s) Cho nên thói quen uốn lưỡi chạm ngạc giúp dưỡng sinh, tránh hao tổn nguyên khí. Bất cứ lúc nào rảnh rỗi, hãy nhớ uốn lưỡi chạm vào họng. Luyện khí trầm đan điền trong mọi sinh hoạt chính là cách tích tụ năng lượng dưỡng để đại bổ tư âm. Có bài đại bổ âm hoàn gồm hoàng bá, tri mẫu, thục địa, bại quy bản.
 
+## Vị thứ 126: tang phiêu tiêu
+
 [`20:13`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1213s) Thịt rùa cũng là món ăn bồi bổ tốt. Tiếp theo là vị tang phiêu tiêu. Tang phiêu tiêu. Có hình dáng thực tế như hình.
 
 [`20:38`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1238s) Đây chính là tổ trứng của bọ ngựa đẻ trên cây dâu. Của bọ ngựa đẻ trên cây dâu. Vị mặn, tính bình, tác dụng ích tinh sinh tử.
@@ -151,6 +167,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:15`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1335s) Nếu kết hợp châm cứu. Việc dạ niệu và dùng tang phiêu tiêu thơm. Trẻ sẽ cải thiện chứng đái dầm nhanh chóng. Đó là cách ứng dụng độc vị trong thực tế.
 
+## Mẹo đắp ngoài: xuyên khung và bí ma tử
+
 [`22:43`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1363s) Tôi xin chia sẻ thêm một mẹo dùng ngoài. Dùng độc vị xuyên khung. Trị các chứng gai xương, phì đại xương như chồi xương ngón chân cái, sưng đau khớp ngón chân hoặc gai gót chân.
 
 [`23:13`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1393s) Cách làm dùng bột xuyên khung nguyên chất. Cho vào túi vải mỏng, xịt chút rượu gạo rồi đắp vào chỗ đau ở khớp hoặc gót chân.
@@ -163,6 +181,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:37`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1477s) Đó là các bài thuốc đắp ngoài rất hữu ích. Tử linh thai nhận định tăng phiêu tiêu. Giúp dưỡng huyết hòa ứ, bổ thận lợi thủy.
 
+## Vị thứ 127: hải cáp
+
 [`24:56`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1496s) Các vị thuốc màu đen thường đi vào thận. Vị thứ 127 Hải Cáp. Hải Cáp là vỏ sò biển. Rất phổ biến ở vùng ven biển.
 
 [`25:21`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1521s) Hải Cáp có tác dụng nhuyễn kiên nhuận hạ. Giúp tiêu trừ chứng anh hạch tức u bướu. Hải Cáp và Mẫu Lệ có công dụng dược lý tương tự nhau.
@@ -172,6 +192,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:58`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1558s) Danh y Chu Đan Khê rất đánh giá cao Hải Cáp. Ông nhận định Hải Cáp đánh tan nhiệt đàm, ngoan đàm. Nhờ khả năng nhuyễn kiên tiêu u bướu, Hải Cáp vị đắng mặn tính bình không độc.
 
 [`26:18`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1578s) Khi dùng các vị thuốc từ vỏ hải sản bắt buộc phải xay tán cực kỳ mịn tránh gây kích ứng hay lạo xạo dạ Tán mịn là an toàn sử dụng. Vị thứ 128 Văn Cáp.
+
+## Vị thứ 128: văn cáp
 
 [`26:40`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1600s) Văn Cáp là vỏ ngao nguyên vẹn. Còn Hải Cáp là mảnh vỏ vỡ vụn do sóng biển. Thần nông Bản thảo kinh phân biệt dựa theo tượng ý.
 
@@ -190,6 +212,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:39`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1719s) Thiên nhiên đã làm vỡ vụn sẵn, gia tăng lực công phá. Cả hai đều vị mặn, tính bình, không độc. Hải Cáp hóa đàm nhuyễn kiên mạnh hơn Văn Cáp.
 
 [`28:57`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1737s) Nếu không có Hải Cáp thì dùng Văn Cáp thay thế. Cả hai vị đều rất dễ ứng dụng. Dùng sắc uống hoặc đắp ngoài đều tốt.
+
+## Vị thứ 129: lý ngư (cá chép)
 
 [`29:14`](https://www.youtube.com/watch?v=5HqbM1ym73I&t=1754s) Vị thứ 129. Thần Nông Bản Thảo Kinh ghi vị Lý Ngư. Về tên gọi Lý Ngư, các y gia tranh luận nhiều năm. Tuy nhiên qua tra cứu các cổ tịch như Bản Thảo Diễn Nghĩa, đây thực chất là lỗi chép sai chữ đồng âm.
 

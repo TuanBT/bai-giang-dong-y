@@ -1,17 +1,27 @@
 # Thần Nông Bản Thảo Kinh, tập 48
 
+Phần 9: Hạ kinh: phụ tử, ô đầu, bán hạ
+
+Phụ tử tiếp: cách chế, pháo phụ tử và sinh phụ tử, lý hàn và biểu hàn, mệnh môn hoả, liều dùng, ung thư máu, suy thận và chạy thận.
+
 Video: https://www.youtube.com/watch?v=sexWG-tT6PA
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Cách chế phụ tử: đậu phụ, cam thảo, tỏi
+
 [`00:00`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=0s) Phụ tử được xếp một lớp bên dưới, lưu huỳnh đặt ở giữa, rồi đè thêm một lớp đậu phụ lên trên. Hoặc như ngày xưa, người ta dùng ngọc trai hay bột ngọc trai để chế biến theo cách này. Đối với củ phụ tử tươi, người ta cũng áp dụng phương pháp dùng đậu phụ.
 
 [`00:10`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=10s) Ngoài ra, có người khi nấu phụ tử lại cho thêm cam thảo vào nấu chung. Sau khi sắc với cam thảo rồi nấu với tỏi, họ mới đem thái thành từng lát. Những lát phụ tử đó sau khi sao sấy khô coi như đã chế biến xong. Việc sử dụng pháo phụ tử đòi hỏi phải đúng thời điểm và đúng căn cơ bệnh lý.
 
+## Pháo phụ tử: mồ hôi và tiểu rỉ
+
 [`00:28`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=28s) Điểm mấu chốt nhất khi sử dụng pháo phụ tử là dùng trong trường hợp bệnh nhân bị chứng biểu hư, đại hãn chảy ra không ngừng. Hoặc tiểu tiện nhỏ giọt lâm ly. Quý vị còn nhớ cách tôi hướng dẫn để ghi nhớ không? Rất đơn giản.
 
 [`00:43`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=43s) Hãy coi lỗ niệu đạo như một lỗ chân lông trên cơ thể. Khi mồ hôi vã ra không dứt, chẳng phải ta dùng phụ tử sao? Lỗ chân lông rò rỉ lớn hơn, ví như tiểu tiện nhỏ giọt lâm ly, ta phải dùng pháo phụ tử.
+
+## Sinh phụ tử và thạch lưu huỳnh khác nhau thế nào
 
 [`00:56`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=56s) Do đó, khi người bệnh bị biểu hư, muốn ngăn ngừa nguy cơ thoát nước, ta phải dùng pháo phụ tử. Còn về phần sinh phụ tử, công dụng chủ yếu là trừ lý hàn, tức trừ cái lạnh sâu bên trong.
 
@@ -33,6 +43,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:35`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=215s) Nếu không có bệnh tật, chỉ muốn bồi bổ tráng dương thì thạch lưu huỳnh chắc chắn tốt hơn sinh phụ tử. Bởi vì thạch lưu huỳnh phân tán đi vào kỳ hằng chi phủ ở phần hạ tiêu.
 
+## Nhận ra chứng lý hàn
+
 [`03:49`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=229s) Đó là sự khác biệt giữa thạch lưu huỳnh và sinh phụ tử. Về biểu chứng của người bệnh, họ sẽ khai rằng bác sĩ ơi tôi thấy rất lạnh. Quý vị hỏi lạnh thế nào, họ đáp tôi lạnh từ ngày đến đêm. Dù là đêm giữa mùa hè oi ả, tôi vẫn thấy lạnh rùng mình.
 
 [`04:06`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=246s) Căn nhà bị nắng chiếu suốt cả ngày. Bên trong rất ngột ngạt nóng nực, nhưng hễ về nhà là phải đóng kín cửa, đắp ba lớp chăn dày mà vẫn lạnh, đó chính là lý hàn. Cái lạnh thấu tận bên trong tạng phủ. Lúc này ta buộc phải trông cậy vào sinh phụ tử, chỉ sinh phụ tử mới giải quyết nổi cái lạnh này.
@@ -49,6 +61,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:46`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=346s) Khi mầm bệnh truyền kinh, như từ bệnh ở can truyền sang tỳ, tỳ truyền sang thận, thận truyền sang tâm gây suy tim. Trong quá trình bệnh tà truyền kinh qua mạng lưới tam tiêu, việc sử dụng lưu huỳnh là cực kỳ cần thiết. Như vậy, xin quý vị hãy quan sát.
 
+## Mệnh môn hoả, nhục quế và phụ tử
+
 [`06:08`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=368s) Về chủ trị, phụ tử là vị thuốc giúp bổ trợ, hồi phục dương khí. Khi bệnh nhân rơi vào tình trạng thập tử nhất sinh, nguy cấp, chúng ta sẽ ứng dụng phụ tử.
 
 [`06:17`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=377s) Vị phụ tử có khả năng củng cố ngọn lửa mệnh môn, nói một cách đơn giản, mệnh môn hỏa chính là ngọn lửa của sự sống.
@@ -63,6 +77,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:35`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=455s) Do đó, khi muốn trợ tâm cường tim, ta không dùng phụ tử mà phải kê nhục quế vậy. Nếu vừa muốn trợ tim, vừa muốn bổ thận thì sao? Phối hợp nhục quế và phụ tử chính là nguồn gốc bài Quế Phụ Bát Vị Hoàn. Nhưng phụ tử thì hoàn toàn khác. Phụ tử lớn lên từ ruộng ướt, sinh trưởng trong môi trường nước.
 
+## Sinh phụ tử, ung thư máu và nhiễm độc niệu
+
 [`07:53`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=473s) Ruộng phụ tử giống như ruộng lúa nước, củ ngâm mình dưới nước. Đó chính là phần dương nằm trong thủy, mà thủy đại diện cho tạng thận. Vì vậy, khi điều trị bệnh về thận như chứng nhiễm độc niệu, người ta dùng phụ tử với liều rất cao.
 
 [`08:06`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=486s) Lại như khi chúng điều trị. Các điểm ấn đau tại huyệt Linh Đài, như vị trí đốt sống lưng thứ 6 xuất hiện điểm đau nhói.
@@ -74,6 +90,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:45`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=525s) Theo kiểu tuột dốc không phanh, hoàn toàn không diễn ra theo kịch bản đáng sợ đó. Lúc này quý vị có hai sự lựa chọn. Một là đến bệnh viện Tây y để ghép tủy xương. Gần đây tôi xem tin tức về một phát thanh viên tên Hoàng Quỳnh Văn đã qua đời vì bệnh ung thư máu.
 
 [`09:07`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=547s) Quý vị có thể bảo chưa từng gặp trường hợp đó, chưa rút bài học kinh nghiệm, vậy cứ thử ghép tủy xem sao. Cô ấy còn có anh chị em để ghép tủy. Còn nếu là con một thì lấy đâu ra tủy tương thích. Lúc đó tôi xin mách quý vị hãy dùng sinh phụ tử.
+
+## Có thể ăn sinh phụ tử như hạt lạc?
 
 [`09:19`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=559s) Chúng tôi coi sinh phụ tử như hạt lạc mà ăn hàng ngày đến mùa đông khi nấu một nồi. Canh đương quy sinh khương dương nhục tôi thả vài củ sinh phụ tử vào nấu chung. Quý vị ăn xong liền hỏi sao người nóng bừng thế này. Mùa đông mà được thưởng thức một bát canh thịt dê nóng hổi thì tuyệt vời biết mấy.
 
@@ -93,6 +111,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:14`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=674s) Còn mang đại độc chính là Ô Đầu. Tuy nhiên có những căn bệnh ngàn cân treo sợi tóc, bắt buộc phải dùng tới Ô Đầu mới trị nổi. Tôi sẽ giảng giải sau cho quý vị. Nghe lời đồn rồi bảo sinh Phụ Tử không thể dùng là hoàn toàn sai lầm. Nhưng khi xác định liều lượng sinh Phụ Tử, quý vị phải hết sức cẩn trọng.
 
+## Liều và cách sắc sinh phụ tử
+
 [`11:28`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=688s) Thứ nhất, khi kê đơn cho một người có vóc dáng cao lớn như tôi, sinh Phụ Tử có thể dùng ba tiền. Nhỏ con hơn một chút dùng hai tiền, nhỏ hơn nữa dùng một tiền. Khi dùng sinh Phụ Tử, ta lấy củ tươi đem thái miếng. Tuyệt đối không để nguyên củ thả vào nồi sắc vì củ phơi khô rất cứng, hãy bổ một nhát làm tám mảnh.
 
 [`11:46`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=706s) Giống như Thánh y Trương Trọng Cảnh thường thái làm tám miếng vậy. Dù là củ vừa mới đào lên tươi nguyên cũng làm theo cách đó khi cho vào nồi sắc.
@@ -100,6 +120,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:55`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=715s) Tốt nhất quý vị nên dùng một miếng vải xô bọc kín Phụ Tử lại, buộc chặt miệng túi lại, nếu không các sợi xơ sẽ lọt ra ngoài. Khi bọc vải xô, xơ nón sẽ giữ lại bên trong túi vải, không bị lẫn vào nước thuốc. Nước thuốc sẽ không gây vướng cổ họng và không làm bệnh nhân bị ho.
 
 [`12:06`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=726s) Còn pháo Phụ Tử thì không cần lo lắng điều này. Sau khi bào chế nhiệt, hệ thống xơ đã bị phân hủy, rã nát và cháy xém. Cho nên dùng pháo Phụ Tử sẽ không gặp phải hiện tượng vướng xơ gây ho.
+
+## Pháo phụ tử: liều cao, chải răng
 
 [`12:16`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=736s) Khi dùng Pháo Phụ Tử, nếu quý vị bảo, thưa thầy, thầy nói Sinh Phụ Tử dùng ba tiền đối với thể trạng này. Vậy Pháo Phụ Tử dùng ba tiền thì sao? Liệu ba tiền Pháo Phụ Tử chỉ đủ để súc miệng mà thôi.
 
@@ -113,6 +135,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`13:35`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=815s) Hai vị này phải phân biệt rõ ràng, phải chủ động tích trữ Sinh Phụ Tử từ trước đến khi cần dùng tới. Lại mất công đi tìm mua thì thị trường nhiều khi không có sẵn. Do đó quý vị phải tự mình chuẩn bị nhập khẩu, cất giữ sẵn trong kho để dự phòng khi cấp bách.
 
+## Phối phụ tử, lưu huỳnh và xạ hương
+
 [`13:53`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=833s) Phạm vi ứng dụng của vị thuốc này là vô cùng rộng lớn. Quý vị xem. Trong sách Danh Y Biệt Lục còn đề cập việc ứng dụng Phụ Tử trong các bài thuốc trục thai. Bản chất của thạch lưu huỳnh là ôn ấm tỳ vị, trừ tỳ thấp, trừ tận gốc chứng hàn và bồi bổ hiện trạng dương hư ở hạ tiêu.
 
 [`14:10`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=850s) Bổ dương hư hay trừ tỳ thấp đều rất hiệu quả cho nên khi bệnh nhân bị phù thũng, tích thủy vùng bụng hoặc xơ gan cổ chướng tích nước, ta đều có thể dùng sinh phụ tử.
@@ -123,11 +147,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:46`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=886s) Nếu cổ họng bệnh nhân khép chặt không mở ra nổi, chỉ sau vài giờ vị thuốc sẽ hòa tan làm mở đường họng rồi ta trút thuốc vào. Những gì có thể làm được chúng ta đều phải nỗ lực hết sức, tung ra đòn đánh cuối cùng dữ dội nhất. Quý vị thấy đấy, chúng ta còn chưa đi sâu vào phân tích các bài thuốc kinh phương, mới chỉ đọc qua thần nông bản thảo kinh thôi mà đã thấy cuốn hút rồi đúng không?
 
+## Thử độ tê đầu lưỡi để chỉnh liều
+
 [`15:02`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=902s) Phía sau vẫn còn rất nhiều vị thuốc độc đắc chưa giảng tới. Cho nên nhiều người gọi tôi là độc vương. Tôi nhận mình đúng là vị vua xài thuốc độc. Khi bệnh nhân uống sinh phụ tử vào, quý vị phải chủ động hỏi thăm họ. Sau khi uống liều ba tiền xong, quý vị hỏi xem đầu lưỡi và khoang miệng của họ có bị tê không.
 
 [`15:15`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=915s) Nếu uống xong mà thấy tê miệng thì nên giữ nguyên liều đó, không tăng thêm nữa. Nếu dùng ba tiền mà miệng không có cảm giác tê gì cả, lần tái khám sau quý vị tăng lên bốn tiền. Nếu bốn tiền vẫn chưa tê thì nâng lên năm tiền. Chỉ cần uống vào thấy hơi tê nhẹ ở đầu lưỡi là liều đó đã đủ sức để lùi bệnh nặng rồi.
 
 [`15:30`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=930s) Cảm giác tê do sinh phụ tử gây ra hoàn toàn lành tính, không bao giờ để lại bất kỳ di chứng nào, khác hẳn với độc tính của ô đầu.
+
+## Đốc mạch và pháo phụ tử trong Thương hàn
 
 [`15:38`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=938s) Hãy nhìn xem, danh y Vương Hào Cổ từng nhận định, các bệnh thuộc đường đốc mạch như co giật, cứng gáy, cột sống bị uốn cong đều có thể sử dụng phụ tử để chữa trị.
 
@@ -138,6 +166,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`16:14`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=974s) Dùng pháo phụ tử xuống để thu hãm phần dương, cố triệt mồ hôi. Nhưng khi thương thực sự nằm ở đốc mạch, sức lực của pháo phụ tử không thể vươn tới được, bắt buộc phải trông cậy vào sinh phụ tử. Chỉ có sinh phụ tử mới khai thông tới đốc mạch. Quý vị hỏi, thưa thầy, vị thuốc này giúp gia tăng hỏa lực và bồi bổ phần dương rất mạnh đúng không?
 
 [`16:31`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=991s) Ta kết hợp thêm bài Bát Long Hoàn, dùng Lộc Nhung để bồi bổ phần thủy, phục hồi lớp da thịt, tạo nên một phương thuốc bồi bổ cực kỳ dữ dội. Một phương thuốc đại bổ mang lại sức mạnh vượt trội.
+
+## Vắc xin viêm gan B
 
 [`16:42`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1002s) Quý vị hãy ngẫm nghĩ xem, tôi từng cảnh báo với quý vị về vắc xin viêm gan B rồi đúng không? Người ta quảng cáo tiêm vắc xin này sẽ giúp phòng ngừa ung thư gan, toàn là những lời nói vô căn cứ. Ngành đông y chúng ta nói đến hai từ phòng ngừa thì Cục Quản lý Dược lại bắt bẻ, còn tây y tuyên bố phòng ngừa thì lại được chấp nhận.
 
@@ -150,6 +180,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:36`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1056s) Họ mua chuộc tất cả các chính khách bằng tiền bạc. Ở Đài Loan, nếu ta nói ra sự thật một cách công khai là không xong với họ. Muốn phát biểu sự thật thì phải ẩn danh, nói thật mà cũng phải giấu tên giấu tuổi. Rất nhiều bác sĩ tây y thừa biết rõ điều này.
 
 [`17:49`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1069s) Nhưng không một ai dám công khai lên tiếng. Những vị bác sĩ giấu tên đó không muốn công khai bản thân. Nhưng tôi thì mặc kệ, tôi thẳng thắn tuyên bố, ai không tin cứ việc tới tìm tôi.
+
+## Lý hàn, biểu hàn và cố dương
 
 [`18:03`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1083s) Danh y Trương Long Sâm đã đưa ra định nghĩa rất rõ ràng cho sinh phụ tử và nhục quế. Ở đây tôi xin bổ sung thêm một số chi tiết về dược chứng của pháo phụ tử và sinh phụ tử để quý vị nắm vững. Quý vị hãy nhìn xem. Phụ tử chủ trị thủy khí, trị chứng ố hàn, xương khớp bốn chi đau nhức, cơ thể nặng nề hoặc tê dại không cảm giác.
 
@@ -179,6 +211,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:51`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1251s) Mạch nhất định sẽ trầm tế, chìm sâu sát tận xương, sắc mặt bệnh nhân sẽ nhợt nhạt, xanh xao hoặc xám u ám. Quý vị chỉ cần nhìn thoáng qua là nhận ra ngay đây là chứng lý hàn. Lưỡi bệnh nhân nhợt nhạt, người không biết khát, tay chân lạnh ngắt lúc này.
 
+## Liều sinh phụ tử và cấp cứu hồi dương
+
 [`21:04`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1264s) Ta phải dùng sinh phụ tử nấu lên sắc uống để xua tan hàn tà thâm nhập bên trong, giúp khôi phục lại dương khí cho cơ thể. Liều thông thường dùng từ một tiền đến ba tiền sinh phụ tử. Liều lớn có thể lên tới một lạng hay hai lạng, nhưng sinh phụ tử hiếm khi phải dùng tới 1,2 lạng.
 
 [`21:17`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1277s) Còn phá phụ tử thì kê tới một lạng hay hai lạng là chuyện bình thường, dù là ba lạng, bốn lạng hay năm lạng cũng không sao, miễn là lâm sàng có yêu cầu. Phía sau là các phần giảng về giải độc. Ngày xưa, khi thực hiện cấp cứu các ca bệnh nguy cấp, khi trút bát nước sắc này xuống để cấp cứu, thế nào gọi là cấp cứu bệnh nguy kịch?
@@ -188,6 +222,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:48`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1308s) Cho nên tổng lượng thuốc uống vào có thể là ba tiền hoặc có thể lên tới bốn lạng, tùy thuộc vào hoàn cảnh thực tế. Trong những tình huống hồi dương cứu nghịch cấp bách đó, phụ tử chính là cứu tinh hàng đầu. Các điều chống chỉ định ở phía sau, quý vị có thể tự mình tham khảo thêm.
 
 [`22:01`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1321s) Đó là những nguyên tắc ứng dụng lâm sàng của chúng ta. Ngoài ra, như tôi đã giới thiệu với quý vị ở bài học trước, khi gặp các tình huống nhiệt cực sinh hàn hoặc hàn cực sinh nhiệt, chúng ta cũng sẽ dùng tới vị phụ tử. Trong buổi học tiếp theo, tôi sẽ cùng quý vị mổ xẻ sâu hơn nữa về dược tính của phụ tử.
+
+## Liều pháo phụ tử và sinh phụ tử
 
 [`22:15`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1335s) Vị đại giả thạch này chắc mọi người đã quan sát kỹ hôm nọ rồi, nó mang sắc đỏ đặc trưng. Còn đây là phụ tử. Loại quý vị đang nhìn thấy chính là Phụ Tử.
 
@@ -206,6 +242,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`24:00`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1440s) Mức liều lượng chuẩn mực là như vậy. Ta biết rằng khi điều trị ung thư máu, rất nhiều loại u ác tính bắt buộc phải đưa Sinh Phụ Tử vào bài thuốc. Trong các tình huống cấp cứu bệnh nhân nguy kịch, Sinh Phụ Tử cũng là sự lựa chọn số một. Sau khi Sinh Phụ Tử được thái lát, ta có thể dùng tươi trực tiếp.
 
 [`24:15`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1455s) Nhưng nếu muốn bảo quản lâu dài không lo bị hư hỏng, ta mang rửa sạch rồi đem phơi khô. Phơi thật khô dưới ánh nắng mặt trời. Sau đó cất giữ cẩn thận để dùng dần. Khi ứng dụng điều trị chứng nhiễm độc niệu, Đối với bệnh nhân suy thận, tôi xin giải thích dần cho quý vị hiểu về khái niệm dương.
+
+## Phụ tử và nhiễm độc niệu, suy thận
 
 [`24:33`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1473s) Dương ở đây là gì? Dương chính là động lực, là khả năng vận động của cơ thể. Ví dụ như suy nghĩ, ý niệm trong đầu quý vị.
 
@@ -249,11 +287,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`28:33`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1713s) Nếu bệnh nhân uống thuốc xong bảo tôi có cảm giác muốn đi tiểu nhưng vẫn chưa đi ra được. Vậy điều đó nghĩa là dư liều lên. Đó là liều lượng thuốc vẫn chưa đủ.
 
+## Chạy thận và sinh phụ tử
+
 [`28:40`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1720s) Phải tiếp tục tăng liều sinh phụ tử. Ca bệnh khó xử lý nhất chính là bệnh nhân đã chạy thận nhân tạo từ trước. Lúc này khi quý vị kê đơn có sinh phụ tử, quý vị bảo họ dừng chạy thận ngay lập tức thì sẽ làm họ hoảng sợ, làm sao họ dám dừng.
 
 [`28:55`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1735s) Quý vị cứ kê đơn cho họ uống. Khi phần dương khí của họ bắt đầu hồi phục, quý vị dặn họ cứ tiếp tục đi chạy thận bình thường không sao cả. Nhưng khi nào bản thân họ có thể tự chủ đại tiểu tiện, kiểm soát được việc đi vệ sinh của mình thì lúc đó không cần phải chạy thận nữa.
 
 [`29:06`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1746s) Cảm giác muốn đi tiểu quay về, tiểu tiện tự chủ và bình thường trở lại thì có thể dừng chạy thận. Dựa vào các triệu chứng cơ thể là có thể đánh giá chính xác. Khi nào có thể dừng chạy thận nhân tạo? Tôi từng nói rồi, con người ta đa phần bị dọa cho sợ mà chết, bị tâm lý sợ hãi làm cho chết chứ không phải chết vì bệnh tật.
+
+## Phản ứng sau khi uống sinh phụ tử
 
 [`29:22`](https://www.youtube.com/watch?v=sexWG-tT6PA&t=1762s) Cho nên củ sinh phụ tử này là một vị thuốc cực kỳ vi diệu. Thông thường ta khởi đầu bằng liều một củ. Khi dùng sinh phụ tử, đôi khi đối với những người bị lý hàn quá nặng, chức năng thận bị suy giảm nghiêm trọng, uống thuốc xuống bệnh nhân sẽ nôn ra những bãi chất nhầy màu trắng.
 

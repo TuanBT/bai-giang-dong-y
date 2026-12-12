@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 19
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Xuyên khung; mầm xuyên khung, hoàng liên, lạc thạch đằng, tật lê tử và hoàng kỳ.
+
 Video: https://www.youtube.com/watch?v=B_FnBAOZT_0
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Xuyên khung (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=0s) Tất nhiên là có liên quan. Khi thấy kê đơn liều hơi cao một chút, bệnh nhân sẽ cảm nhận được vị cay nồng và mùi tanh rất nồng của nó. Chính vì mùi vị của nó quá mạnh nên thông thường ta chỉ cần kê khoảng hai đến ba tiền là đủ.
 
@@ -41,11 +47,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:00`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=240s) Mọi chứng trạng cần hoạt huyết hóa ứ trong cơ thể, dù tạng, xương khớp, đau đầu hay mụn nhọt ngoài da. Tất cả đều có thể dùng xuyên khung, phạm vi ứng dụng cực kỳ rộng lớn là vị thuốc cốt cán trong hệ thống kim phương.
 
+## Vị thứ 54: mi vu (mầm xuyên khung)
+
 [`04:14`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=254s) Tiếp theo vị thuốc thứ 54 là vi mục. Vị thuốc này chúng ta cũng rất ít khi dùng. Đây chính là mầm của cây xuyên khung. Ta thường dùng dễ xuyên khung, đúng không? Mầm xuyên khung chính là vị này. Trong hệ thống kim phương, ta hiếm khi sử dụng mầm xuyên khung.
 
 [`04:30`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=270s) Ngày xưa, mầm xuyên khung thường được chế làm kem dưỡng da. Thời đó chưa có kem chống nắng như bây giờ, nhưng người ta đã biết dùng nó để dưỡng da chống nắng.
 
 [`04:40`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=280s) Giúp da mặt trắng trẻo dễ nhìn hơn, đúng là nhất ráng nhì da, phụ nữ thời nào cũng nhiều khái niệm làm đẹp. Chuyện đó không quan trọng, giá trị trị bệnh thực sự nằm ở củ xuyên khung.
+
+## Vị thứ 55: hoàng liên
 
 [`04:53`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=293s) Vị thứ 55 Hoàng Liên Hoàng Liên cũng là vị thuốc trọng yếu được các đại gia Kim Phương sử dụng rất thường xuyên. Dĩ nhiên, phải ôn bệnh cũng hay dùng hoàng liên.
 
@@ -99,6 +109,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:35`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=695s) Gặp trẻ ngoan ta dùng Ngũ Bội Tử, trẻ không ngoan dùng Hoàng Liên. Cả hai cách đều khỏi bệnh, chỉ có điều Hoàng Liên thì đắng. Sách Đại Minh ghi chép Hoàng Liên trị các chứng cam nhiệt ở trẻ em trị mụn nhọt sưng dầu, sát trùng, trị ghẻ lở. Tóm lại dùng ngoài da đều có thể dùng Hoàng Liên.
 
+## Hoàng liên và việc tẩy giun
+
 [`11:54`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=714s) Muốn sát trùng, chúng ta dùng các vị thuốc có vị đắng. Trong Đông y, ta tìm ra vị thuốc đắng nhất, vị chua nhất và vị cay nhất.
 
 [`12:06`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=726s) Phối hợp ba vị này lại với nhau để dụ ký sinh trùng ăn. Chúng ta phải lừa giun sán ăn phải nó, bằng không lũ giun rất tinh ranh. Khi quý vị chuẩn bị ăn, vừa ngửi thấy mùi thức ăn thơm phức, là giun trong bụng cũng ngửi thấy, sướng quá bắt đầu cựa quậy, quý vị ăn vào, nó liền ăn theo.
@@ -139,6 +151,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:04`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1024s) Hai vị phối ngũ với nhau rắc trực tiếp lên vết thương, miệng vết thương sẽ nhanh chóng khép lại. Làm đông y phải biết vận dụng linh hoạt như vậy. Mỗi vị thuốc đều là vũ khí trong tay, quan trọng là cách dùng. Đừng bao giờ khăng khăng tôi không có thanh đại, nhất quyết phải có thanh đại mới chữa được.
 
+## Vị thứ 56: lạc thạch đằng
+
 [`17:18`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1038s) Quá bảo thủ. Về vị Hoàng Liên này mọi người sơ bộ đã nắm được khái niệm cơ bản. Đến phần Kinh Phương khi giảng chi tiết tôi sẽ phân tích sâu hơn. Vị thuốc thứ 56 tên nguyên bản là Lạc Thạch, thực chất chính là Lạc Thạch Đằng, hiện nay gọi là Lạc Thạch Đằng, sách xưa.
 
 [`17:51`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1071s) Ghi tên tắt là Lạc Thạch. Nó thuộc dạng cây dây leo. Thực sinh trưởng bám vào tảng đá lớn trong núi sâu. Quý vị thấy tảng đá phủ đầy rêu xanh rồi xuất hiện những dây leo, Trương Trị ôm trọn lấy tảng đá quấn chặt lấy nó, đó chính là Lạc Thạch Đằng.
@@ -165,6 +179,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`21:09`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1269s) Sưng cứng ở vú, chúng tôi cũng thường kê lạc thạch đằng để làm mềm và thông tuyến sữa nhưng nhất định phải dùng trong các chứng nhiệt. Nhiệt chứng thuộc thượng tiêu có biểu hiện khát nước, sưng đau mới nên dùng.
 
+## Vị thứ 57: tật lê tử
+
 [`21:21`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1281s) Vị thuốc thứ 57 Tật Lê Tử. Tật Lê Tử là vị thuốc đầu bảng trong nhãn khoa tức khoa mắt. Đặc biệt trong dòng Tật Lê Tử có một loại gọi là bạch tật lê.
 
 [`21:49`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1309s) Bạch tật lê tán thành bột mịn. Có những bệnh nhân bị tai nạn đầu, mắt lõm sâu xuống thì xử lý thế nào? Tật lê có khả năng kim sinh thủy cho nên nước.
@@ -182,6 +198,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`23:03`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1383s) Với các trường hợp vú có khối u cứng hoặc phụ nữ sau sinh bị tắc sữa không thể xuất sữa ra hết. Hoặc phụ nữ mắc u xơ tử cung đều có thể sử dụng Tật Lê.
 
 [`23:16`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1396s) Tất cả đều có thể dùng Tật Lê. Còn trong nhãn khoa thì Bạch Tật Lê là vị chuyên khoa đặc trị. Vị thuốc này được ứng dụng vô cùng rộng rãi.
+
+## Vị thứ 58: hoàng kỳ
 
 [`23:29`](https://www.youtube.com/watch?v=B_FnBAOZT_0&t=1409s) Vị thứ 58 chính là Hoàng Kỳ. Rất nhiều người tại Đài Loan cũng như Trung Quốc đại lục thường nghĩ Đông y có gì đâu, tôi cũng biết vậy. Nào là Đương Quy, Hoàng Kỳ sắc nước uống, họ coi Đông y.
 

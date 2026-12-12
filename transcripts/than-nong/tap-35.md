@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 35
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Phân biệt cát căn thang, quế chi thang, ma hoàng thang; qua lâu căn, khổ sâm, đương quy, ma hoàng.
+
 Video: https://www.youtube.com/watch?v=37pGI6Jsi6Y
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Cát căn (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=0s) Thang ma cũng như nhiều vị thuốc khác, phần bên trong vốn rỗng. Nên có các lỗ thông giúp hành khí thang ma sinh khí chứ không sinh sinh tinh nếu bệnh nhân tìm đến.
 
@@ -12,6 +18,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`00:26`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=26s) Vị thì sinh tinh. Về phương diện dùng thuốc các nhà kinh phương Nhật Bản đã đơn giản hóa kinh phương. Bởi vì kinh phương vốn là chủ phương tuyệt đối, Đổng Đông Cơ nói, chủ trị chứng gáy cứng đờ. Kèm hen suyễn và tự hãn, chỉ cần nghe bệnh nhân than cứng vùng cổ gáy là dùng được cát căn.
 
 [`00:42`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=42s) Không cần đợi bệnh tiến triển nặng mới dùng. Kẹo cơ bắp ngày càng co giật. Đến lúc cổ cứng gập ra sau không nói được nữa thì đã quá muộn.
+
+## Cát căn thang, quế chi thang, ma hoàng thang
 
 [`00:53`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=53s) Hễ cứng gáy là dùng được ngay, đó là điểm thứ nhất. Điểm thứ hai. Hãy hỏi bệnh nhân có mồ hôi hay không? Cảm mạo này có mồ hôi không?
 
@@ -30,6 +38,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`02:35`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=155s) Phái ôn bệnh thường nói các nhà thương hàn không hiểu về ôn bệnh. Cho rằng Trương Trọng Cảnh chưa từng đến phương Nam nên không thấy vùng thấp nhiệt, tưởng phương Nam không có hàn chứng. Họ nghĩ Trương Trọng Cảnh không hiểu ôn bệnh và trong kinh phương không trị ôn bệnh.
 
 [`02:52`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=172s) Nhưng thực ra bài Cát căn thang mà Trương Trọng Cảnh lập ra chính là bài thuốc hàng đầu trị ôn bệnh. Học thương hàn luận quý vị sẽ thấy rõ điều này. Trương Trọng Cảnh viết cực kỳ xuất sắc. Giờ chúng ta chuyển sang vị thuốc khác.
+
+## Vị thứ 160: qua lâu căn (thiên hoa phấn)
 
 [`03:10`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=190s) Hiện nay bên ngoài có rất nhiều người đang xếp hàng chờ. Vị thứ 160. Qua lâu căn, vị qua lâu căn này. Còn có tên gọi khác là thiên hoa phấn. Thực ra hai tên này nhà thuốc đều bốc cùng một vị, không sao cả. Đây là vị thuốc hàng đầu kinh phương dùng để chữa chứng nhu kình.
 
@@ -67,6 +77,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:46`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=526s) Bạn cứ cho qua lâu thực vào, kể cả chứng phì đại cơ tim đều hiệu quả. Ta không cần quan tâm tên bệnh Tây y, chỉ căn cứ vào triệu chứng lâm sàng. Còn chứng đàm ẩm dẫn đến tiêu khát, chúng ta sẽ dùng qua lâu căn.
 
+## Vị thứ 161: khổ sâm
+
 [`09:08`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=548s) Tiếp theo là vị thuốc thức. Tiếp theo là vị thuốc thứ 161. Khổ sâm. Khổ sâm có phạm vi ứng dụng rất rộng rãi.
 
 [`09:42`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=582s) Khổ sâm vị rất đắng, mọc nhiều ngoài thiên nhiên. Công dụng chính là thanh nhiệt vì tính vốn hàn. Dược tính thuộc nhóm thuốc thanh nhiệt hàn lương. Thuốc tính hàn đều có khả năng trừ Cho nên nếu tiểu tiện buốt rát hoặc cơ thể bị hoàng đản thì đều có thể sử dụng.
@@ -84,6 +96,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:43`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=703s) Khổ sâm ở vùng bẹn đều dùng được, tuy nhiên khổ sâm tính hàn nên bắt buộc phải gặp nhiệt chứng, thấp nhiệt mới được dùng. Hiệu quả của khổ sâm rất tốt. Tôi từng dùng bài thuốc cai thuốc lá có khổ sâm.
 
 [`12:00`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=720s) Vì ngồi lâu làm việc nên vùng bẹn và mông dễ bị thấp nhiệt chàm ngứa. Khổ sâm kết hợp các vị thanh phế hóa đàm giúp triệt tiêu cảm giác thèm thuốc lá.
+
+## Vị thứ 162: đương quy
 
 [`12:10`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=730s) Tự nhiên cai được thuốc, hiệu quả cực kỳ tốt. Nếu nếu là hàn chứng thì tuyệt đối không dùng. Vị thứ 162 Đương quy Đương quy rất phổ biến, nhiều người cho rằng Đông y không hiệu quả.
 
@@ -142,6 +156,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`20:23`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=1223s) Vì mạch máu dưới gan kết nối trực tiếp với đại trường. Can khí muốn sơ thông bế tắc phải dựa vào đại trường. Bởi vậy bí quyết chữa bệnh gan là phải luôn giải quyết vấn đề táo bón.
 
 [`20:42`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=1242s) Thuốc trị bệnh gan giúp hoạt huyết hóa ứ, đào thải chất bẩn từ gan ra ngoài. Kiêng kỵ, người cơ thể quá suy nhược đang bị tiêu chảy phân lỏng không nên dùng đương quy.
+
+## Vị thứ 163: ma hoàng
 
 [`20:54`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=1254s) Vì vị thuốc này có tác dụng nhuận tràng trơn ruột. Vị thứ 163. Mã hoàng tên khác thanh long. Mã hoàng thể chất rất nhẹ nên khi thuốc bốc thẳng lên trên.
 
@@ -202,6 +218,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:03`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=1683s) Cho nên khi dùng ngũ hành để mô tả như kim, mộc, hỏa, thổ, thủy. Khi ta trị kim có phải nhất định phải trị mộc không? Đúng vậy. Trị bệnh ở can có phải trị tỳ không? Ta trị phế, có phải chỉ trị phế không? Trị phế không chỉ đơn thuần là trị phế, cho nên khi trị phế trong các vị trị phế thì ma hoàng có màu xanh chính là khi trị bệnh ở phế ta dùng vị thuốc có màu xanh lá ma hoàng.
 
 [`28:37`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=1717s) Vị thuốc màu xanh nên gọi là thanh long. Sách trên quyển nói chỉ các loại độc phong ngoài da, mẩn ngứa, da tê dại không cảm giác.
+
+## Kiêng phát biểu khi có mụn mủ, đang chảy máu
 
 [`28:49`](https://www.youtube.com/watch?v=37pGI6Jsi6Y&t=1729s) Nếu có thể điều trị được, mọi người nhớ một nguyên tắc khi trị bệnh phế. Nếu trên da có mụn mủ lở mủ như mụn trứng cá hoặc vết thương lở mủ. Như trẻ nhỏ bị mụn nhọt ở ngón tay, ngón chân, trên đầu có mủ, hễ có mụn mủ lở loét.
 

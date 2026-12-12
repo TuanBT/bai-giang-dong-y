@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 39
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Hết bại tương thảo và viêm phúc mạc; bạch tiên bì, lạc thần, tử sâm, cảo bản, thạch vi, tỳ giải, bạch vi.
+
 Video: https://www.youtube.com/watch?v=MsZkyWcnkfQ
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Bại tương thảo (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=0s) Vỡ tung ra thành viêm phúc mạc. Sau đó sẽ đau nhức toàn bộ khu vực này trước khi chuyển thành viêm phúc mạc. Vùng sưng tấy vô cùng đau đớn. Nhưng khi đã vỡ ra, cơn đau liền biến mất do áp lực được giải tỏa, dẫu vậy vùng tổn thương vẫn sẽ rất nóng sốt.
 
@@ -63,6 +69,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:05`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=425s) Nếu dùng một hai tiền chưa dứt đau có thể nâng lên ba bốn tiền cũng không sao. Đây là vị thuốc ứng dụng lâm sàng cực kỳ phổ biến.
 
+## Phân biệt đau thực và đau hư
+
 [`07:21`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=441s) Về các chứng thực thống, các bạn cần ghi nhớ rõ nguyên tắc này. Đông y dựa vào bát cương âm dương biểu lý hư thực hàn nhiệt để biện chứng.
 
 [`07:33`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=453s) Vậy làm sao phân biệt giữa hư và thực? Thực có nghĩa là hữu hình, có vật tích tụ bên trong. Vì có vật bế tắc bên trong nên khi là thực chứng.
@@ -74,6 +82,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:10`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=490s) Ngược lại, ứ chứng thì dùng thuốc bổ hư. Bởi vì hư chứng cũng gây ra đau đớn. Đó là phương pháp vấn chẩn, về thiết chẩn ấn vào thấy đau dữ dội là thực chứng.
 
 [`08:23`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=503s) Vì bên trong có ứ trệ, ấn vào thấy dễ chịu thích xoa bóp là hư thống. Có rất nhiều cách để phân biệt hư và thực trên lâm sàng. Tám tiêu chuẩn âm dương biểu lý hư thực hàn nhiệt chính là quy tắc biện chứng căn bản nhất của Đông y.
+
+## Vị thứ 182: bạch tiên bì
 
 [`08:44`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=524s) Tiếp theo chúng ta tiếp tục vị thứ 182 Bạch Tiên Bì. Chữ Tiên này đúng ra có bộ thảo, sách cổ đôi khi không viết. Chi tiết chữ nghĩa ta không cần quá chi ly.
 
@@ -101,6 +111,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:25`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=745s) Dĩ nhiên chúng ta sẽ kết hợp nhiều vị thuốc như nhân trần. Chi tử nếu táo bón thì thêm đại hoàng phối ngũ bạch tiên bì, nếu bệnh nhân buồn nôn dữ dội ta gia thêm tiểu sài hồ, phương pháp chữa bệnh gan đơn giản như vậy.
 
+## Vị thứ 183: lạc thần (thầy tự khảo chứng)
+
 [`12:50`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=770s) Vị thứ 183, ở đây chúng ta không có mẫu dược liệu này. Lý do là theo khảo chứng của tôi. Vị 183 này chính là cây lạc thần mà chúng ta hay uống trà.
 
 [`13:08`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=788s) Nó mọc khắp nơi trong vườn, còn gọi là lạc thần châu. Hay năng lung thảo, trái tròn vị chua ngọt như xí muội. Uống rất ngon, nếu có ai bảo uống trà lạc thần mà chết người thì thật vô lý.
@@ -117,6 +129,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:09`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=909s) Sau đó người ta sẽ truyền tai nhau rằng mỗi lần bước ra từ phòng khám, tâm trạng đều rất thư thái. Bạn có thể thêm chút đường mía vào cho dễ uống.
 
+## Vị thứ 184: tử sâm
+
 [`15:21`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=921s) Thêm đường mía vào vị trà lại càng thơm ngon. Vị thứ 184 Tử Sâm. Vị thứ 184 Tử Sâm. Về Tử Sâm, Thánh y Trương Trọng Cảnh đã đặc biệt tuyển lựa vị Tử Sâm này.
 
 [`15:44`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=944s) Vị thuốc Tử Sâm trong Thần Nông Bản Thảo Kinh ghi chủ trị tâm phúc tích tụ, hàn nhiệt tích tụ ở hạ sườn. Thế nên tôi mới nói phải tham khảo Kim Quỹ Y Yếu.
@@ -131,6 +145,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:56`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1016s) Nên nếu bệnh nhân thuộc nhiệt chứng thì Tử Sâm hoàn toàn đối chứng. Ngược lại nếu là hàn chứng thì không thích hợp, nắm vững tính hàn nhiệt là vì mục đích đó.
 
+## Vị thứ 185: cảo bản
+
 [`17:13`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1033s) Tiếp theo. Vị thứ 185 Cảo Bản. Vị thuốc này còn có tên gọi khác. Là Quy Thanh, ứng dụng nhiều trong trị bệnh ngoài da và làm mỹ phẩm dưỡng nhan cho phụ nữ.
 
 [`17:37`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1057s) Ngoài ra còn chữa sán khí tích tụ ở nữ giới, âm hộ hàn lạnh đau nhức. Trong phụ khoa ứng dụng rất rộng rãi.
@@ -143,6 +159,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:46`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1126s) Bài thuốc dân gian trị gàu nếu bị gàu quá nhiều. Bạn phối hợp cảo bản với bạch chỉ đồng tỉ lệ để gội đầu.
 
+## Vị thứ 186: thạch vi
+
 [`18:57`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1137s) Đó là nghiệm phương rất hiệu quả, các bạn có thể áp dụng. Vị thứ 186 thạch vi. Đây là hình ảnh cây thạch vi. Thạch vi có hình dáng như thế này. Hãy quan sát cây thạch vi.
 
 [`19:24`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1164s) Thạch vi là vị thuốc chủ trị các chứng lâm bệnh tiểu tiện khó khăn, đái dắt. Thạch vi dùng cho nhiệt chứng là vị thuốc có tính lương.
@@ -150,6 +168,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:47`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1187s) Về tính vị vị ngọt, tính hàn, không độc, trị tiểu tiện không thông do nhiệt. Thuốc lợi niệu cực kỳ tốt, thanh được phế hỏa, thông lợi bàng quang.
 
 [`20:03`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1203s) Chúng ta có rất nhiều vị thuốc có tác dụng lợi niệu tùy trường hợp mà tuyển lựa. Công năng thanh nhiệt, lợi tiểu của nó tương tự các vị thuốc trước.
+
+## Vị thứ 187: tỳ giải
 
 [`20:24`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1224s) Vị thứ 187 Tỳ Giải. Tỳ Giải có hình dáng như thế này. Sắc vàng pha chút sắc trắng, màng sắc hơi trắng. Theo Thần Nông Bản Thảo Kinh, tác dụng cốt lõi của Tỳ Giải là trị can hư, làm mạnh gân xương, củng cố hạ tiêu. Đây là vị thuốc tư bổ rất tốt.
 
@@ -177,6 +197,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:29`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1409s) Chân quyền ghi nhận về công dụng của tỳ giải. Trị lưng chân đau nhức, chân tay tê dại, không co duỗi được. Vi thuốc vừa bổ can vừa bổ thận, chân yếu không có lực đều liên quan đến thận.
 
+## Thuốc khoáng vật và luyện đan
+
 [`23:44`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1424s) Những vị bổ thận như ba kích, nhục thung dung đều giúp trị lưng chân yếu sức. Nhưng so với lưu huỳnh thì lưu huỳnh tác dụng cực kỳ thần tốc, kê một tiền lưu huỳnh.
 
 [`23:57`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1437s) Bằng ăn cả chục củ nhục thung dung hay hàng cân ba kích kê một tiền lưu huỳnh. Hiệu quả vượt xa thảo dược thông thường. Cho nên muốn dứt bệnh nhanh phải dùng lưu huỳnh.
@@ -194,6 +216,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:47`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1547s) Tôi phải luyện khoáng vật thành dạng ăn được để thọ mệnh kiên cố như đất đá. Đá sống được bao lâu chứ? Xuất phát điểm tư duy của họ là như vậy.
 
 [`25:58`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1558s) Cho nên nếu muốn tráng dương, bổ mệnh môn hỏa dùng nhục quế cũng tốt. Ba kích hay nhục thung dung đều tráng dương được, nhưng lưu huỳnh, sinh lưu huỳnh thì mãnh liệt hơn vô cùng. Quan trọng là cách ứng dụng trên lâm sàng.
+
+## Vị thứ 188: bạch vi
 
 [`26:16`](https://www.youtube.com/watch?v=MsZkyWcnkfQ&t=1576s) Tiếp theo, chúng ta tìm hiểu vị thuốc bạch vi trong Thần Nông Bản Thảo Kinh. Hình dáng bạch vi thực tế như thế này.
 

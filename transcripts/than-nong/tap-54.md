@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 54
 
+Phần 10: Hạ kinh: công hạ, trục thuỷ, trục đờm
+
+Hết bạch đầu ông; liên kiều; tảo hưu trị rắn cắn; thạch tằng tằng; hạ khô thảo; nguyên hoa và thập táo thang; mở đầu ba đậu và tẩu mã thang.
+
 Video: https://www.youtube.com/watch?v=uuVDyFH6-kk
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Bạch đầu ông: lý cấp hậu trọng
 
 [`00:00`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=0s) Đồ Long Xuyên từng nói, vị thuốc Bạch Đầu Ông này có thế vươn thẳng lên như cây xài hồ. Chính vì sức thuốc đi thẳng lên trên nên mới chữa được chứng lý cấp hậu trọng, tức là vừa đi vệ sinh xong lại vẫn muốn đi tiếp. Cảm giác cơ vòng hậu môn không co lại được, khiến bệnh nhân rất muốn ngồi lại bồn cầu.
 
@@ -12,6 +18,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`00:35`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=35s) Dược chứng của nó chủ trị chứng nhiệt lỵ, đi ngoài hậu môn nặng trề trệ, gọi là lý cấp hậu trọng. Hậu môn cảm thấy rất nặng nề, không thể khép lại. Tôi giảng như vậy rồi, sau này khi đi lâm sàng, các vị có chết cũng không quên được Bạch Đầu Ông.
 
 [`00:49`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=49s) Vị thuốc này thực sự quá tuyệt vời. Cho đến nay, tôi dùng Bạch Đầu Ông chữa chứng này chưa từng thất bại lần nào.
+
+## Liều, kiêng và phối ngũ bạch đầu ông
 
 [`00:57`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=57s) Chưa từng để thất thủ trước một bệnh nhân nào cả. Vị thứ hai 99 hãy chú ý, liều lượng thông thường là từ một tiền rưỡi đến ba tiền. Về chống chỉ định của Bạch Đầu Ông, nếu bệnh nhân tỳ vị hư hàn thì tuyệt đối không được dùng. Đi ngoài ra thức ăn không tiêu, tức ngoạn cốc bất hóa, chẳng hạn như ăn ngô ra ngô, đó là chứng hàn.
 
@@ -27,6 +35,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:35`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=155s) Nhờ hiểu sâu, nếu trong quá trình lập phương bị thiếu mất một vị, các vị sẽ lập tức nhận ra ngay. Lúc đó tôi bổ sung vào để làm mẫu cho các vị xem, sau này phải dựa vào chính năng lực của các vị. Bởi vậy dược tính nhất định phải nắm thật vững.
 
+## Vị 299–301 đã thất truyền
+
 [`02:49`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=169s) Trong bài Bạch Đầu Ông thang, Bạch Đầu Ông chính là quân dược. Đã là quân dược thì liều lượng dùng phải tương đối nặng hơn. Từ vị 299 đến 301, mấy vị như quỷ cửu, dương đào, nữ thanh đều là những vị thuốc đã thất truyền. Ngay cả người hái thuốc thời nay cũng không còn nhận biết được nữa.
 
 [`03:09`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=189s) Nhưng các vị thuốc này chắc chắn tồn tại ở vùng đó. Sau này chúng ta thấy Trương Trọng Cảnh cũng không dùng đến chúng. Vậy chúng có hiệu quả không? Tôi tin chắc là có hiệu quả, vì đã ghi trong bản thảo kinh thì nhất định có tác dụng, chỉ cần thời gian khai quật lại.
@@ -36,6 +46,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`03:41`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=221s) Nếu những vị thuốc này được chính chúng ta nếm trải và ghi chép lại thì văn phong sẽ rất khác, giống như Đường Tông Hải vậy.
 
 [`03:50`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=230s) Còn cuốn Dược Chứng của Đông Cát Nghĩa Am thì theo hướng đơn giản hóa triệt để, cứ hễ chứng này là dùng vị này. Phân tích dược tính của ông không sâu sắc bằng Đường Tông Hải, vì Đường Tông Hải là người Tứ Xuyên. 80% dược liệu Đông y sản xuất tại Tứ Xuyên, nơi đây là trung tâm giao thương dược liệu lớn nhất.
+
+## Vị 302: liên kiều
 
 [`04:06`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=246s) Ngay cả gấu trúc ở đó cũng rất ôn hòa đáng yêu. Gấu trúc sinh ra ở đó còn ôn hòa như vậy thì các vị biết thuốc nam, thuốc bắc ở đó tốt đến mức nào rồi. Đến loài gấu còn trở nên hiền lành cơ mà. Vị thứ 302 là liên kiều. Liên kiều là vị thuốc chúng ta cực kỳ hay sử dụng.
 
@@ -53,11 +65,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:07`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=427s) Do đó, vị thuốc không mang tính bổ thì người có thể trạng quá hư suy tuyệt đối không dùng. Trong kinh phương có bài Ma Hoàng Liên Kiều Xích Tiểu Đậu Thang ứng dụng vị này.
 
+## Vị 303–305 thất truyền; vị 306: tảo hưu
+
 [`07:21`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=441s) Vị 303, 304 và 305 đều là những vị thuốc đã thất truyền, rất hiếm gặp, cũng giống như nhiều vị thuốc phía trước. Không còn ai nhận biết được nữa, chúng ta hầu như không dùng đến, cho nên chỉ cần đọc qua là được.
 
 [`07:40`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=460s) Đến vị 306. Hãy nhìn vị tảo hưu này, hình dáng của nó như thế này đây. Mọc ra dạng hình thế này, đây chính là tảo hưu. Trong các đơn thuốc ngày xưa, tảo hưu chuyên dùng để giải độc rắn cắn như bị rắn chuông hay rắn cạp nia cắn, đừng dại đi thử nghiệm.
 
 [`08:03`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=483s) Khi nào không có thuốc khác thì hãy dùng, chứ đừng tự dại đi rắn cắn để thử nghiệm. Trên lâm sàng Liều dùng thông thường là ba tiền, đôi khi gặp ca nặng phải dùng đến trọng liều năm tiền. Ngoài ra có thể tán thành bột mịn để bôi ngoài vết thương bị cắn thông thường.
+
+## Thuốc giải độc dùng dạng sắc, không thêm cam thảo
 
 [`08:31`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=511s) Khi dùng thuốc giải độc, các vị phải nhớ nguyên tắc, muốn thuốc phát huy tác dụng nhanh chóng, đạt hiệu quả cấp tốc để trung hòa độc tố, chúng ta bắt buộc phải dùng dạng thuốc sắc.
 
@@ -68,6 +84,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`09:24`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=564s) Khi công phạt bằng các vị thuốc này, chúng ta thường dùng hồng táo để bảo vệ tỳ vị. Tuyệt đối không dùng cam thảo. Kê cam thảo vào là ngoại đạo, làm ảnh hưởng tính mạng người bệnh vì nó làm giảm tốc độ thuốc.
 
 [`09:45`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=585s) Về chủ trị vị tảo hưu giúp giải nhiệt, trị chứng hàn nhiệt và độc rắn cắn. Tác dụng nổi bật nhất của nó chính là trị độc rắn.
+
+## Vị 307: thạch tằng tằng; vị 308–310
 
 [`10:00`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=600s) Vị 307 gọi là thạch tằng tằng. Vị thạch tằng tằng này thời nay người ta cũng ít dược tính của nó có vị mặn.
 
@@ -81,7 +99,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:19`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=679s) Các vị 308, 309, 310 như lộc âm hay đáo ngưu biển. Cả ba vị này hiện nay cũng ít ai nhận biết và hầu như không còn sử dụng.
 
+## Vị 311: hạ khô thảo
+
 [`11:36`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=696s) Vị thứ 311 thì lại cực kỳ phổ biến và ứng dụng vô cùng rộng rãi. Gọi là hạ khô thảo. Hạ khô thảo này chuyên trị các bệnh lý vùng cổ họng, viêm amidan và các khối bướu cổ, phình tuyến giáp.
+
+## Chuyện thổ phỉ và hạ khô thảo nấu trứng
 
 [`12:05`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=725s) Ngày xưa ở vùng Hồng Trạch, Tô Bắc đời sống nhân dân vô cùng nghèo khổ, thời buổi loạn lạc, trộm cắp giặc giã nổi lên nơi. Do dân không có gì ăn, trước mỗi lần thay đổi triều đại đều xuất hiện trộm cướp.
 
@@ -99,9 +121,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`13:48`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=828s) Chứ không phải loại vắc xin Tây y dối trá không có hiệu quả thực sự. Nhưng các vị lưu ý, hạ khô thảo nấu trứng chỉ có tác dụng phòng ngừa khi chưa phát bệnh. Nếu đang trong đợt viêm amidan cấp mà cho uống hạ khô thảo đơn độc thì lại không có tác dụng.
 
+## Hạ khô thảo chỉ phòng, không trị lúc viêm
+
 [`14:05`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=845s) Khi kê đơn chữa viêm amidan, các vị có thể gia thêm hạ khô thảo vào bài thuốc. Chứ nếu dùng riêng một vị hạ khô thảo lúc đang viêm thì không hiệu quả, muốn dùng độc vị này thì phải đảm bảo bệnh nhân hiện tại không bị viêm amidan.
 
 [`14:25`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=865s) Còn cách điều trị viêm amidan cấp thế nào, khi giảng phần châm cứu tôi sẽ hướng dẫn kỹ. Vị hạ khô thảo này mọc bắt đầu từ sau tiết đông chí và đến tiết hạ chí thì tự khô héo. Mùa đông phát triển rất tốt, chuyên trị chứng bướu cổ, sưng tuyến giáp, cho nên chủ trị của nó là vị thuốc yếu hại trị chứng loa lịch, tán kết giải độc.
+
+## Hạ khô thảo: liều và can đởm
 
 [`14:43`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=883s) Trị chứng nhãn châu đau nhức, vì khi tuyến giáp phình to lồi mắt sẽ gây đau lồi mắt. Ta dùng hạ khô thảo khoảng ba tiền đến năm tiền đều rất an toàn. Tác dụng chính của nó là trừ thấp nhiệt và giải trừ khí uất kết.
 
@@ -112,6 +138,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:29`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=929s) Mua năm tiền hạ khô thảo tính ra chi phí rất rẻ. Rẻ như cho, thêm quả trứng gà nữa thì chẳng đáng bao nhiêu tiền.
 
 [`15:43`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=943s) Thấy các vị chọn giữ lại amidan hay chọn ăn hạ khô thảo nấu trứng, sau này nếu tôi thất nghiệp, tôi sẽ ra vỉa hè bán hạ khô thảo luộc trứng gà, rồi treo biển quảng cáo phía sau. Người ta bán trứng cháo trà, còn tôi bán trứng hạ khô thảo.
+
+## Nguyên hoa: tuấn tễ ở thượng tiêu
 
 [`16:03`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=963s) Tiếp theo là một vị thuốc cực kỳ mãnh liệt. Vị nguyên hoa nó cùng nhóm với cam toại và đại kích. Đại kích thì có loại hồng đại.
 
@@ -126,6 +154,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:47`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1067s) Cam toại và đại kích là phần gốc rễ nên nặng, còn nguyên hoa là hoa nên nhẹ hơn. Hoa thì mọc hướng lên trên nên muốn công thủy ở thượng tiêu bắt buộc phải có nguyên hoa.
 
 [`18:05`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1085s) Muốn trục thủy ở vùng tạng phủ trung tiêu thì phải nhờ đến đại kích. Còn muốn trục thủy để khắp cơ thể để xả ra ngoài thì dựa vào các hỗn hợp ba vị này với nhau sẽ tạo ra sức mạnh toàn diện khi uống vào sẽ nôn ra do tác dụng của nguyên hoa ở thượng tiêu.
+
+## Thập táo thang: trên nôn dưới tả; hồng táo
 
 [`18:23`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1103s) Dưới thì đại tiện xả ra toàn nước. Trong bài tập tả thang chữa tràn dịch màng phổi, bệnh nhân uống vào là trên nôn dưới tả.
 
@@ -147,6 +177,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:23`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1223s) Là biết ngay thầy thuốc quên ra đại tảo. Các vị nhớ kỹ quy tắc dùng thuốc thuộc họ hoa lá luôn tác động lên vùng đầu mặt thượng tiêu.
 
+## Tính vị nguyên hoa; bắt cá
+
 [`20:35`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1235s) Tính vị của nguyên hoa là vị cay, tính ấm và có độc. Đừng sợ độc tính của nó vì vào cơ thể tối đa ba tiếng là nó đã bị đào thải sạch ra ngoài chứ không tích tụ lại. Muốn chữa được bạo bệnh thì phải nhờ vào cái độc này. Chủ trị của nguyên hoa là vị thuốc tìm nước trừ đờm, trị thủy thũng, ẩm tích.
 
 [`20:52`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1252s) Danh y Biển Lục ghi chép trị đờm thủy trong ngực sườn, chứng hay nhổ nước bọt. Có những bệnh nhân ngày nào cũng liên tục nhổ nước bọt ra ngoài.
@@ -156,6 +188,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:25`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1285s) Cá ăn phải nguyên hoa là say thuốc nổi ngửa bụng lên ngay. Nếu sau này các vị có bị lạc trong rừng sâu, biết nhận diện cây nguyên hoa, cá ăn phải nó sẽ nổi lên cho các vị vớt. Đó là kiến thức sinh tồn dựa vào Đông y. Thấy hoa quả rừng rớt xuống nước mà cá vẫn sống bình thường thì chứng tỏ không có độc.
 
 [`21:47`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1307s) Y học cổ truyền rất thực tế và giúp con người sinh tồn trong tự nhiên. Chúng ta nghỉ giải lao một chút trước khi tiếp tục.
+
+## Lý Thời Trân và nguyên nhân tràn dịch màng phổi
 
 [`22:01`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1321s) Bây giờ chúng ta tiếp tục tìm hiểu về vị nguyên hoa này. Khi cơ thể có thủy ẩm tích tụ, cần chú ý đến chống chỉ định của nguyên hoa.
 
@@ -183,6 +217,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:48`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1488s) Sở dĩ trước đó nó chưa xâm nhập vào lý là nhờ tỳ vị khí còn khỏe chống đỡ được. Cho nên bệnh không chuyển kinh mà nằm ở bề mặt cơ thể. Nhưng khi gặp sự cố ăn phải thức ăn ôi thiu gây ra ngộ độc thực phẩm. Tiêu chảy liên tục làm cho nguyên khí của tỳ vị bị suy giảm nhanh chóng.
 
+## Thập táo thang dùng bột sống
+
 [`25:09`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1509s) Biểu tà liền nhân cơ hội hãm sâu vào trong, đọng lại ở phế và tạo thành tràn dịch màng phổi. Đây chính là chứng thập tảo thang. Khi chữa chứng này bằng thập tảo thang, tuyệt đối không được dùng liều lượng rón rén như Lý Thời Trân viết. Tôi trích dẫn ra đây không phải để tôn vinh mà để các vị thấy ông ấy không biết trị bệnh lâm sàng.
 
 [`25:32`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1532s) Khi dùng thập tảo thang, các vị cam toại nguyên hoa, đại kích phải dùng dạng bột sống. Lấy 10 quả hồng táo sắc từ hai bát nước còn một bát rồi chiêu bột thuốc uống trực tiếp. Phải dùng đúng quy cách như vậy.
@@ -192,6 +228,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:09`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1569s) Sắc ba bát lấy một bát cùng hồng táo thì xin lỗi, thuốc sẽ không thể tẩy sạch nước tích ở phế. Tuy cũng có tác dụng trục thủy nhưng nó lại đi xuống giải thủy ở hạ tiêu chứ không giải quyết được dịch đọng ở phế.
 
 [`26:26`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1586s) Cho nên bắt buộc phải dùng dạng bột sống. Đọc qua là biết ngay Lý Thời Trân không biết ứng dụng. Sai sót của Lý Thời Trân đã ảnh hưởng đến Đông y suốt mấy trăm năm. Muốn chấn hưng y học cổ truyền phải nhờ vào chúng ta. Giới Đông y hiện nay bị dẫn dắt sai lệch cũng vì ông ấy.
+
+## Vị 313: ba đậu và tẩu mã thang
 
 [`26:45`](https://www.youtube.com/watch?v=uuVDyFH6-kk&t=1605s) Ngay cả cơ quan quản lý y tế cũng tin theo một cách mù quáng, thật sự rất sai lầm. Vị tiếp theo, vị thứ ba 13 là ba đậu. Sở dĩ có tên ba đậu vì loại hạt này sinh trưởng ở vùng đất Ba Thục, Thổ Tư Xuyên. Nguồn gốc tên gọi là như vậy.
 

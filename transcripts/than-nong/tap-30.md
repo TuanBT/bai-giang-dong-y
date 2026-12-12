@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 30
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt
+
+Cá chép và mật cá chép; hạt sen, hồng táo, nho, phúc bồn tử, khiếm thực; thầy bàn về thực dưỡng vị ngọt nhạt.
+
 Video: https://www.youtube.com/watch?v=TnlKPhbpqjc
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Lý ngư (cá chép) tiếp
 
 [`00:00`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=0s) Tức là loài cá chép đen giống cá chép này vốn sống ở môi trường nước ngọt. Tức là loài cá chép đen giống cá chép này vốn sống ở môi trường nước ngọt. Có người khảo chứng rằng, chữ lý ngư chính là con mọt sách được nhắc tới trong sách cổ.
 
@@ -49,6 +55,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:23`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=323s) Bản thân cá chép không trừ thấp mà chỉ bài thủy, còn nước tích tụ bên trong vốn do thấp sinh ra. Thấp trệ mới hóa thành thủy, cho nên phải kết hợp cả bài thủy và trừ thấp mới hiệu quả. Nhất định phải đồng thời bài xuất cả thấp lẫn thủy. Phần trước ta đã học mạch truật hay thương truật đều trừ thấp, đều có thể phối hợp dùng.
 
+## Cá chép nướng nhồi bạch phàn
+
 [`05:45`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=345s) Thuốc bài thủy ngoài trạch tả còn có trư linh, xa tiền tử. Trị chứng thủy thũng trướng mãn còn có một cách chế biến khác. Mổ bụng cá chép bỏ nội tạng rồi nhồi bột bạch phàn sống vào bên trong.
 
 [`06:04`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=364s) Ngày xưa người ta dùng màng mỡ hoặc màng mỡ lợn bọc lại. Ngày nay các vị dùng giấy bạc bọc kín, tuyệt đối không cho nước muối để giữ độ tươi.
@@ -62,6 +70,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`06:52`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=412s) Cá được vùi sâu và nướng chín om trong tro nóng. Những tri thức này giúp bảo vệ sức khỏe hàng ngày. Tri thức này giúp kéo dài tuổi thọ được lưu truyền từ đời này sang đời khác.
 
 [`07:07`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=427s) Học đông y vừa thú vị vừa mang lại giá trị to lớn. Loại đất ấy có thể tuần hoàn sử dụng lại. Dùng đất bùn dưới ruộng lúa sạch cũng được.
+
+## Vị thứ 130: lý ngư đảm (mật cá chép)
 
 [`07:25`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=445s) Làm theo cách này tốc độ bài thủy sẽ cực kỳ nhanh chóng. Vị ý ngư đảng mật cá chép ngày xưa dùng nhỏ mắt để trị. Đục thủy tinh thể mắt sưng đau đỏ rát.
 
@@ -78,6 +88,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:54`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=534s) Vị này có tác dụng minh mục, rất tốt cho mắt. Các loại túi mật đều tốt cho mắt vì can khai khiếu ra mắt, can và đờm có quan hệ biểu lý.
 
 [`09:05`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=545s) Đúng như sách Đông y ghi chép. Đường Tông Hải có nói về mật cá chép. Vị đắng đắc thủy tính là vị thuốc chính để thanh giải can đờm hỏa, các phương thuốc phối ngũ. Các vị có thể tham khảo thêm.
+
+## Vị thứ 131: ngẫu thực kính (hạt sen)
 
 [`09:23`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=563s) Khi nào cần thanh can đờm hỏa thì dùng mật cá chép. Vị tiếp theo, ngẫu thực kính. Ngẫu thực kính chính là hạt sen.
 
@@ -139,6 +151,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:53`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1073s) Hoặc thêm một ít hoài sơn vào hoặc nấu chung với ruột heo. Dùng ruột heo lấy tạng bổ tạng để tránh táo bón, đó là kinh nghiệm cổ truyền.
 
+## Vị thứ 132: đại táo (hồng táo)
+
 [`18:08`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1088s) Tiếp theo là vị thứ 132. Trước khi giảng vị này, các vị xem qua mẫu thuốc. Hồng táo. Lưu khi dùng hạt sen nên bỏ tâm xanh ở giữa để tránh phiền táo.
 
 [`18:29`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1109s) Bỏ tâm đi sẽ không bị bồn chồn bứt bối. Hạt sen dùng làm thuốc thường là được thông tâm. Đây là hồng táo táo đỏ.
@@ -179,6 +193,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:37`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1417s) Sự phân biệt giữa hồng táo và hắc táo các vị đọc thêm trong sách. Hắc táo còn gọi là lan táo. Cổ phương có bài Đại Táo Thang trị lịch tiết phong đau khớp.
 
+## Vị thứ 133: bồ đào (nho)
+
 [`23:54`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1434s) Kinh phương có bài Thập Táo Thang cũng lấy tên từ vị hồng táo này. Vị thứ 133 Bồ đào chính là quả nho. Quả nho Quả nho này là trái cây bổ dưỡng thường ăn. Sách bản thảo không đưa các quả tính hàn lạt vào. Nho có công dụng dược tính riêng. Sách thần nông bản thảo kinh ghi chép đại táo, bồ đào đều là những hoa quả dưỡng sinh thượng hạng.
 
 [`24:45`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1485s) Nho rất tốt cho sức khỏe hằng ngày. Nên chọn loại nho thuần chủng tự nhiên, ăn cả vỏ lẫn hạt. Nuốt cả vỏ lẫn hạt rất tốt.
@@ -192,6 +208,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:48`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1548s) Khi làm việc mệt mỏi, gân chân co quắp có thể dùng chút đường mía hoặc ăn nho. Ăn nho rất bổ dưỡng cho cơ thể. Không nên tùy tiện uống các loại vitamin tổng hợp nhân tạo.
 
 [`26:04`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1564s) Quả nho tự nhiên cực kỳ tốt. Cấm kỵ ăn quá nhiều dễ gây bồn chồn bứt bối. Mọi thực phẩm nếu ăn quá liều lượng đều có thể gây phản ứng không tốt.
+
+## Vị thứ 134: bồng lôi (phúc bồn tử)
 
 [`26:33`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1593s) Cần ăn với liều lượng vừa phải. Tiếp theo là vị thứ 134. Vị thứ 134 là phong lôi, chữ này phát âm là lôi. Ngày nay gọi là phúc bồn tử.
 
@@ -208,6 +226,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:19`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1699s) Sách Quả Áo Viết bổ hư tục tuyệt, hai vợ chồng muốn sinh con mà thể trạng hư hàn thì đều có thể ra thêm phúc bồn tử, trọng lượng từ một chỉ đến ba chỉ tùy theo thể trạng bệnh nhân.
 
 [`28:32`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1712s) Cấm kỵ, người tiểu tiện ngắn đỏ, đau nhiệt chứng viêm nhiễm không nên dùng. Khi có nhiệt chứng hoặc sưng đau phải dùng thuốc công kiên.
+
+## Vị thứ 135: kê đầu thực (khiếm thực)
 
 [`28:44`](https://www.youtube.com/watch?v=TnlKPhbpqjc&t=1724s) Vị kê đầu thực ở trang 135, kê đầu thực chính là khiếm thực. Nó còn gọi là kê đầu mễ. Kê đầu mễ. Vị thứ 134 chính là phòng lội. Tức phúc bồn tử hình dáng như thế này.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 12
 
+Phần 3: Thượng kinh: các vị bổ chính
+
+Kiêng kỵ của sinh địa; bạch truật so với thương truật, thỏ ty tử và ngưu tất.
+
 Video: https://www.youtube.com/watch?v=JyAFBI56ZAM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Địa hoàng (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=0s) Các chứng bệnh về thủy thủng đều có thể sử dụng. Thầy Từ Linh Thai cho rằng, sinh địa có tác dụng bổ huyết và lương huyết. Về liều lượng thì rất linh hoạt, vị không độc nên có thể dùng từ hai tiền, bốn tiền cho tới liều lớn hai, ba lạng. Ví dụ khi bệnh nhân bị huyết lưu dùng liều cao cũng không sao.
 
@@ -12,6 +18,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`00:30`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=30s) Khi có hàn thì tuyệt đối không nên dùng sinh địa như đã giảng, âm hư khác hoàn toàn với hàn chứng. Nếu bên trong vừa âm hư vừa có hàn dùng sinh địa sẽ khiến tỳ vị trệ yếu.
 
 [`00:42`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=42s) Uống vào chẳng những không tiêu hóa được mà còn gây hại. Phần chú giải của Ngô Khắc Tiềm ở phía sau chư vị có thể tham khảo để hiểu rõ hơn. Hiện nay trên thị trường có ba loại sinh địa.
+
+## Vị thứ 25: bạch truật
 
 [`01:01`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=61s) Mỗi loại có công năng khác biệt đôi chút, chư vị xem thêm trong giáo trình là được. Vị thứ 25 chúng ta thảo luận về bạch truật.
 
@@ -109,6 +117,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:57`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=777s) Bởi thế Đông y là một kho tàng vô giá. Ở trang 32 từ Linh Thai Y Bạch truật bổ tỳ bổ khí, thương truật tháo thấp phát hãn.
 
+## Bạch truật và thương truật
+
 [`13:12`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=792s) Bạch truật và thương truật khác nhau thế nào khi cùng tháo thấp? Hai vị này có thể phối hợp trong cùng một bài thuốc.
 
 [`13:20`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=800s) Cùng một cây thảo dược, phần củ rễ bên dưới là bạch truật còn phần thân cành phía trên là thương truật. Dùng thân cành là thương truật, dùng rễ là bạch truật.
@@ -126,6 +136,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`14:41`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=881s) Dùng kết hợp đồng thời. Khi bệnh nhân tích thủy nặng, dùng cả thương truật lẫn bạch truật, bạch truật trừ thấp. Kết hợp phục linh dẫn nước ra ngoài, còn thương truật tăng cường thảo thấp.
 
 [`15:00`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=900s) Khi tỳ thấp trệ nặng, bạch truật khu phong trừ thấp vùng tỳ vị, còn thương truật hướng lên vùng đầu mặt. Sự phối hợp nằm ở cơ chế đó.
+
+## Kiêng kỵ của bạch truật
 
 [`15:09`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=909s) Kiêng kỵ khi dùng bạch truật, người âm hư hỏa táo, tân dịch thiếu hụt hoặc mắc chứng cốt chưng, nóng trong xương, người bị cốt chưng.
 
@@ -146,6 +158,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:30`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=1050s) Bản thảo kinh được viết từ thời xưa nên có những chi tiết chỉ dùng để tham khảo trên lâm sàng. Gặp người âm hư huyết thiếu, tôi vẫn kê thuốc bổ âm như nhân sâm, sinh địa.
 
 [`17:47`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=1067s) Kết hợp bạch truật nếu bệnh nhân biếng ăn, tuy nhiên hễ dùng bạch truật thì bệnh nhân phải có dấu hiệu thấp trệ. Chỉ cần rêu lưỡi dày bệu, đau khớp do thấp hay bụng tích thấp là đều có thể đưa bạch truật vào đơn.
+
+## Vị thứ 26: thỏ ty tử
 
 [`18:02`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=1082s) Vị thứ 26 Thỏ Ty Tử. Thỏ Ty Tử dùng khéo thì rất tốt, dùng sai dễ phản tác dụng. Khi đọc bản thảo kinh cần đặc biệt lưu ý chi tiết. Tẹo nữa chư vị sẽ hiểu lý Bản thảo kinh ghi thỏ ty tử cay, vị cay chủ về phát tán, nhuận và hành hành.
 
@@ -176,6 +190,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:24`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=1284s) Nhưng người bị liệt dương thực sự dùng thỏ tinh tử lại giúp hồi phục rất tốt. Do đó chức năng sinh lý bình thường tuyệt đối không dùng.
 
 [`21:37`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=1297s) Trong phần kiêng kỵ ghi thỏ tinh tử gặp rượu sẽ tăng hiệu lực, sao với rượu thì lực bổ càng mạnh, người bị liệt dương.
+
+## Vị thứ 27: ngưu tất
 
 [`21:47`](https://www.youtube.com/watch?v=JyAFBI56ZAM&t=1307s) Tinh trùng ít dùng rất tốt. Cần cẩn thận khi sử dụng vị thuốc này. Vị thứ 27 ngưu tất. Tên gọi ngưu tất phản ánh hình dáng của vị thuốc.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 18
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Thiên ma; am lư tử, thi thực, linh chi, quyển bách, thanh đại và xuyên khung.
+
 Video: https://www.youtube.com/watch?v=AAKW7kbHHRU
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Thiên ma (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=0s) Hoặc sau khi bị tai nạn chấn thương dẫn đến co giật, chúng ta sẽ dùng thiên ma. Giống như hiện nay, khi tuyến đường sắt Thanh Tạng thông xe.
 
@@ -29,6 +35,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:36`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=156s) Bởi vì nó có khả năng tư nhuận tân dịch, giúp làn da trở nên tươi nhuận. Về phần ghi chú phía sau, Lý Đông Viên có nói, can hư bất túc thì dùng Thiên Ma xuyên khung.
 
+## Vị thứ 47: am lư tử
+
 [`02:47`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=167s) Những gì đã có sẵn trong sách thì để mọi người tự đọc là được. Tiếp theo là vị thuốc thứ 47 gọi là Am Lư Tử. Đây là vị thuốc chuyên dùng trong thương khoa của Đông y.
 
 [`03:05`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=185s) Trong thương khoa, vị thuốc này chủ trị hoạt huyết hóa ứ, chữa xuất huyết ngũ tạng. Chấn thương do té ngã va đập, đây là vị thuốc có vị rất đắng.
@@ -46,6 +54,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:52`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=292s) Bong tróc từng vảy, bệnh nhân bảo thưa thầy vùng da này của tôi trông như da rắn hay bị bong vảy trắng. Đó chính là dấu hiệu trong phần bụng có ứ huyết. Bên trong ổ bụng đang tích tụ ứ huyết.
 
 [`05:09`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=309s) Vì thế ở nhiều vị trí chúng ta có thể nhận biết được nếu bệnh nhân khai báo. Có ứ huyết thì nhất định gây đau đớn như đau tức vùng ngực, tất cả đều do ứ huyết gây ra.
+
+## Vị thứ 48, 49: tích mịch tử, thi thực
 
 [`05:26`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=326s) Vị thuốc thứ 48 gọi là Tây Mật Tử, rất ít khi được sử dụng. Xem nguyên bản trong Thần Nông Bản Thảo Kinh, đến nay không còn mấy ai nhận biết được vị thuốc này, chỉ cần đọc tham khảo. Bản thân tôi chưa từng sử dụng vị thuốc này, vị thuốc thứ 49 mà chúng ta đề cập đến.
 
@@ -67,6 +77,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:16`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=496s) Vị thi thực này về cho dùng thử xem sao. Đây là vị thuốc mang tính tư bổ, Trương Trọng Cảnh không dùng đến nhưng quý vị có thể dùng làm thuốc bổ để trí tuệ minh mẫn hơn. Dù sao thì đây cũng là một vị thuốc quý đúng không nào?
 
+## Vị thứ 50: linh chi
+
 [`08:32`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=512s) Tiếp theo là vị thuốc thứ 50. Ngày xưa chúng ta thường hay dùng linh chi, linh chi. Linh chi bao gồm sáu loại xanh, đỏ, vàng, trắng, đen và tử chi màu tím.
 
 [`08:50`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=530s) Tất cả các loại linh chi đều là thuốc tư bổ dưỡng sinh, giúp bổ sung khí lực, dưỡng tâm thận, bồi bổ cả ngũ tạng can, tâm, tỳ, phế, thận.
@@ -80,6 +92,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`10:01`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=601s) Có ứng nghiệm hay không còn tùy thuộc vào cơ địa mỗi người. Tuy nhiên, việc linh chi rất tốt cho sức khỏe là điều hoàn toàn chắc chắn. Còn dược lý hiện đại cho rằng linh chi trị được ung thư. Chứa chất này, chất nọ thì tôi chỉ tham khảo bởi vì tính dược của linh vốn rất bình hòa, nhẹ nhàng, không thể dùng làm chủ lực để công phá bệnh nặng.
 
 [`10:22`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=622s) Trong lý luận Đông y, chữa trị triệt để bệnh tật đã khó nhưng giúp phòng bệnh tăng thọ, ngăn ngừa bệnh phát sinh và nâng cao chức năng ngũ tạng lục phủ thì linh chi làm rất tốt. Nó giúp tăng cường công năng tạng phủ, còn chữa bệnh cấp tính lại là câu chuyện khác.
+
+## Vị thứ 51: quyển bách
 
 [`10:41`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=641s) Vị thuốc thứ 51, vị thuốc thứ 51 gọi là quyển bách. Vị thuốc quyển bách này trong phụ khoa rất hay được sử dụng.
 
@@ -112,6 +126,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`13:56`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=836s) Quy tắc này không chỉ riêng với Quyển Bách mà hầu như tất cả các vị thuốc Đông y hễ sao chế chín thì nghiêng về chỉ huyết, dùng sống thì chuyên về hoạt huyết hóa ứ và phá huyết, tác dụng phá huyết khi dùng sống cực kỳ mạnh mẽ.
 
 [`14:09`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=849s) Quý vị có thể thắc mắc, cùng một vị thuốc tại sao vừa có thể thông huyết, hoạt huyết lại vừa có thể cầm máu? Đông y là như vậy đấy. Đông y luôn thiết lập lại sự cân bằng âm dương cho cơ thể, cho nên khi bổ chỗ thiếu, tả chỗ thừa, người tiểu tiện không thông sẽ thông được.
+
+## Vị thứ 52: thanh đại (lam thực)
 
 [`14:23`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=863s) Người bị tiểu dắt tiểu dắt thì cũng vị thuốc đó lại chữa khỏi hả? Thuốc đông y luôn sở hữu đặc tính kỳ diệu như thế. Tiếp theo là vị thuốc thứ 52 trong Thần Nông Bản Thảo Kinh.
 
@@ -188,6 +204,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:02`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=1502s) Còn Lam Điện là phần vôi lắng đọng bên dưới Lam Thất, bôi chữa chứng hói đầu hay mụn nhọt lở loét ở trẻ em. Đều rất hiệu quả, khả năng giải độc cực kỳ mạnh mẽ.
 
 [`25:13`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=1513s) Cho nên vị Lam Thất chính là thanh đại của chúng ta, công dụng chủ yếu là như vậy. Quý vị nhớ có thể bôi ngoài lẫn uống trong thông thường. Khi cho uống trong, chúng ta hòa bột thế nào? Vì liều lượng chỉ từ ba phân đến ngũ phân rất nhỏ. Sau khi sắc thuốc thang xong, quý vị rót nước thuốc ra rồi cho thẳng bột thanh đại vào miệng chiêu với nước thuốc, tuyệt đối không cho bột thanh đại vào nồi sắc cùng các vị thuốc khác, phải dùng sống trực tiếp thì sức giải độc mới mạnh nhất.
+
+## Vị thứ 53: xuyên khung
 
 [`25:44`](https://www.youtube.com/watch?v=AAKW7kbHHRU&t=1544s) Vị thuốc thứ 53 là vị thuốc mà cả Thương Hàn phái lẫn Ôn Bệnh phái đều rất hay sử dụng, tần suất dùng đến nhiều nhất.
 

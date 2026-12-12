@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 6
 
+Phần 1: Nhập môn: dược tính, năm vị, bào chế; Phần 2: Thượng kinh: thuốc đá
+
+Kiêng kỵ theo vị, cách đặt tên thuốc, các phép bào chế và vị thuốc đầu tiên: đan sa.
+
 Video: https://www.youtube.com/watch?v=DjXRP7oxCw4
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ăn quá một vị thì hại
 
 [`00:00`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=0s) Đều là warfarin cả, người ta dùng nó để diệt chuột đấy. Đây hoàn toàn là sự thật. Vậy giữa việc uống nước đường mía và dùng warfarin, quý vị chọn cái nào?
 
@@ -39,6 +45,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:55`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=235s) Quý vị thấy đấy, có rất nhiều cách vi diệu như vậy. Cho nên khi ăn uống, chúng ta phải thu nhận đủ ngũ vị và giữ cho ngũ vị cân bằng.
 
+## Nhìn hình, nếm vị mà biết thuốc
+
 [`04:06`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=246s) Tuy đối không nên ăn thiên lệch vị nào. Thuốc vốn có hình dáng, tính chất, khí vị riêng và đường kinh quy thuộc. Có vị nhờ hình dáng tương đồng mà vào kinh, có vị nhờ tính chất, khí vị hay hạt giống tương đồng.
 
 [`04:22`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=262s) Đạo lý tự nhiên đó có thể dùng ý niệm để thấu hiểu ở phần đầu Thần Nông Bản Thảo Kinh. Điểm nhân đã truyền lại nguyên tắc lựa chọn và hình khí của dược liệu.
@@ -59,6 +67,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:22`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=382s) Tự khắc suy ra được ngay. Còn nếu cà chua màu đen tức là đã bị thối. Tính chất của dược liệu. Và thực phẩm nếu theo quy luật này, chỉ qua quả cà chua là quý vị đã ngộ ra.
 
+## Thuốc được đặt tên thế nào
+
 [`06:42`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=402s) Thuốc Đông y có loại đặt tên theo ngoại hình như nhân sâm, câu kỷ, có loại theo màu sắc. Như hoàng liên, hắc sâm, hắc sâm màu đen, hoàng liên màu vàng rực.
 
 [`06:55`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=415s) Khi sắc hoàng liên, nồi thuốc cũng dính màu vàng. Sắc hoàng liên mà không vàng là hàng giả. Không có tác dụng, đã bị lừa rồi.
@@ -76,6 +86,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:11`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=491s) Lại có loại đặt tên theo mùa hay tiết khí như hạ khô thảo, khoản đông hoa, hạ khô thảo. Đến mùa hè là héo khô còn khoản đông hoa đến mùa đông lại nở.
 
 [`08:22`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=502s) Lại có loại đặt tên theo công năng chữa bệnh như hà thủ ô ngàn năm qua. Vẫn là đen tóc hay cốt toái bổ giúp bổ xương.
+
+## Bào chế bằng lửa
 
 [`08:33`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=513s) Làm liền xương gãy giúp xương mau lành. Giúp xương phục hồi trở lại. Trước khi giới thiệu chi tiết từng vị thuốc tôi xin giới thiệu sơ qua các phương pháp bào chế. Phàm là dược liệu phương pháp dùng lửa bào chế gồm bốn loại, ở đây thiếu một chữ.
 
@@ -98,6 +110,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:12`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=672s) Tại sao phải sao với đất? Vì đôi khi ta muốn tăng dược tính hướng tỳ nên dùng đất vàng. Tùy mục đích điều trị mà chọn loại đất thích hợp.
 
 [`11:30`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=690s) Như bạch truật sao đất vàng để bổ tỳ vị, sao đất đỏ giúp trừ dịch tích tụ quanh tâm, đó là những kỹ thuật ứng dụng.
+
+## Bào chế bằng nước và phụ liệu
 
 [`11:41`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=701s) Cam thảo dùng chín là để dược tính trở nên hòa hoãn. Dùng sống thì dược tính mạnh mẽ, phát huy nhanh hơn. Hỏa chế có bốn phương pháp, thủy chế có ba phương pháp.
 
@@ -143,6 +157,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:32`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=1112s) Vì nếu đang phiền táo mà ăn hạt sen còn tâm thì sẽ càng bồn chồn hơn nên khi kê đơn ghi bỏ tâm. Để tránh tác dụng phụ này.
 
+## Chọn dược liệu
+
 [`18:50`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=1130s) Đó là các nguyên tắc cốt yếu trong bào chế. Về nguồn gốc dược liệu. Dược liệu gốc xuất xứ từ Tứ Xuyên rất tốt, chất lượng tuyệt hảo.
 
 [`19:10`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=1150s) Nhưng giá tại nguyên sản địa lại rất rẻ. Giá trị bị dìm xuống rất thấp. Nông dân bán ra không được bao nhiêu, nông dân nơi sản xuất là vất vả nhất.
@@ -164,6 +180,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:39`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=1299s) Vì trọng lượng sau khi sao sẽ bị sai lệch. Quý vị cần hết sức lưu ý. Dùng thuốc phải nắm vững âm dương mới chữa được bệnh.
 
 [`21:56`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=1316s) Khi phối hợp tăng giảm các vị thuốc cơ thể sẽ chuyển biến theo, đó là đặc tính âm dương của dược tính. Phần lời mở đầu đã giới thiệu xong kiến thức căn bản.
+
+## Vị thứ nhất: đan sa (chu sa)
 
 [`22:21`](https://www.youtube.com/watch?v=DjXRP7oxCw4&t=1341s) Về thần nông bản thảo kinh, chọn dược liệu, tính vị, ngũ vị, quy kinh vững nền tảng này. Bây giờ ta đi vào vị thuốc đầu tiên của phần thượng kinh.
 

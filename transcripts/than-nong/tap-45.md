@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 45
 
+Phần 8: Trung kinh: chi tử, hậu phác, sừng và côn trùng
+
+Hết lộ phong phòng; biệt giáp, giải (cua), tử tô diệp, thiền thoái, giá trùng, ô tặc ngư cốt, bạch cương tàm.
+
 Video: https://www.youtube.com/watch?v=mkL8pHR5fM4
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Lộ phong phòng (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=0s) Khi tiếp xúc với các vị thuốc động vật, hầu hết chúng ta đều phải qua bào chế. Như vị Lộ Phong Phòng tốt nhất phải qua bào chế mới dùng.
 
@@ -42,6 +48,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:08`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=248s) Quan trọng nhất là ứng dụng điều trị các khối u ở vú, giải trừ chứng nhũ nham, ung thư vú. Ứng dụng Lậu phong phòng mang lại hiệu quả rất cao.
 
 [`04:20`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=260s) Trong ghi chép của Tô Công, nước sắc Lậu phong phòng có thể làm tan sự ứ trệ sữa giúp các cục sữa đọng lâu ngày vón cứng như cục đá tiêu tán và đẩy ra ngoài.
+
+## Vị thứ 233: biệt giáp (mai ba ba)
 
 [`04:37`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=277s) Đó chính là tác dụng của Lậu phong phòng. Cho nên các bạn nhớ kỹ vị ngọt mặn, tính bình. Tiếp theo là những vị thuốc công kiên rất mạnh chuyên dùng trong điều trị ung thư. Vị thứ 233 Biệt giáp tức là mai con ba ba.
 
@@ -95,6 +103,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:47`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=707s) Liều dùng bình thường từ hai, bốn tiền có thể tăng lên năm tiền, thậm chí dùng trọng tễ bảy, tám tiền. Tức dùng liều mạnh.
 
+## Vị thứ 234: giải (cua đồng)
+
 [`11:57`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=717s) Khi kê đơn ta ghi là chế biệt giáp tức vị thuốc đã qua bào chế. Định từng hai 34 con cua. Tức giải cua. Ngày xưa có một điển cố rất hay. Đôi vợ chồng mới cưới sửa sang lại tân phòng.
 
 [`12:31`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=751s) Toàn bộ nhà cửa đồ đạc đều được sơn mới. Sau khi cô dâu chú rể chuyển vào ở thì bắt đầu phát bệnh. Xô cao không dứt, da mặt đỏ gay.
@@ -109,6 +119,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:12`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=852s) Ta nên chọn loại cua đồng béo tốt. Các loại giáp xác. Dùng trong đông y hầu hết đều lấy từ nguồn nước ngọt, tính vị vị mặn tính hàn của lớp nhẹ. Chủ trị tán huyết, giải kết, sơ thông can khí, trị dị ứng ngộ độc.
 
+## Tử tô diệp giải độc hải sản
+
 [`14:36`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=876s) Nếu ăn quá nhiều cua dẫn đến bị ngộ độc thì giải thế nào khi ăn món Nhật? Họ luôn kèm lá tía tô và tô diệp.
 
 [`14:55`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=895s) Trong đông y tử tô diệp dùng để hành khí. Tử tô diệp giúp giải độc hải sản khi ăn đồ sống. Bạn có thể lấy lá tía tô cuộn với cá sống rồi chấm gia vị ăn trực tiếp.
@@ -118,6 +130,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:28`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=928s) Mọi người cần nhớ ngộ độc cua hay dị ứng tôm cá. Gây ngứa da là nghĩ ngay tới tử tô diệp mua về sắc nước uống.
 
 [`15:38`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=938s) Lá tía tô phơi khô rất nhẹ, mua một hai cân là được cả bao lớn. Uống nước tử tô diệp hoặc tán bột mịn ăn đều giúp giải độc.
+
+## Vị thứ 235: thiền thoái (xác ve) và xà thoái
 
 [`15:49`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=949s) Khi bị dị ứng mẩn ngứa do hải sản rất hiệu quả. Vị thứ 235 thiền thoái. Thiền thoái chính là xác con ve sầu.
 
@@ -130,6 +144,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:35`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1055s) Lượng dược liệu rất nhiều. Đó chính là vỏ ve bám trên thân cây. Ở Florida có rất nhiều xà thoái xác rắn lột vì rắn ở đó rất nhiều, rất đa dạng chủng loại. Còn ở Đài Loan thì thiền thoái lại rất sẵn. Tuy sản địa có thể dùng xà thoái hoặc thiền thoái để trị bệnh về da.
 
 [`17:59`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1079s) Thiền thoái giúp thanh phong tán hỏa, hoàn toàn không độc. Khi trị bệnh ngoài da, không cần quá cứng nhắc phân biệt biểu lý hàn nhiệt.
+
+## Vị thứ 236: giá trùng (sùng đất)
 
 [`18:09`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1089s) Hễ da bị chàm ngứa hoặc vảy nến nặng. Muốn tái tạo da mới thì đều có thể phối ngũ thiền thoái, một kích thích sinh da và thay da cũ, hãy nhớ ngay đến Thiền thoái. Vị thứ hai 236, Trãi trùng.
 
@@ -155,6 +171,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:43`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1243s) Trên lâm sàng tôi có gia giảm linh hoạt, kiểm chứng thấy hiệu quả chữa bệnh tốt hơn hẳn. Trãi trùng chủ yếu dùng trong bài thuốc này.
 
+## Vị thứ 237: ô tặc ngư cốt (hải phiêu tiêu)
+
 [`20:58`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1258s) Sùng đất thường sống ở những chỗ đất ẩm mục. Vị thứ 237 Ô tặc ngư cốt hải phiêu tiêu. Tên cũ gọi là Ô tặc ngư cốt.
 
 [`21:15`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1275s) Tên thông dụng hiện nay là Hải phiêu tiêu. Hải phiêu tiêu chính là mai con mực xốp màu trắng. Hình dáng trông giống như chiếc ván lướt sóng thu nhỏ.
@@ -164,6 +182,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:55`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1315s) Về mặt bổ dưỡng nó giúp bổ can. Thuốc bổ can đều giúp sáng mắt vì can khai khiếu ra mắt. Bản thân Ô tặc ngư cốt có vị mặn.
 
 [`22:11`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1331s) Tính hơi ấm không độc, bổ can, thông kinh lạc, trị chứng hư lao mất huyết. Thể chất xốp nhẹ, dùng liều một hai tiền là phù hợp.
+
+## Vị thứ 238: bạch cương tàm
 
 [`22:23`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1343s) Đó chính là Hải phiêu tiêu. Cần phân biệt với tạng phiêu tiêu, tức tổ bọ ngựa dùng để bổ thận. Vị thứ hai 38 bạch cương tằm.
 
@@ -178,6 +198,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`23:53`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1433s) Ngoài công dụng làm mờ sẹo, bạch cương tằm còn trị các chứng đinh nhọt ăn sâu dưới da. Khi đắp bột bạch cương tằm lên nốt đinh nhọt cứng, nó có khả năng rút chân đinh độc ra ngoài.
 
 [`24:14`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1454s) Trên nhọt ăn sâu đến đâu cũng hút sạch độc tố ra. Do đó chủ yếu dùng làm thuốc đắp ngoài dạng bột. Còn khi dùng uống trong, bạch cương tằm được dùng nhiều nhất để trị chứng đau đầu.
+
+## Bạch cương tàm (nhắc lại)
 
 [`24:33`](https://www.youtube.com/watch?v=mkL8pHR5fM4&t=1473s) Trị đau đầu cực kỳ hiệu nghiệm. Sách Bản Kinh ghi trị trẻ em kinh giật, khóc đêm, trừ tam trùng, tẩy nốt thâm đen, giúp da mặt hồng hào tươi trẻ. Bạch cương tằm là con tằm vôi vị mặn cay.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 14
 
+Phần 3: Thượng kinh: các vị bổ chính
+
+Phần cuối sài hồ và cách phối thuốc; mạch môn đông, độc hoạt, sa tiền tử và mộc hương.
+
 Video: https://www.youtube.com/watch?v=ipcmI_LsV-8
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Sài hồ (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=0s) Nhất định phải chịu được cảm giác buồn nôn. Nôn nào, buồn nôn chính là chỉ định của Sài Hồ. Ngoài ra ngực sườn trướng mãn cũng chắc chắn dùng Sài Hồ. Tức là vùng giữa hai mạn sườn cảm thấy cực kỳ chướng đau, chúng ta sẽ dùng đến Sài Hồ.
 
@@ -12,6 +18,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`00:35`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=35s) Dù là viêm gan B, viêm gan C, ung thư gan hay xơ gan đều dùng đến Sài Hồ. Sài Hồ rất tốt, trong trường hợp sỏi mật chúng ta cũng sẽ dùng đến Sài Hồ. Tất nhiên còn phải phối hợp thêm các vị thuốc khác, tôi sẽ lần lượt giới thiệu đến quý vị sau.
 
 [`00:51`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=51s) Sài Hồ được ứng dụng cực kỳ rộng rãi, đây là vị thuốc thuộc kinh Thiếu Dương. Về chống chỉ định, nếu người thể hư khí bốc lên gây nôn hoặc âm hư hỏa nhiệt bốc lên trên.
+
+## Cách phối thuốc cho hư nhiệt, thực nhiệt
 
 [`01:07`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=67s) Điều này tương đối khó hiểu, tôi xin đưa ra một khái niệm đơn giản để quý vị dễ hình dung. Đông y ngày xưa rất hay dùng các thuật ngữ như dương hư hoặc âm hư.
 
@@ -38,6 +46,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`03:59`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=239s) Khi có thức ăn tích trệ hay đờm ứ bên trong, vùng sườn bên chính là vị trí của túi mật. Đảm tạng vốn đảm nhận chức năng hỗ trợ tiêu hóa cho cơ thể.
 
 [`04:10`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=250s) Cho nên khi đau mạn sườn, uất kết tích tụ ở đây, ta dùng sài hồ để giải uất. Giúp sơ can giải trệ. Vì vậy hầu như trong việc điều trị các bệnh về gan mật chúng ta đều sử dụng sài hồ, tần suất dùng sài hồ là cực kỳ nhiều.
+
+## Vị thứ 32: mạch môn đông
 
 [`04:31`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=271s) Vị thuốc thứ 32 Mạch môn đông. Trong Cổ Phương có bài Mạch Môn Đông thang, đây là bài thuốc chuyên trị ho. Bản thân vị Mạch Môn Đông này khác với Thiên Môn Đông, tính chất không hoàn toàn giống nhau.
 
@@ -93,6 +103,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:16`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=676s) Bởi vì trong cơ thể con người lúc nào cũng sinh nhiệt, dùng mạch môn đông rất an toàn. Tóm lại, công dụng cốt lõi của nó là thanh phế và nhuận phế.
 
+## Vị thứ 33: độc hoạt
+
 [`11:29`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=689s) Những vị thuốc thuộc hàng thượng phẩm trong bản kinh đều có thể dùng như thực phẩm hàng ngày. Vị thuốc thứ 33, độc hoạt. Vị độc hoạt này và khương hoạt có dược tính rất gần nhau.
 
 [`11:51`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=711s) Đông y ngày xưa, khi nghiên cứu các bài thuốc khu phong chuyên dùng để chữa trị chứng phong, thuộc tính của phong là làm cơ bắp co giật hoặc đau nhức khớp xương có tính chất di chuyển. Ví dụ hôm nay đau vai trái, hôm sau đau vai phải, hôm sau nữa lại đau khớp gối.
@@ -140,6 +152,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:53`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=1073s) Cho nên thông qua xúc chẩn ta có thể phân biệt được ngay. Phần chú giải phía sau của Đường Tông Hải viết rất hay, quý vị nên tham khảo thêm.
 
 [`18:05`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=1085s) Ông ấy đặt độc hoạt và thiên ma lên so sánh, bây giờ ta nắm căn bản về độc hoạt trước, lát nữa học tới thiên ma.
+
+## Vị thứ 34: sa tiền tử
 
 [`18:14`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=1094s) Chúng ta sẽ đối chiếu lại. Vị thuốc 34. Sa tiền tử. Quý vị có biết tại sao lại gọi là sa tiền tử không? Bởi vì loại cây này có đặc tính rất buồn cười, nó cực kỳ thích mọc trên đống phân trâu phân bò. Con trâu con bò ngày xưa chuyên kéo xe trên đường, vừa kéo xe đi vừa thải phân ra dọc đường.
 
@@ -190,6 +204,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`23:53`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=1433s) Nhờ đó Sa tiền tử cũng giúp tráng thận ích tinh. Cho nên trong các bài thuốc nổi tiếng như Ngũ tử diễn tông hoàn của các danh y đời trước chế ra đều có Sa tiền tử, ta hoàn toàn có thể kế thừa và ứng dụng bởi vì các vị thuốc dòng hạt đều có tác dụng bổ tinh.
 
 [`24:10`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=1450s) Như Phúc bồn tử, Thỏ ty tử đều bổ tinh, việc tráng dương lại là chuyện khác, nhưng nếu tinh khí suy thiếu thì ta dùng hạt để bổ tinh. Còn về lá cây Sa tiền, công dụng cũng tương tự như hạt Sa tiền tử, đều có khả năng thanh nhiệt.
+
+## Vị thứ 35: mộc hương
 
 [`24:29`](https://www.youtube.com/watch?v=ipcmI_LsV-8&t=1469s) Nhưng thông thường trên sàng chúng ta hay dùng hạt sa tiền tử hơn. Vị thuốc thứ 35 trong nhiều trường hợp chọn bệnh chúng ta đều dùng vị thuốc này.
 

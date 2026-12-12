@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 13
 
+Phần 3: Thượng kinh: các vị bổ chính
+
+Lấy thông làm bổ; ngưu tất, ích mẫu, ngọc trúc, phòng quỳ và sài hồ.
+
 Video: https://www.youtube.com/watch?v=Wddg0VSKi2k
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ngưu tất (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=0s) Quý vị không cần phân biệt đây là hàn chứng hay nhiệt chứng, chỉ cần quan sát hiệu quả ứng dụng thực tế. Ngưu tất có khả năng hành huyết, chuyên trị các chứng đau nhức xương khớp và tổn thương tổ chức cơ thể. Vị thuốc này không những hoạt huyết mà còn bồi bổ, đồng thời ích can thận, cường gân cốt.
 
@@ -38,6 +44,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`03:21`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=201s) Thổ Ngưu Tất khác với Ngưu Tất chính thống ta hay dùng. Thổ Ngưu Tất hoàn toàn không có tác dụng bồi bổ mà thuần túy là công hạ phá huyết. Khi vùng bụng có ứ huyết, chẳng hạn như khi đá bóng vô tình đá trúng.
 
 [`03:36`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=216s) Bổ hạ của nam giới gây đau đớn dữ dội và tụ máu bên trong. Tuy có các bài như Đào Nhân Thừa Khí Thang để công hạ nhưng nếu dùng đơn vị thuốc thì Thổ Ngưu Tất rất hiệu quả. Ngoài ra với phụ nữ có khối u tích tụ ở tử cung hay buồng trứng, Thổ Ngưu Tất giúp giảm đau ứ rất tốt.
+
+## Vị thứ 28: ích mẫu
 
 [`03:59`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=239s) Nhìn chung Thổ Ngưu Tất và Ngưu Tất có công năng khác nhau. Tiếp theo là vị thứ 28. Vị số 28 Nhưng thực tế khi kê đơn chúng ta thường ghi là x mẫu. Đúng vậy, ít khi viết xung ý tử. Trong bản kinh gọi là xung ý nhưng ngoài thị trường ta thường dùng tên x mẫu thảo.
 
@@ -91,6 +99,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`10:32`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=632s) Chẳng cần phải cất công sang tận hàng châu hái, cứ ngắt lá dã đắp lên là được. Nơi hoang dã ứng biến linh hoạt như vậy không sao cả.
 
+## Bàn về viêm tai giữa
+
 [`10:43`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=643s) Cây tươi mọng nước vắt lấy nước cốt có thể trị viêm tai. Tuy nhiên, khi trị viêm tai giữa, tôi thường dùng bài xạ hương phản thạch tán mà tôi đã chia sẻ. Không nhất thiết phải ép nước X mẫu thảo nhỏ vào tai để rửa.
 
 [`11:00`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=660s) Ta chỉ cần thổi bột thuốc vào tai để giữ cho tai luôn khô ráo phản thạch. Đóng vai trò như chất làm khô, còn xạ hương có tính thông thấu cực mạnh, khi thổi vào tai sẽ len lỏi khắp tai trong. Hút sạch độ ẩm, mủ trệ và dịch nhầy, làm bên trong hoàn toàn khô ráo.
@@ -104,6 +114,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:58`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=718s) Rồi Tây y lại đặt ống thông mủ, hẹn 6 tháng sau tự rơi ra. Ý họ là ít nhất giữ chân bệnh nhân được 6 tháng không bỏ đi đâu được. Viêm tai giữa không cần xịt tai, giữ cho tai trong khô ráo vài ngày.
 
 [`12:13`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=733s) Là là tượng viêm nhiễm tự động biến mất, viêm nhiễm lui đi vì đông y chúng ta đã triệt hạ môi trường sống của bệnh. Chúng ta đâu có nói là diệt khuẩn bao giờ, mỗi khi tây y muốn công kích đông y đều vu cho chúng ta nói chuyện diệt khuẩn, trong khi đông y chưa bao giờ có khái niệm vi khuẩn.
+
+## Vị thứ 29: ngọc trúc
 
 [`12:28`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=748s) Họ chỉ muốn gán ghép cho chúng ta. Vị X mẫu thảo này có ứng dụng rất rộng rãi, vị thứ 29 là ngự y hay còn gọi là Ngọc Trúc. Khi ra hiệu thuốc, quý vị cứ kê Ngọc Trúc.
 
@@ -153,6 +165,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:37`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=1117s) Đúng không nào? Cho nên ngọc trúc cực kỳ hữu dụng, bản kinh có ghi vị mặn. Khác với vị ngọt của ngọc trúc, Đường Dung Xuyên nhận định thuốc trừ phong đều trừ được thấp, ngọc trúc trừ phong nên nhuận táo rất tốt.
 
+## Vị thứ 30: phòng quỳ
+
 [`18:59`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=1139s) Vị ngọt dưỡng kim sinh tân dịch, tất cả các chứng phế kim khô táo đều dùng ngọc trúc rất tốt. Vị thứ 30 gọi là phòng quỳ, đây là tên trong bản thảo kinh những năm gần đây.
 
 [`19:20`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=1160s) Rất ít người sử dụng phòng quỳ, một số vị thuốc trong bản thảo kinh ngày nay không còn ai nhận biết nữa. Đến thời nhà Minh, Lý Thời Trân viết bản thảo cương mục.
@@ -164,6 +178,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`20:02`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=1202s) Đời ông nội có thể biết, đời bố còn tí ấn tượng, đến đời con thì đông y không ai dùng nên mai một mất.
 
 [`20:09`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=1209s) Vị thuốc này còn gọi là lê cái, ít khi sử dụng, ra tiệm thuốc mua phòng quỳ chưa chắc đã có. Quý vị tham khảo nội dung trong sách là được. Những vị thuốc quan trọng chúng ta sẽ nhấn kỹ hơn.
+
+## Vị thứ 31: sài hồ
 
 [`20:25`](https://www.youtube.com/watch?v=Wddg0VSKi2k&t=1225s) Đó là vị Phòng Quy, vị thứ 31, chữ cổ viết thế này. Chữ hiện đại chính là Sài Hồ. Sài Hồ. Sài Hồ. Là vị thuốc chuyên trị bệnh ở kinh Thiếu Dương.
 

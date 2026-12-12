@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 57
 
+Phần 11: Phụ lục: những vị thầy bổ sung
+
+Hết thiếu máu; đào nhân gây mụn; hạnh nhân; phục bối; khổ qua; thuỷ cần; bì chỉ (cuối bản kinh); phụ lục: thanh diêm, kha tử, hồng hoa, chi chu, xích tiểu đậu.
+
 Video: https://www.youtube.com/watch?v=GGfma5LTXG4
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Thiếu máu: lời thầy về Tây y và viên sắt
 
 [`00:00`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=0s) Cho nên nếu muốn chiếu cố cả ba tạng này cùng lúc thì phải phục hồi chức năng tạo huyết. Khi chức năng tạo huyết hồi phục rồi, Tây y đến nay đối với bệnh thiếu máu vẫn bó tay. Tây y không chữa dứt điểm thiếu máu nên khoảng 1 tháng lại tiêm cho bạn một mũi vitamin B12.
 
@@ -14,6 +20,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`00:37`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=37s) Tây y nghĩ uống viên sắt là bổ sắt nhưng thà bạn ăn chút rau bina có khi hiệu quả bổ sắt có tốt hơn nhiều. Cho nên Tây y vốn không biết cách chữa thiếu máu.
 
 [`00:51`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=51s) Khi chúng tôi kê các vị thuốc hoạt huyết hóa ứ kết hợp đi vào kinh can, tâm, tỳ thì huyết dịch sẽ tự khắc được bồi bổ đầy đủ.
+
+## Đào nhân dễ gây mụn
 
 [`01:00`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=60s) Về điều này tôi có viết phần chú giải ở phía sau, các thầy thuốc trẻ thường không chú ý tới. Chẳng hạn như có một cô gái là đối thủ tình trường của bạn, bạn thấy cô ấy rất xinh đẹp mà cô ấy lại bị đau bụng kinh thế là bạn cho thêm nhiều đào nhân vào bài thuốc.
 
@@ -27,15 +35,21 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:18`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=138s) Đừng cho mẹ vợ uống quá nhiều đào nhân, kẻo bà lại bảo hơn 60 tuổi rồi mà vẫn mọc mụn. Uống thuốc xong tự nhiên nổi mụn trứng cá, thủ phạm chính chính là đào nhân.
 
+## Dược Trưng của Yoshimasu Tōdō về đào nhân
+
 [`02:29`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=149s) Chắc chắn là đào nhân, bỏ đào nhân ra thì mụn lặn, cho vào thì mụn mọc lại nên tôi nắm rất rõ. Về cuốn Dược Trưng. Sách Dược Trưng của Yoshimasu Tōdō phái Cổ Phương Nhật Bản ghi đào nhân chủ trị ứ huyết, đau thắt bụng dưới, chữa trường ung và kinh nguyệt không thông.
 
 [`02:47`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=167s) Khi bị trường ung có ứ huyết, ta cần hoạt huyết hóa ứ nên dùng đào nhân khi ruột tích huyết. Dầu tự nhiên trong đào nhân giúp nhuận tràng, đẩy máu ứ ra ngoài cực kỳ hiệu quả.
 
 [`03:00`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=180s) Còn phần phía sau nói ăn nhiều đào nhân gây chướng bụng, sinh mụn nhọt. Các bạn tự tham khảo là được, không quá quan trọng. Việc đào nhân có chút độc tính thì không cần bận tâm. Những điều cấm kỵ ngày xưa khi thực sự dùng đến đơn thuốc thì đừng bị gò bó, cần dùng cứ dùng, đừng để cấm kỵ trói buộc tay chân.
 
+## Vị hạnh nhân
+
 [`03:24`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=204s) Đó là đào nhân, tiếp theo chúng ta nói về hạnh nhân. Trong bản thảo có ghi chép về vị hạnh nhân này. Hạnh nhân là nhân của quả mơ, sách ghi có chút độc tính cũng chính vì điều này. Mà phái nam y hiện đại không dám dùng, bạn bảo dùng ba tiền, họ liền kêu hạnh nhân có độc sao dùng ba tiền được.
 
 [`03:48`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=228s) Người ta vẫn ăn món đậu hũ hạnh nhân đấy thôi. Có bao giờ nghe ai ăn đậu hũ hạnh nhân mà chết chưa? Hạnh nhân rất ngon. Đằng sau hạnh nhân còn có một câu chuyện thời kháng chiến chống Nhật ở vùng Đông Bắc.
+
+## Chuyện lao phổi ở Đông Bắc
 
 [`04:00`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=240s) Lúc đó có rất nhiều bị lao phổi. Không có thuốc chữa thì phải làm sao? Có một ông lão bảo một thanh niên đang bị lao phổi ho ra máu.
 
@@ -48,6 +62,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`05:11`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=311s) Họ mổ ra thấy phế nang tổn thương trong phổi đều được chất của hạnh nhân làm liền lại. Chức năng phổi hồi phục hoàn toàn, hạnh nhân đã kết bao làm lành các vết rách phế nang.
 
 [`05:22`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=322s) Vết sẹo và ổ tổn thương cũ đều được hạnh nhân bao bọc lại nên hạnh nhân có hiệu quả kỳ diệu như vậy. Những ghi chép thời Thế chiến II này vô tình xác minh Đông y chúng ta hoàn toàn chính xác.
+
+## Hạnh nhân: tuyên phế, nhuận tràng
 
 [`05:37`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=337s) Hạnh nhân tính ấm tương đối ôn hòa, vị ngọt đắng. Hạnh nhân là vị thuốc hàng đầu để tuyên phế trừ đàm. Trương Trọng Cảnh dùng hạnh nhân rất nhiều để tuyên thông phế khí và trừ đàm khi phế khí không tuyên thông.
 
@@ -71,6 +87,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:04`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=484s) Thường thấy máu xuất hiện là do trước đó đã có đàm tích tụ. Do đó hạnh nhân trừ được đàm nên mới chỉ huyết được. Cốt lõi là dọn sạch đàm để máu trở về đúng vị trí. Nguyên nhân chủ yếu nằm ở chỗ đó.
 
+## Kiêng hạnh nhân; đậu hũ hạnh nhân
+
 [`08:19`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=499s) Về cấm kỵ, tính hạnh nhân thiên về hơi nhiệt, tương tự đào nhân. Ăn nhiều dễ nổi mụn nhưng chế biến thành đậu hũ hạnh nhân thì khác vì đậu hũ có thể thanh nhiệt giải độc.
 
 [`08:32`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=512s) Đông y ngày xưa hay dùng đậu hũ ví như Từ Hi Thái Hậu. Muốn ăn bột ngọc trai làm đẹp nhưng ngọc trai có độc tính nhẹ, người ta dùng một lớp đậu hũ làm nền rồi rải ngọc trai lên. Người ta dùng một tấm vải cotton hứng ngọc trai để dễ thu gom.
@@ -79,11 +97,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:04`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=544s) Bên dưới là đậu hũ, bên trên phủ thêm lớp vải che ngọc trai ở giữa rồi đặt tiếp một lớp đậu hũ. Đậu hũ có tính chất rất kỳ diệu, các sản phẩm từ đậu giải được nhiệt độc. Cho nên dùng đậu hũ chế biến hạnh nhân lại trị được mụn trứng cá.
 
+## Vị 354: phục bối
+
 [`09:20`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=560s) Tính nhiệt của nó sẽ bị triệt tiêu. Thế nên ăn đậu hũ hạnh nhân thì không vấn đề gì cả. Tiếp theo là vị thuốc thứ 354 Phục Bối.
 
 [`09:34`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=574s) Phục Bối chính là Tiểu Đậu Hoa, loại này ngày nay rất ít dùng. Chủ trị tâm trung áo nông, tức ngực phiền muộn trốn thắt lại, thay vào đó ta dùng Đạm Đậu Xỉ.
 
 [`09:47`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=587s) Trương Trọng Cảnh dùng bài Chi Tử Đậu Xỉ Thang điều trị chứng mất ngủ do hư chứng. Mất ngủ ở thể hư, vị này hiện không dùng nữa, ta dùng Đạm Đậu Xỉ thay thế.
+
+## Khổ qua và phân loại thuỷ thũng
 
 [`09:59`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=599s) Vị thứ 350 Vị khổ qua này khác mướp đắng Đài Loan, đừng lấy mướp đắng Đài Loan làm thuốc nhé. Vị đắng chút độc quả và hạt của nó dùng làm thuốc.
 
@@ -107,6 +129,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:38`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=758s) Do thương tổn bẩm sinh hoặc hoàng đản gây ngạt mũi, đọc cho biết vì khổ qua. Hiện nay rất ít khi dùng đến. Có lẽ phải đến Sơn Tây mới thấy, nhìn chung đây xếp vào nhóm thực phẩm.
 
+## Vị 356: thuỷ cần; vị 357: bì chỉ
+
 [`13:01`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=781s) Vị thứ 356 là thủy cần. Cần Tây mọc trên đất liền là loại rau ta hay ăn, còn thủy cần mọc dưới nước là thủy cần.
 
 [`13:11`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=791s) Dài và nhỏ mảnh như lá trúc. Đó chính là thủy cần. Thủy cần có tác dụng giải nhiệt, cầm máu và kiện vị rất tốt, cầm máu cực kỳ hiệu quả.
@@ -114,6 +138,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`13:26`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=806s) Vị ngọt, tính bình. Dược tính hòa hoãn, thủy cần thường dùng làm món ăn bài thuốc. Ví dụ giải rượu, chữa trẻ em sốt cao hoặc tiểu ra máu.
 
 [`13:45`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=825s) Đây là thực phẩm dưỡng sinh, ăn thường xuyên rất tốt. Vị cuối cùng 357 là bì chỉ, vị này cực kỳ hiếm dùng. Hầu như ngày nay không còn ai sử dụng. Toàn bộ bản thảo kinh có khoảng 360 vị, phía sau thiếu mất vài vị. Do thất truyền dùng một số trang để chống.
+
+## Phụ lục: thanh diêm
 
 [`14:08`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=848s) Nhưng người thời nay không còn nhận biết được vị thuốc đó nữa. Đến Đến cuối cùng làm phần bổ sung. Để bù đắp thiếu sót của Thần Nông và Thảo Kinh. Đưa thêm các vị thuốc này vào thì coi như toàn bộ dược vị trong Thương Hàn Kim Quỹ các bạn đã nắm trọn.
 
@@ -143,6 +169,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:44`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1064s) Toại và khiên ngưu tử phối ngũ rất thú vị, dùng riêng cam toại bệnh nhân sẽ nôn mửa chịu không nổi. Dùng riêng khiên ngưu tử thì gây tiêu chảy, đau bụng dữ dội, nhưng kết hợp hai vị lượng bằng nhau thì bệnh nhân không khó chịu gì, nước ứ xả ra ngoài, phân nát xả ra, tiểu tiện cũng thông nhưng chủ yếu đi ngoài ra hết, nhớ kiêng tuyệt đối muối ăn.
 
+## Kha lê lặc (kha tử)
+
 [`18:01`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1081s) Vị thứ hai là kha lê lặc hạt kha tử, cổ phương có bài kha lê lặc tán. Hạt kha tử sinh trưởng ở Quảng Đông, quả có sáu cạnh rất giống sử quân tử.
 
 [`18:12`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1092s) Tính vị đắng, chua, chát, tính ấm không độc. Vị chua chát nên thuộc nhóm sáp trường chỉ bảo phế điều khí. Trương Trọng Cảnh dùng kha tử chữa chứng khí lỵ, tức bệnh nhân đánh rắm.
@@ -160,6 +188,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:47`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1187s) Cho nên cần dùng thuốc vị chua có tính thu liễm bắn ra giống như giấm chua để cho niêm mạc quản thu liễm ở họng. Khổ tử trong đông y chính là giấm chua.
 
 [`19:56`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1196s) Khổ tử của đông y là giấm ăn, siêu thị bán sẵn rồi. Loại giấm chua đó chính là khổ tử. Đó là cơ chế chua để thu liễm, niêm mạc sưng co lại bốn phía thì họng lập tức khai thông.
+
+## Hồng hoa
 
 [`20:20`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1220s) Đó là tác dụng thù liễm. Vị thuốc tiếp theo là hồng hoa. Thần nông bản thảo kinh không ghi chép hồng hoa, loại này mọc ở nhiều nơi miền Bắc.
 
@@ -187,6 +217,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:42`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1422s) Trong khi dùng tạng hồng hoa chỉ cần năm phân đến một tiền là đủ, lực mạnh gấp nhiều lần. Nhưng hàng thật rất khó tìm.
 
+## Chi chu (nhện)
+
 [`23:53`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1433s) Đó là vị hồng hoa. Vị thứ tư là chi chu con nhện. Đối với vị chi chu này phải tìm loại nhện to bụng, màu xám đen, răng màng lưới hình tròn. Đi bắt nhện làm thuốc, hãy chọn con bụng to màu xám đen, răng lưới tròn. Trong Cổ Phương Trương Trọng Cảnh cũng dùng chi chu.
 
 [`24:25`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1465s) Quy định phải lấy con nhện răng lưới ở góc tây nam ngôi nhà. Phải cầm la bàn đi đo, không tìm ở góc đông nam.
@@ -200,6 +232,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:31`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1531s) Tô cung nói đốt thành than chữa chứng bụng căng ở trẻ nhỏ. Dùng các vị thuốc từ côn trùng để chống lại ký sinh trùng đường ruột. Con nhện trị được các loại trùng tích trong bụng.
 
 [`25:44`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1544s) Đông y có rất nhiều vị thuốc tẩy giun sán hiệu quả. Dùng thuốc tẩy giun tây y cũng được vì mục đích là diệt giun sán. Tẩy xong giun thì thôi, tẩy một hai lần là đủ rồi.
+
+## Xích tiểu đậu
 
 [`26:01`](https://www.youtube.com/watch?v=GGfma5LTXG4&t=1561s) Đông y cũng có thuốc tẩy giun sán rất tốt. Các phần cấm kỵ phía sau các bạn tự đọc trong sách. Vị thứ năm là xích tiểu đậu, đậu đỏ hạt nhỏ.
 

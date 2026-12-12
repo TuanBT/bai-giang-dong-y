@@ -1,0 +1,2774 @@
+{
+ "1": {
+  "tom_tat": "Mở đầu: vì sao phải học dược tính, tên thuốc, dạng thuốc, liều lượng thời Hán và pháo chế.",
+  "muc": [
+   [
+    0,
+    "Vì sao giảng Thần Nông Bản Thảo Kinh"
+   ],
+   [
+    158,
+    "Chọn lọc vị thuốc, không ôm đồm"
+   ],
+   [
+    296,
+    "Vị thuốc là vũ khí, bài thuốc là chiến thuật"
+   ],
+   [
+    495,
+    "Tên thuốc phải rõ ràng"
+   ],
+   [
+    889,
+    "Thang, tán, hoàn, cao, đan"
+   ],
+   [
+    1132,
+    "Liều lượng thời Hán"
+   ],
+   [
+    1373,
+    "Dùng sống hay pháo chế"
+   ],
+   [
+    1538,
+    "Quân thần tá sứ; phương lẻ và phương chẵn"
+   ]
+  ]
+ },
+ "2": {
+  "tom_tat": "Kinh phương cần dược tính chính xác; ngũ vị, ngũ sắc quy vào ngũ tạng và tính thu liễm của vị chua.",
+  "muc": [
+   [
+    0,
+    "Kinh phương đòi hỏi hiểu đúng từng vị"
+   ],
+   [
+    321,
+    "Ba công dụng của thuốc"
+   ],
+   [
+    459,
+    "Thầy bàn về ngành dược"
+   ],
+   [
+    655,
+    "Không có thuốc vẫn còn cách khác"
+   ],
+   [
+    812,
+    "Tên bệnh cổ trong Bản Kinh"
+   ],
+   [
+    1008,
+    "Ngũ vị quy vào ngũ tạng"
+   ],
+   [
+    1175,
+    "Thuốc có độc"
+   ],
+   [
+    1366,
+    "Ngũ sắc quy vào ngũ tạng"
+   ],
+   [
+    1621,
+    "Vị chua thu liễm"
+   ]
+  ]
+ },
+ "3": {
+  "tom_tat": "Công dụng của các vị đắng, ngọt, cay, mặn, đạm; âm dương và đường đi lên xuống của thuốc.",
+  "muc": [
+   [
+    0,
+    "Vị đắng: tả hạ, làm cứng, làm khô"
+   ],
+   [
+    127,
+    "Vị ngọt: bổ, hoà, hoãn"
+   ],
+   [
+    226,
+    "Vị cay: phát tán, làm nhuận"
+   ],
+   [
+    326,
+    "Vị mặn: làm mềm khối cứng"
+   ],
+   [
+    438,
+    "Vị đạm, và chuyện muối"
+   ],
+   [
+    599,
+    "Thầy bàn về ăn uống, thuốc lá"
+   ],
+   [
+    785,
+    "Âm dương của thuốc: khí và vị"
+   ],
+   [
+    1165,
+    "Thăng giáng phù trầm"
+   ],
+   [
+    1591,
+    "Bộ phận cây quyết định đường đi"
+   ],
+   [
+    1725,
+    "Thuốc nhẹ, thuốc nặng và liều dùng"
+   ]
+  ]
+ },
+ "4": {
+  "tom_tat": "Xem hình thể, màu, vị mà đoán đường đi của thuốc; cách phối các vị và phép bổ tả năm tạng.",
+  "muc": [
+   [
+    0,
+    "Nặng nhẹ, rỗng đặc, khô nhuận"
+   ],
+   [
+    132,
+    "Bộ phận cây và đường đi"
+   ],
+   [
+    188,
+    "Màu và vị quy vào kinh nào"
+   ],
+   [
+    410,
+    "Các vị phối với nhau"
+   ],
+   [
+    517,
+    "Bổ tả tạng can"
+   ],
+   [
+    711,
+    "Đừng chữa theo tên bệnh"
+   ],
+   [
+    965,
+    "Bổ tả tạng tâm"
+   ],
+   [
+    1170,
+    "Bổ tả tỳ, phế, thận"
+   ],
+   [
+    1398,
+    "Chọn thuốc khi gặp phong, nhiệt"
+   ],
+   [
+    1525,
+    "Nhiệt đến cực thì xử trí ra sao"
+   ]
+  ]
+ },
+ "5": {
+  "tom_tat": "Chọn khí vị theo từng thứ tà khí, tương sinh tương khắc giữa các vị và năm điều kiêng.",
+  "muc": [
+   [
+    0,
+    "Ôn bệnh trong Thương Hàn Luận"
+   ],
+   [
+    99,
+    "Gặp phong và nhiệt"
+   ],
+   [
+    246,
+    "Trừ thấp"
+   ],
+   [
+    342,
+    "Hoả khác nhiệt"
+   ],
+   [
+    557,
+    "Táo, hàn và vị đạm"
+   ],
+   [
+    699,
+    "Tương sinh và màu thuốc"
+   ],
+   [
+    874,
+    "Tương khắc: ăn quá một vị thì hại"
+   ],
+   [
+    1267,
+    "Năm điều kiêng"
+   ],
+   [
+    1396,
+    "Thầy bàn về thuốc chống đông và đường"
+   ]
+  ]
+ },
+ "6": {
+  "tom_tat": "Kiêng kỵ theo vị, cách đặt tên thuốc, các phép bào chế và vị thuốc đầu tiên: đan sa.",
+  "muc": [
+   [
+    0,
+    "Ăn quá một vị thì hại"
+   ],
+   [
+    246,
+    "Nhìn hình, nếm vị mà biết thuốc"
+   ],
+   [
+    402,
+    "Thuốc được đặt tên thế nào"
+   ],
+   [
+    513,
+    "Bào chế bằng lửa"
+   ],
+   [
+    701,
+    "Bào chế bằng nước và phụ liệu"
+   ],
+   [
+    1130,
+    "Chọn dược liệu"
+   ],
+   [
+    1341,
+    "Vị thứ nhất: đan sa (chu sa)"
+   ]
+  ]
+ },
+ "7": {
+  "tom_tat": "Đan sa, vân mẫu, ngọc, nhũ đá, phèn và diêm tiêu: nhóm thuốc đá đầu sách.",
+  "muc": [
+   [
+    0,
+    "Đan sa: liều dùng"
+   ],
+   [
+    166,
+    "Bệnh “truyền thi” và thói quen gia đình"
+   ],
+   [
+    402,
+    "Đan sa dùng ngoài; cấm kỵ"
+   ],
+   [
+    539,
+    "Vị thứ 2: vân mẫu"
+   ],
+   [
+    957,
+    "Vị thứ 3: ngọc"
+   ],
+   [
+    1164,
+    "Vị thứ 4: thạch trung nhũ (nhũ đá)"
+   ],
+   [
+    1384,
+    "Vị thứ 5: phàn thạch (phèn)"
+   ],
+   [
+    1579,
+    "Vị thứ 6: tiêu thạch (diêm tiêu)"
+   ]
+  ]
+ },
+ "8": {
+  "tom_tat": "Mang tiêu, hoạt thạch, thạch đảm, không thanh và vũ dư lương.",
+  "muc": [
+   [
+    0,
+    "Tiêu thạch (tiếp)"
+   ],
+   [
+    37,
+    "Vị thứ 7: phác tiêu, mang tiêu"
+   ],
+   [
+    784,
+    "Vị thứ 8: hoạt thạch"
+   ],
+   [
+    1043,
+    "Vị thứ 9: thạch đảm (đảm phàn)"
+   ],
+   [
+    1183,
+    "Vị thứ 10: không thanh, tăng thanh"
+   ],
+   [
+    1410,
+    "Vị thứ 11: vũ dư lương"
+   ]
+  ]
+ },
+ "9": {
+  "tom_tat": "Phân biệt thực, hàn, nhiệt qua chứng táo bón; thái ất dư lương, bạch thạch anh, tử thạch anh và thạch chi.",
+  "muc": [
+   [
+    0,
+    "Vị mặn đậm và mặn nhẹ"
+   ],
+   [
+    73,
+    "Thuốc khoáng: nặng thì trấn xuống"
+   ],
+   [
+    150,
+    "Thực, hàn, nhiệt qua chứng táo bón"
+   ],
+   [
+    587,
+    "Vị thứ 13: thái ất dư lương"
+   ],
+   [
+    738,
+    "Vị thứ 14: bạch thạch anh"
+   ],
+   [
+    1140,
+    "Vị thứ 15: tử thạch anh"
+   ],
+   [
+    1409,
+    "Dương hư và âm hư"
+   ],
+   [
+    1531,
+    "Bào chế thạch anh"
+   ],
+   [
+    1605,
+    "Vị thứ 16: thạch chi (xích thạch chi)"
+   ]
+  ]
+ },
+ "10": {
+  "tom_tat": "Thạch xương bồ, cúc hoa, nhân sâm, cùng phần cuối của xích thạch chi và hai khoáng chữa mắt.",
+  "muc": [
+   [
+    0,
+    "Xích thạch chi (tiếp)"
+   ],
+   [
+    216,
+    "Vị thứ 17, 18: bạch thanh, biển thanh"
+   ],
+   [
+    347,
+    "Vị thứ 19: thạch xương bồ"
+   ],
+   [
+    946,
+    "Vị thứ 20: cúc hoa"
+   ],
+   [
+    1254,
+    "Vị thứ 21: nhân sâm"
+   ]
+  ]
+ },
+ "11": {
+  "tom_tat": "Kiêng kỵ của nhân sâm; thiên môn đông, cam thảo và địa hoàng.",
+  "muc": [
+   [
+    0,
+    "Nhân sâm (tiếp)"
+   ],
+   [
+    139,
+    "Vị thứ 22: thiên môn đông"
+   ],
+   [
+    624,
+    "Vị thứ 23: cam thảo"
+   ],
+   [
+    1367,
+    "Vị thứ 24: can địa hoàng"
+   ]
+  ]
+ },
+ "12": {
+  "tom_tat": "Kiêng kỵ của sinh địa; bạch truật so với thương truật, thỏ ty tử và ngưu tất.",
+  "muc": [
+   [
+    0,
+    "Địa hoàng (tiếp)"
+   ],
+   [
+    61,
+    "Vị thứ 25: bạch truật"
+   ],
+   [
+    792,
+    "Bạch truật và thương truật"
+   ],
+   [
+    909,
+    "Kiêng kỵ của bạch truật"
+   ],
+   [
+    1082,
+    "Vị thứ 26: thỏ ty tử"
+   ],
+   [
+    1307,
+    "Vị thứ 27: ngưu tất"
+   ]
+  ]
+ },
+ "13": {
+  "tom_tat": "Lấy thông làm bổ; ngưu tất, ích mẫu, ngọc trúc, phòng quỳ và sài hồ.",
+  "muc": [
+   [
+    0,
+    "Ngưu tất (tiếp)"
+   ],
+   [
+    239,
+    "Vị thứ 28: ích mẫu"
+   ],
+   [
+    643,
+    "Bàn về viêm tai giữa"
+   ],
+   [
+    748,
+    "Vị thứ 29: ngọc trúc"
+   ],
+   [
+    1139,
+    "Vị thứ 30: phòng quỳ"
+   ],
+   [
+    1225,
+    "Vị thứ 31: sài hồ"
+   ]
+  ]
+ },
+ "14": {
+  "tom_tat": "Phần cuối sài hồ và cách phối thuốc; mạch môn đông, độc hoạt, sa tiền tử và mộc hương.",
+  "muc": [
+   [
+    0,
+    "Sài hồ (tiếp)"
+   ],
+   [
+    67,
+    "Cách phối thuốc cho hư nhiệt, thực nhiệt"
+   ],
+   [
+    271,
+    "Vị thứ 32: mạch môn đông"
+   ],
+   [
+    689,
+    "Vị thứ 33: độc hoạt"
+   ],
+   [
+    1094,
+    "Vị thứ 34: sa tiền tử"
+   ],
+   [
+    1469,
+    "Vị thứ 35: mộc hương"
+   ]
+  ]
+ },
+ "15": {
+  "tom_tat": "Phần cuối mộc hương; hoài sơn, ý dĩ và trạch tả.",
+  "muc": [
+   [
+    0,
+    "Mộc hương (tiếp)"
+   ],
+   [
+    451,
+    "Bánh thuốc chườm ngoài"
+   ],
+   [
+    663,
+    "Vị thứ 36: hoài sơn (thự dự)"
+   ],
+   [
+    1045,
+    "Vị thứ 37: ý dĩ"
+   ],
+   [
+    1489,
+    "Vị thứ 38: trạch tả"
+   ]
+  ]
+ },
+ "16": {
+  "tom_tat": "Phần cuối trạch tả; viễn chí, long đởm thảo và phần đầu tế tân.",
+  "muc": [
+   [
+    0,
+    "Trạch tả (tiếp)"
+   ],
+   [
+    378,
+    "Các bài thuốc có trạch tả"
+   ],
+   [
+    594,
+    "Vị thứ 39: viễn chí"
+   ],
+   [
+    1092,
+    "Vị thứ 40: long đởm thảo"
+   ],
+   [
+    1593,
+    "Vị thứ 41: tế tân"
+   ]
+  ]
+ },
+ "17": {
+  "tom_tat": "Tế tân và đau đầu theo sáu kinh; thạch hộc, ba kích thiên, bạch anh, bạch hao và thiên ma.",
+  "muc": [
+   [
+    0,
+    "Tế tân (tiếp)"
+   ],
+   [
+    328,
+    "Tế tân chỉ dùng cho chứng hàn"
+   ],
+   [
+    555,
+    "Đau đầu theo sáu kinh"
+   ],
+   [
+    692,
+    "Vị thứ 42: thạch hộc"
+   ],
+   [
+    996,
+    "Vị thứ 43: ba kích thiên"
+   ],
+   [
+    1501,
+    "Vị thứ 44: bạch anh"
+   ],
+   [
+    1558,
+    "Vị thứ 45: bạch hao"
+   ],
+   [
+    1629,
+    "Vị thứ 46: thiên ma (xích tiễn)"
+   ]
+  ]
+ },
+ "18": {
+  "tom_tat": "Thiên ma; am lư tử, thi thực, linh chi, quyển bách, thanh đại và xuyên khung.",
+  "muc": [
+   [
+    0,
+    "Thiên ma (tiếp)"
+   ],
+   [
+    167,
+    "Vị thứ 47: am lư tử"
+   ],
+   [
+    326,
+    "Vị thứ 48, 49: tích mịch tử, thi thực"
+   ],
+   [
+    512,
+    "Vị thứ 50: linh chi"
+   ],
+   [
+    641,
+    "Vị thứ 51: quyển bách"
+   ],
+   [
+    863,
+    "Vị thứ 52: thanh đại (lam thực)"
+   ],
+   [
+    1544,
+    "Vị thứ 53: xuyên khung"
+   ]
+  ]
+ },
+ "19": {
+  "tom_tat": "Xuyên khung; mầm xuyên khung, hoàng liên, lạc thạch đằng, tật lê tử và hoàng kỳ.",
+  "muc": [
+   [
+    0,
+    "Xuyên khung (tiếp)"
+   ],
+   [
+    254,
+    "Vị thứ 54: mi vu (mầm xuyên khung)"
+   ],
+   [
+    293,
+    "Vị thứ 55: hoàng liên"
+   ],
+   [
+    714,
+    "Hoàng liên và việc tẩy giun"
+   ],
+   [
+    1038,
+    "Vị thứ 56: lạc thạch đằng"
+   ],
+   [
+    1281,
+    "Vị thứ 57: tật lê tử"
+   ],
+   [
+    1409,
+    "Vị thứ 58: hoàng kỳ"
+   ]
+  ]
+ },
+ "20": {
+  "tom_tat": "Hoàng kỳ cho phù và thai sản; nhục thung dung, phòng phong, bồ hoàng, hương bồ và tục đoạn.",
+  "muc": [
+   [
+    0,
+    "Hoàng kỳ (tiếp)"
+   ],
+   [
+    59,
+    "Hoàng kỳ và thai sản"
+   ],
+   [
+    350,
+    "Hoàng kỳ trị phù và hoàng hãn"
+   ],
+   [
+    567,
+    "Vị thứ 59: nhục thung dung"
+   ],
+   [
+    1161,
+    "Vị thứ 60: phòng phong"
+   ],
+   [
+    1584,
+    "Vị thứ 61: bồ hoàng"
+   ],
+   [
+    1700,
+    "Vị thứ 62: hương bồ"
+   ],
+   [
+    1736,
+    "Vị thứ 63: tục đoạn"
+   ]
+  ]
+ },
+ "21": {
+  "tom_tat": "Tục đoạn nối xương; lậu lô, doanh thực, thiên danh tinh, quyết minh tử, đan sâm, thiến thảo, phi liêm và ngũ vị tử.",
+  "muc": [
+   [
+    0,
+    "Tục đoạn (tiếp)"
+   ],
+   [
+    425,
+    "Vị thứ 64: lậu lô"
+   ],
+   [
+    637,
+    "Vị thứ 65: doanh thực"
+   ],
+   [
+    792,
+    "Vị thứ 66: thiên danh tinh"
+   ],
+   [
+    938,
+    "Vị thứ 67: quyết minh tử"
+   ],
+   [
+    1065,
+    "Vị thứ 68: đan sâm"
+   ],
+   [
+    1389,
+    "Vị thứ 69: thiến thảo"
+   ],
+   [
+    1661,
+    "Vị thứ 70: phi liêm"
+   ],
+   [
+    1730,
+    "Vị thứ 71: ngũ vị tử"
+   ]
+  ]
+ },
+ "22": {
+  "tom_tat": "Ngũ vị tử trị ho; tuyên phúc hoa, lan thảo, xà sàng tử, địa phu tử, cảnh thiên, nhân trần, đỗ nhược và sa sâm.",
+  "muc": [
+   [
+    0,
+    "Ngũ vị tử (tiếp)"
+   ],
+   [
+    301,
+    "Vị thứ 72: tuyên phúc hoa (huyền hoa)"
+   ],
+   [
+    550,
+    "Vị thứ 73: lan thảo"
+   ],
+   [
+    761,
+    "Vị thứ 74: xà sàng tử"
+   ],
+   [
+    1072,
+    "Vị thứ 75: địa phu tử"
+   ],
+   [
+    1215,
+    "Vị thứ 76: cảnh thiên"
+   ],
+   [
+    1422,
+    "Vị thứ 77: nhân trần"
+   ],
+   [
+    1662,
+    "Vị thứ 78: đỗ nhược"
+   ],
+   [
+    1696,
+    "Vị thứ 79: sa sâm"
+   ]
+  ]
+ },
+ "23": {
+  "tom_tat": "Sa sâm; mười hai vị từ bạch thố hoắc tới đông quỳ tử, trong đó nhiều vị nay không còn dùng; mở đầu quế chi.",
+  "muc": [
+   [
+    0,
+    "Sa sâm (tiếp)"
+   ],
+   [
+    140,
+    "Vị thứ 80: bạch thố hoắc"
+   ],
+   [
+    194,
+    "Vị thứ 81: từ trường khanh"
+   ],
+   [
+    290,
+    "Vị thứ 82: thạch long sô"
+   ],
+   [
+    340,
+    "Vị thứ 83: hy thiêm"
+   ],
+   [
+    421,
+    "Vị thứ 84: vân thực"
+   ],
+   [
+    582,
+    "Vị thứ 85: vương bất lưu hành"
+   ],
+   [
+    750,
+    "Vị thứ 86: thăng ma"
+   ],
+   [
+    937,
+    "Vị thứ 87: thanh nhương (hồ ma)"
+   ],
+   [
+    1088,
+    "Vị thứ 88: đông quỳ tử"
+   ],
+   [
+    1256,
+    "Vị thứ 89, 90, 91: bạch kỳ, khu thảo, hoài mộc"
+   ],
+   [
+    1333,
+    "Vị thứ 92: mẫu quế (quế chi)"
+   ]
+  ]
+ },
+ "24": {
+  "tom_tat": "Phần cuối quế chi; nhục quế và mệnh môn hoả; tùng tử cùng các phần của cây thông.",
+  "muc": [
+   [
+    0,
+    "Quế chi (tiếp)"
+   ],
+   [
+    176,
+    "Vị thứ 93: nhục quế (khuẩn quế)"
+   ],
+   [
+    684,
+    "Phân biệt nhục quế, quế chi, quế bì"
+   ],
+   [
+    777,
+    "Phối ngũ trị phong hàn thấp tý"
+   ],
+   [
+    914,
+    "Biện chứng, không theo chỉ số xét nghiệm"
+   ],
+   [
+    1060,
+    "Bốn điều giữ cho người bệnh nặng"
+   ],
+   [
+    1105,
+    "Dương dược nâng nhọt và đầu vú thụt"
+   ],
+   [
+    1257,
+    "Vị thứ 94: tùng tử (các phần của cây thông)"
+   ]
+  ]
+ },
+ "25": {
+  "tom_tat": "Hòe thực, kỷ tử, bách tử nhân, phục linh, du bì, toan táo nhân, hoàng bá; mở đầu cam tất.",
+  "muc": [
+   [
+    0,
+    "Vị thứ 95: hòe thực"
+   ],
+   [
+    291,
+    "Vị thứ 96: kỷ tử"
+   ],
+   [
+    559,
+    "Vị thứ 97: bách tử nhân (bách thực)"
+   ],
+   [
+    911,
+    "Vị thứ 98: phục linh"
+   ],
+   [
+    1321,
+    "Vị thứ 99: du bạch bì"
+   ],
+   [
+    1459,
+    "Vị thứ 100: toan táo nhân"
+   ],
+   [
+    1568,
+    "Vị thứ 101: hoàng bá"
+   ],
+   [
+    1749,
+    "Vị thứ 102: cam tất (bắt đầu)"
+   ]
+  ]
+ },
+ "26": {
+  "tom_tat": "Cam tất, ngũ gia bì, mạn kinh thực, tân di (chữa mũi), tang ký sinh, đỗ trọng, nữ trinh tử, mộc lan bì, nhụy hạch; mở đầu trần bì.",
+  "muc": [
+   [
+    0,
+    "Cam tất (tiếp)"
+   ],
+   [
+    209,
+    "Vị thứ 103: ngũ gia bì"
+   ],
+   [
+    302,
+    "Vị thứ 104: mạn kinh thực"
+   ],
+   [
+    409,
+    "Vị thứ 105: tân di (hoa)"
+   ],
+   [
+    789,
+    "Vị thứ 106: tang ký sinh"
+   ],
+   [
+    1309,
+    "Vị thứ 107: đỗ trọng"
+   ],
+   [
+    1532,
+    "Vị thứ 108: nữ trinh tử"
+   ],
+   [
+    1578,
+    "Vị thứ 109: mộc lan bì"
+   ],
+   [
+    1641,
+    "Vị thứ 110: nhụy hạch"
+   ],
+   [
+    1718,
+    "Vị thứ 111: quất bì (trần bì)"
+   ]
+  ]
+ },
+ "27": {
+  "tom_tat": "Trần bì và thanh bì; huyết dư thán (tóc); long cốt; xạ hương; ngưu hoàng; mỡ gấu (nay bị cấm).",
+  "muc": [
+   [
+    0,
+    "Trần bì (tiếp)"
+   ],
+   [
+    337,
+    "Vị thứ 112: huyết dư thán (tóc)"
+   ],
+   [
+    558,
+    "Vị thứ 113: long cốt"
+   ],
+   [
+    898,
+    "Vị thứ 114: xạ hương"
+   ],
+   [
+    1471,
+    "Vị thứ 115: ngưu hoàng"
+   ],
+   [
+    1704,
+    "Vị thứ 116: hùng chỉ (mỡ gấu)"
+   ]
+  ]
+ },
+ "28": {
+  "tom_tat": "Lục giác giao, a giao, gà trống và phân gà trắng, mỡ chim trời, thạch mật (đường phèn); thầy bàn về đường tinh luyện.",
+  "muc": [
+   [
+    0,
+    "Vị thứ 117: lục giác giao (bạch giao)"
+   ],
+   [
+    373,
+    "Vị thứ 118: a giao"
+   ],
+   [
+    640,
+    "Vị thứ 119: đơn hùng kê (gà trống)"
+   ],
+   [
+    803,
+    "Kê thỉ bạch (phân gà trắng)"
+   ],
+   [
+    1011,
+    "Cấp cứu người treo cổ bằng gà trống"
+   ],
+   [
+    1131,
+    "Vị thứ 120: nhạn phương (mỡ chim trời)"
+   ],
+   [
+    1259,
+    "Vị thứ 121: thạch mật (đường phèn)"
+   ],
+   [
+    1282,
+    "Xem mẫu: long cốt, a giao, mẫu lệ"
+   ],
+   [
+    1382,
+    "Thạch mật và đường mía"
+   ]
+  ]
+ },
+ "29": {
+  "tom_tat": "Hết phần đường mía; mật ong, sáp ong, mẫu lệ, quy giáp, tang phiêu tiêu, hải cáp, văn cáp; mở đầu cá chép (lý ngư).",
+  "muc": [
+   [
+    0,
+    "Thạch mật và đường mía (tiếp)"
+   ],
+   [
+    404,
+    "Vị thứ 122: mật ong"
+   ],
+   [
+    731,
+    "Vị thứ 123: mật lạp (sáp ong)"
+   ],
+   [
+    795,
+    "Vị thứ 124: mẫu lệ"
+   ],
+   [
+    1019,
+    "Vị thứ 125: quy giáp"
+   ],
+   [
+    1213,
+    "Vị thứ 126: tang phiêu tiêu"
+   ],
+   [
+    1363,
+    "Mẹo đắp ngoài: xuyên khung và bí ma tử"
+   ],
+   [
+    1496,
+    "Vị thứ 127: hải cáp"
+   ],
+   [
+    1600,
+    "Vị thứ 128: văn cáp"
+   ],
+   [
+    1754,
+    "Vị thứ 129: lý ngư (cá chép)"
+   ]
+  ]
+ },
+ "30": {
+  "tom_tat": "Cá chép và mật cá chép; hạt sen, hồng táo, nho, phúc bồn tử, khiếm thực; thầy bàn về thực dưỡng vị ngọt nhạt.",
+  "muc": [
+   [
+    0,
+    "Lý ngư (cá chép) tiếp"
+   ],
+   [
+    345,
+    "Cá chép nướng nhồi bạch phàn"
+   ],
+   [
+    445,
+    "Vị thứ 130: lý ngư đảm (mật cá chép)"
+   ],
+   [
+    563,
+    "Vị thứ 131: ngẫu thực kính (hạt sen)"
+   ],
+   [
+    1088,
+    "Vị thứ 132: đại táo (hồng táo)"
+   ],
+   [
+    1434,
+    "Vị thứ 133: bồ đào (nho)"
+   ],
+   [
+    1593,
+    "Vị thứ 134: bồng lôi (phúc bồn tử)"
+   ],
+   [
+    1724,
+    "Vị thứ 135: kê đầu thực (khiếm thực)"
+   ]
+  ]
+ },
+ "31": {
+  "tom_tat": "Hết Thượng kinh: khiếm thực, mè, ma tử nhân, đông quỳ, cuống dưa, hạt bí đao, khổ thái; mở Trung kinh với hùng hoàng.",
+  "muc": [
+   [
+    0,
+    "Khiếm thực (tiếp)"
+   ],
+   [
+    52,
+    "Vị thứ 136: hồ ma tử (hạt mè)"
+   ],
+   [
+    109,
+    "Vị thứ 137: ma bối (ma tử nhân)"
+   ],
+   [
+    453,
+    "Vị thứ 138: đông quỳ tử"
+   ],
+   [
+    668,
+    "Vị thứ 139: hiền thực"
+   ],
+   [
+    693,
+    "Vị thứ 140: qua đế (cuống dưa)"
+   ],
+   [
+    907,
+    "Vị thứ 141: bạch qua tử (hạt bí đao)"
+   ],
+   [
+    1041,
+    "Vị thứ 142: khổ thái"
+   ],
+   [
+    1153,
+    "Điểm lại Thượng kinh"
+   ],
+   [
+    1386,
+    "Mở đầu Trung kinh"
+   ],
+   [
+    1427,
+    "Vị thứ 143: hùng hoàng"
+   ]
+  ]
+ },
+ "32": {
+  "tom_tat": "Cách dùng hùng hoàng; thạch lưu huỳnh (bổ dương, trị phù, bỏng) và cảnh báo ngộ độc; thư hoàng; kim dịch đan của Cát Hồng.",
+  "muc": [
+   [
+    0,
+    "Hùng hoàng (tiếp)"
+   ],
+   [
+    108,
+    "Vị thứ 144: thạch lưu huỳnh"
+   ],
+   [
+    1133,
+    "Vị thứ 145: thư hoàng"
+   ],
+   [
+    1199,
+    "Lưu huỳnh khác sinh phụ tử, nhục quế"
+   ],
+   [
+    1459,
+    "Kim dịch đan của Cát Hồng"
+   ],
+   [
+    1616,
+    "Lưu huỳnh trị bỏng"
+   ]
+  ]
+ },
+ "33": {
+  "tom_tat": "Liều cấp cứu của lưu huỳnh; thư hoàng, thuỷ ngân; thạch cao và bài Bạch hổ; từ thạch (nam châm); ngưng thuỷ thạch.",
+  "muc": [
+   [
+    0,
+    "Liều cấp cứu của lưu huỳnh"
+   ],
+   [
+    74,
+    "Vị thứ 145: thư hoàng (từ hoàng)"
+   ],
+   [
+    285,
+    "Vị thứ 146: thuỷ ngân"
+   ],
+   [
+    459,
+    "Bạch hổ, thanh long, chu tước trong cổ phương"
+   ],
+   [
+    537,
+    "Vị thứ 147: thạch cao"
+   ],
+   [
+    1404,
+    "Vị thứ 148: từ thạch"
+   ],
+   [
+    1680,
+    "Vị thứ 149: ngưng thuỷ thạch"
+   ]
+  ]
+ },
+ "34": {
+  "tom_tat": "Dương khởi thạch, thiết lạc, can khương (gừng khô), cát căn (sắn dây) và cát cốc; thầy bàn về nhịn ăn khi bị ung thư.",
+  "muc": [
+   [
+    0,
+    "Ngưng thuỷ thạch (tiếp)"
+   ],
+   [
+    43,
+    "Vị thứ 150: dương khởi thạch"
+   ],
+   [
+    285,
+    "Vị thứ 151–152: khổng công nghiệt, ân nghiệt"
+   ],
+   [
+    314,
+    "Vị thứ 153: thiết tinh (thiết lạc)"
+   ],
+   [
+    499,
+    "Vị thứ 154–156: lý thạch và hai vị ít dùng"
+   ],
+   [
+    510,
+    "Vị thứ 157: can khương"
+   ],
+   [
+    1017,
+    "Vị thứ 158 (tên nghe không rõ)"
+   ],
+   [
+    1042,
+    "Cát căn (sắn dây)"
+   ],
+   [
+    1152,
+    "Xem mẫu khoáng vật, can khương, cát căn"
+   ],
+   [
+    1205,
+    "Cát căn thang và chứng cương kính"
+   ],
+   [
+    1535,
+    "Cát cốc và cát phấn: nhịn ăn"
+   ]
+  ]
+ },
+ "35": {
+  "tom_tat": "Phân biệt cát căn thang, quế chi thang, ma hoàng thang; qua lâu căn, khổ sâm, đương quy, ma hoàng.",
+  "muc": [
+   [
+    0,
+    "Cát căn (tiếp)"
+   ],
+   [
+    53,
+    "Cát căn thang, quế chi thang, ma hoàng thang"
+   ],
+   [
+    190,
+    "Vị thứ 160: qua lâu căn (thiên hoa phấn)"
+   ],
+   [
+    548,
+    "Vị thứ 161: khổ sâm"
+   ],
+   [
+    730,
+    "Vị thứ 162: đương quy"
+   ],
+   [
+    1254,
+    "Vị thứ 163: ma hoàng"
+   ],
+   [
+    1729,
+    "Kiêng phát biểu khi có mụn mủ, đang chảy máu"
+   ]
+  ]
+ },
+ "36": {
+  "tom_tat": "Ma hoàng (tiếp); thông thảo, thược dược (trị giãn tĩnh mạch), cù mạch, huyền sâm, tần giao.",
+  "muc": [
+   [
+    0,
+    "Ma hoàng (tiếp)"
+   ],
+   [
+    227,
+    "Vị thứ 164: thông thảo"
+   ],
+   [
+    441,
+    "Vị thứ 165: thược dược (bạch thược, xích thược)"
+   ],
+   [
+    1166,
+    "Vị thứ 166 (tên chưa nghe rõ)"
+   ],
+   [
+    1195,
+    "Vị thứ 167: cù mạch"
+   ],
+   [
+    1467,
+    "Vị thứ 168: huyền sâm"
+   ],
+   [
+    1694,
+    "Vị thứ 169: tần giao"
+   ]
+  ]
+ },
+ "37": {
+  "tom_tat": "Hết tần giao; bách hợp, tri mẫu, bối mẫu, bạch chỉ, dâm dương hoắc; cách phân biệt hàn thực và nhiệt thực.",
+  "muc": [
+   [
+    0,
+    "Tần giao (tiếp)"
+   ],
+   [
+    181,
+    "Vị thứ 170: bách hợp"
+   ],
+   [
+    463,
+    "Vị thứ 171: tri mẫu"
+   ],
+   [
+    980,
+    "Vị thứ 172: bối mẫu"
+   ],
+   [
+    1254,
+    "Vị thứ 173: bạch chỉ"
+   ],
+   [
+    1443,
+    "Vị thứ 174: dâm dương hoắc"
+   ]
+  ]
+ },
+ "38": {
+  "tom_tat": "Dâm dương hoắc (tiếp); hoàng cầm, cẩu tích, bạch mao căn, tử uyển, tử thảo, bại tương thảo và viêm ruột thừa.",
+  "muc": [
+   [
+    0,
+    "Dâm dương hoắc (tiếp)"
+   ],
+   [
+    232,
+    "Vị thứ 175: hoàng cầm"
+   ],
+   [
+    716,
+    "Vị thứ 176: cẩu tích"
+   ],
+   [
+    897,
+    "Vị thứ 177 (tên nghe không rõ)"
+   ],
+   [
+    937,
+    "Vị thứ 178: bạch mao căn"
+   ],
+   [
+    1230,
+    "Vị thứ 179: tử uyển"
+   ],
+   [
+    1345,
+    "Vị thứ 180: tử thảo (tử căn)"
+   ],
+   [
+    1610,
+    "Vị thứ 181: bại tương thảo"
+   ]
+  ]
+ },
+ "39": {
+  "tom_tat": "Hết bại tương thảo và viêm phúc mạc; bạch tiên bì, lạc thần, tử sâm, cảo bản, thạch vi, tỳ giải, bạch vi.",
+  "muc": [
+   [
+    0,
+    "Bại tương thảo (tiếp)"
+   ],
+   [
+    441,
+    "Phân biệt đau thực và đau hư"
+   ],
+   [
+    524,
+    "Vị thứ 182: bạch tiên bì"
+   ],
+   [
+    770,
+    "Vị thứ 183: lạc thần (thầy tự khảo chứng)"
+   ],
+   [
+    921,
+    "Vị thứ 184: tử sâm"
+   ],
+   [
+    1033,
+    "Vị thứ 185: cảo bản"
+   ],
+   [
+    1137,
+    "Vị thứ 186: thạch vi"
+   ],
+   [
+    1224,
+    "Vị thứ 187: tỳ giải"
+   ],
+   [
+    1424,
+    "Thuốc khoáng vật và luyện đan"
+   ],
+   [
+    1576,
+    "Vị thứ 188: bạch vi"
+   ]
+  ]
+ },
+ "40": {
+  "tom_tat": "Phù bình, vương qua (thổ qua căn), địa du, hải tảo (kèm bài giảm cân và ca bệnh), trạch lan.",
+  "muc": [
+   [
+    0,
+    "Bạch vi (tiếp): trích huyết tả nhiệt"
+   ],
+   [
+    18,
+    "Vị thứ 189: phù bình (bèo cám)"
+   ],
+   [
+    311,
+    "Vị thứ 190: vương qua (thổ qua căn)"
+   ],
+   [
+    577,
+    "Vị thứ 191: địa du"
+   ],
+   [
+    882,
+    "Vị thứ 192: hải tảo"
+   ],
+   [
+    1167,
+    "Nhắc lại địa du và hải tảo"
+   ],
+   [
+    1512,
+    "Tiêu tích hoàn và ca đánh mạt chược"
+   ],
+   [
+    1633,
+    "Vị thứ 193: trạch lan"
+   ]
+  ]
+ },
+ "41": {
+  "tom_tat": "Trạch lan (tiếp); phòng kỷ và đơn giảm cân mẫu; khoản đông hoa, mẫu đơn bì, các vị hiếm, kinh giới, tang bạch bì, trúc diệp.",
+  "muc": [
+   [
+    0,
+    "Trạch lan (tiếp)"
+   ],
+   [
+    94,
+    "Vị thứ 194: phòng kỷ"
+   ],
+   [
+    363,
+    "Đơn thuốc giảm cân mẫu"
+   ],
+   [
+    576,
+    "Vị thứ 195: khoản đông hoa"
+   ],
+   [
+    781,
+    "Vị thứ 196: mẫu đơn bì"
+   ],
+   [
+    1161,
+    "Vị thứ 197–200: hiếm dùng"
+   ],
+   [
+    1211,
+    "Vị thứ 201: thử dương tuyền"
+   ],
+   [
+    1267,
+    "Vị thứ 202: tức sàng"
+   ],
+   [
+    1336,
+    "Vị thứ 203: giả tô (kinh giới)"
+   ],
+   [
+    1495,
+    "Vị thứ 204: liên kiều xưa (hoãn giảng)"
+   ],
+   [
+    1517,
+    "Vị thứ 205: tang bạch bì"
+   ],
+   [
+    1702,
+    "Vị thứ 206: trúc diệp"
+   ]
+  ]
+ },
+ "42": {
+  "tom_tat": "Hết trúc diệp; ngô thù du (cầm nôn hư hàn, nôn nghén); chi tử; chỉ thực và chỉ xác.",
+  "muc": [
+   [
+    0,
+    "Trúc diệp (tiếp)"
+   ],
+   [
+    135,
+    "Vị thứ 207: ngô thù du"
+   ],
+   [
+    1058,
+    "Nôn nghén và nhân sâm bán hạ can khương thang"
+   ],
+   [
+    1211,
+    "Vị thứ 208: chi tử (dành dành)"
+   ],
+   [
+    1489,
+    "Phụ nhi và vô cô (không còn nhận diện)"
+   ],
+   [
+    1503,
+    "Chỉ thực và chỉ xác"
+   ]
+  ]
+ },
+ "43": {
+  "tom_tat": "Hậu phác và chỉ thực; tần bì, sơn thù du, tử vi, long nhãn, trư linh, vị 217 (tên nghe không chắc), tùng la, vệ mộc.",
+  "muc": [
+   [
+    0,
+    "Hậu phác và chỉ thực"
+   ],
+   [
+    451,
+    "Vị thứ 212: tần bì"
+   ],
+   [
+    563,
+    "Vị thứ 213: sơn thù du"
+   ],
+   [
+    942,
+    "Tử vi (lăng tiêu hoa)"
+   ],
+   [
+    1003,
+    "Vị thứ 218: long nhãn"
+   ],
+   [
+    1050,
+    "Trư linh (lẫn trong ghi âm)"
+   ],
+   [
+    1208,
+    "Trư linh thang; vị thứ 217 (tên nghe không chắc, ít dùng)"
+   ],
+   [
+    1362,
+    "Vị thứ 219: tùng la"
+   ],
+   [
+    1386,
+    "Vị thứ 220: vệ mộc"
+   ],
+   [
+    1421,
+    "Long nhãn (đoạn nhắc lại)"
+   ],
+   [
+    1639,
+    "Tùng la và vệ mộc (đoạn nhắc lại)"
+   ]
+  ]
+ },
+ "44": {
+  "tom_tat": "Vệ mộc (tiếp); hợp hoan bì, lộc nhung, ngưu giác, linh dương giác, tê giác, thích vị bì, lộ phong phòng; lời thầy về vắc xin và dinh dưỡng tinh chế.",
+  "muc": [
+   [
+    0,
+    "Vệ mộc (tiếp)"
+   ],
+   [
+    18,
+    "Vị thứ 221: hợp hoan bì"
+   ],
+   [
+    122,
+    "Vị thứ 222: bạch mã cảnh (không còn bán)"
+   ],
+   [
+    142,
+    "Vị thứ 223: lộc nhung"
+   ],
+   [
+    412,
+    "Lộc thai"
+   ],
+   [
+    467,
+    "Vị thứ 224: ngưu giác, ngưu tuỷ, ngưu hoàng"
+   ],
+   [
+    542,
+    "Vị thứ 225–226: cổ dương giác, âm căn chó cái"
+   ],
+   [
+    604,
+    "Vị thứ 227: linh dương giác"
+   ],
+   [
+    832,
+    "Vị thứ 228: tê giác"
+   ],
+   [
+    1099,
+    "Vị thứ 229–230: yến thử thỉ, thiên thử thỉ"
+   ],
+   [
+    1132,
+    "Vị thứ 231: thích vị bì (da nhím)"
+   ],
+   [
+    1297,
+    "Thích vị bì phải bào chế"
+   ],
+   [
+    1342,
+    "Vị thứ 232: lộ phong phòng (tổ ong)"
+   ],
+   [
+    1646,
+    "Dinh dưỡng tinh chế và dinh dưỡng tự nhiên"
+   ]
+  ]
+ },
+ "45": {
+  "tom_tat": "Hết lộ phong phòng; biệt giáp, giải (cua), tử tô diệp, thiền thoái, giá trùng, ô tặc ngư cốt, bạch cương tàm.",
+  "muc": [
+   [
+    0,
+    "Lộ phong phòng (tiếp)"
+   ],
+   [
+    277,
+    "Vị thứ 233: biệt giáp (mai ba ba)"
+   ],
+   [
+    717,
+    "Vị thứ 234: giải (cua đồng)"
+   ],
+   [
+    876,
+    "Tử tô diệp giải độc hải sản"
+   ],
+   [
+    949,
+    "Vị thứ 235: thiền thoái (xác ve) và xà thoái"
+   ],
+   [
+    1089,
+    "Vị thứ 236: giá trùng (sùng đất)"
+   ],
+   [
+    1258,
+    "Vị thứ 237: ô tặc ngư cốt (hải phiêu tiêu)"
+   ],
+   [
+    1343,
+    "Vị thứ 238: bạch cương tàm"
+   ],
+   [
+    1473,
+    "Bạch cương tàm (nhắc lại)"
+   ]
+  ]
+ },
+ "46": {
+  "tom_tat": "Hết bạch cương tàm; các vị côn trùng và động vật hiếm: oa du, thạch long tử, manh trùng, thuỷ điệt, gián, địa biệt trùng, phục dực; ô mai, đậu quyển, thấu mễ.",
+  "muc": [
+   [
+    0,
+    "Bạch cương tàm và đau đầu (tiếp)"
+   ],
+   [
+    26,
+    "Đà ngư giáp và các vị hiếm"
+   ],
+   [
+    76,
+    "Trĩ rừng (hiếm dùng)"
+   ],
+   [
+    133,
+    "Oa du (sên trần)"
+   ],
+   [
+    281,
+    "Thạch long tử (thằn lằn nhỏ)"
+   ],
+   [
+    478,
+    "Manh trùng (ruồi trâu) và thuỷ điệt (đỉa)"
+   ],
+   [
+    780,
+    "Phỉ liêm (gián)"
+   ],
+   [
+    887,
+    "Địa biệt trùng (giá trùng)"
+   ],
+   [
+    1110,
+    "Phục dực (phân dơi)"
+   ],
+   [
+    1266,
+    "Tóm tắt nhóm côn trùng và cá"
+   ],
+   [
+    1324,
+    "Mai thực (ô mai)"
+   ],
+   [
+    1654,
+    "Đại đậu hoàng quyển"
+   ],
+   [
+    1729,
+    "Thấu mễ"
+   ]
+  ]
+ },
+ "47": {
+  "tom_tat": "Hết thấu mễ; thử mễ, giới bạch và hành; mở đầu quyển Hạ; thạch hôi, dự thạch, duyên đơn, phấn tích, đại giả thạch, muối, bạch ác và phụ tử.",
+  "muc": [
+   [
+    0,
+    "Thấu mễ (tiếp) và gạo trắng"
+   ],
+   [
+    13,
+    "Vị thứ 251: thử mễ"
+   ],
+   [
+    113,
+    "Các vị rau củ: giới bạch và hành"
+   ],
+   [
+    238,
+    "Bắt đầu quyển Hạ: 125 vị tá sứ"
+   ],
+   [
+    285,
+    "Thạch hôi (vôi sống)"
+   ],
+   [
+    405,
+    "Vị thứ 256: dự thạch (thanh phân thạch)"
+   ],
+   [
+    443,
+    "Vị thứ 257: duyên đơn (chì đỏ)"
+   ],
+   [
+    545,
+    "Vị thứ 258: phấn tích (chì phấn)"
+   ],
+   [
+    678,
+    "Vị thứ 259: đại giả thạch"
+   ],
+   [
+    838,
+    "Trào ngược axit và đường tinh luyện"
+   ],
+   [
+    1067,
+    "Vị thứ 260: lỗ hàm (muối)"
+   ],
+   [
+    1379,
+    "Vị thứ 261: bạch ác (đất sét trắng)"
+   ],
+   [
+    1454,
+    "Vị thứ 262–263: hiếm dùng"
+   ],
+   [
+    1470,
+    "Vị thứ 264: phụ tử"
+   ]
+  ]
+ },
+ "48": {
+  "tom_tat": "Phụ tử tiếp: cách chế, pháo phụ tử và sinh phụ tử, lý hàn và biểu hàn, mệnh môn hoả, liều dùng, ung thư máu, suy thận và chạy thận.",
+  "muc": [
+   [
+    0,
+    "Cách chế phụ tử: đậu phụ, cam thảo, tỏi"
+   ],
+   [
+    28,
+    "Pháo phụ tử: mồ hôi và tiểu rỉ"
+   ],
+   [
+    56,
+    "Sinh phụ tử và thạch lưu huỳnh khác nhau thế nào"
+   ],
+   [
+    229,
+    "Nhận ra chứng lý hàn"
+   ],
+   [
+    368,
+    "Mệnh môn hoả, nhục quế và phụ tử"
+   ],
+   [
+    473,
+    "Sinh phụ tử, ung thư máu và nhiễm độc niệu"
+   ],
+   [
+    559,
+    "Có thể ăn sinh phụ tử như hạt lạc?"
+   ],
+   [
+    688,
+    "Liều và cách sắc sinh phụ tử"
+   ],
+   [
+    736,
+    "Pháo phụ tử: liều cao, chải răng"
+   ],
+   [
+    833,
+    "Phối phụ tử, lưu huỳnh và xạ hương"
+   ],
+   [
+    902,
+    "Thử độ tê đầu lưỡi để chỉnh liều"
+   ],
+   [
+    938,
+    "Đốc mạch và pháo phụ tử trong Thương hàn"
+   ],
+   [
+    1002,
+    "Vắc xin viêm gan B"
+   ],
+   [
+    1083,
+    "Lý hàn, biểu hàn và cố dương"
+   ],
+   [
+    1264,
+    "Liều sinh phụ tử và cấp cứu hồi dương"
+   ],
+   [
+    1335,
+    "Liều pháo phụ tử và sinh phụ tử"
+   ],
+   [
+    1473,
+    "Phụ tử và nhiễm độc niệu, suy thận"
+   ],
+   [
+    1720,
+    "Chạy thận và sinh phụ tử"
+   ],
+   [
+    1762,
+    "Phản ứng sau khi uống sinh phụ tử"
+   ]
+  ]
+ },
+ "49": {
+  "tom_tat": "Hết phụ tử (tiểu, tiêu chảy, hồi dương, nút mạch, nhục quế); ô đầu và cách chế ô đầu mật; thiên hùng; kiêng muối; bán hạ.",
+  "muc": [
+   [
+    0,
+    "Phản ứng sau uống sinh phụ tử: tiểu, tiêu chảy"
+   ],
+   [
+    38,
+    "Hàn thấp là gốc bệnh; uống sinh phụ tử phòng bệnh"
+   ],
+   [
+    77,
+    "Hồi dương cứu nghịch, mất máu"
+   ],
+   [
+    160,
+    "Sinh phụ tử đi vào trong, pháo phụ tử đi ra ngoài"
+   ],
+   [
+    228,
+    "Nút mạch ung thư gan"
+   ],
+   [
+    285,
+    "Phối sinh phụ tử và pháo phụ tử"
+   ],
+   [
+    389,
+    "Nhục quế và sinh phụ tử khác nhau"
+   ],
+   [
+    438,
+    "Liều một củ và cách bổ củ khô"
+   ],
+   [
+    472,
+    "Vị thứ 265: ô đầu"
+   ],
+   [
+    574,
+    "Xuyên ô và thảo ô"
+   ],
+   [
+    616,
+    "Cách chế ô đầu mật"
+   ],
+   [
+    733,
+    "Ô đầu quế chi thang"
+   ],
+   [
+    819,
+    "Viêm khớp dạng thấp biến dạng"
+   ],
+   [
+    876,
+    "Ô đầu đúng cách có gây suy thận?"
+   ],
+   [
+    945,
+    "Thầy chê giới nghiên cứu"
+   ],
+   [
+    1028,
+    "Tính vị ô đầu và liều bản kinh"
+   ],
+   [
+    1067,
+    "Mật ong đặc hơn và vị ngọt của kim phương"
+   ],
+   [
+    1142,
+    "Hoàng liên và viễn chí giải độc"
+   ],
+   [
+    1218,
+    "Vị thứ 266: thiên hùng"
+   ],
+   [
+    1293,
+    "Thiên hùng và hư lao"
+   ],
+   [
+    1342,
+    "Bản kinh về thiên hùng; tráng dương"
+   ],
+   [
+    1469,
+    "Mật ong giải độc; thứ tự chế ô đầu mật"
+   ],
+   [
+    1530,
+    "Thiên hùng tán"
+   ],
+   [
+    1574,
+    "Phân biệt ba vị cùng một cây"
+   ],
+   [
+    1659,
+    "Kiêng muối sau khi trị phù thũng"
+   ],
+   [
+    1708,
+    "Vị thứ 267: bán hạ"
+   ]
+  ]
+ },
+ "50": {
+  "tom_tat": "Bán hạ (sinh bán hạ, gừng tươi, kiêng kỵ), hổ chưởng (thiên nam tinh), uyển quỳ, đại hoàng và bài đại hoàng cam thảo thang.",
+  "muc": [
+   [
+    0,
+    "Sinh bán hạ: trừ đàm, khai họng, tam sinh ẩn"
+   ],
+   [
+    82,
+    "Sinh bán hạ làm mất tiếng; gừng tươi giải"
+   ],
+   [
+    164,
+    "Luôn đi cùng gừng tươi"
+   ],
+   [
+    229,
+    "Bán hạ trừ thuỷ ở thượng tiêu"
+   ],
+   [
+    293,
+    "Nước nuôi cả khối u; phù đầu phù chân"
+   ],
+   [
+    411,
+    "Bản kinh về bán hạ; cầm nôn"
+   ],
+   [
+    505,
+    "Hỏi khát trước khi dùng bán hạ"
+   ],
+   [
+    566,
+    "Bán hạ khác ngô thù du; lời các danh y"
+   ],
+   [
+    702,
+    "Ứng dụng: họng bít, giấm, lòng trắng trứng"
+   ],
+   [
+    784,
+    "Kiêng kỵ: huyết chứng, thai phụ"
+   ],
+   [
+    908,
+    "Vị 268: hổ chưởng (thiên nam tinh)"
+   ],
+   [
+    995,
+    "Hải cáp và nam tinh trừ đàm"
+   ],
+   [
+    1088,
+    "Thiên nam tinh và tam sinh ẩn"
+   ],
+   [
+    1169,
+    "Đàm sinh bệnh lạ; liều dùng"
+   ],
+   [
+    1331,
+    "Kiêng kỵ nam tinh; vị 269 uyển quỳ"
+   ],
+   [
+    1377,
+    "Vị 270: đại hoàng"
+   ],
+   [
+    1456,
+    "Đại hoàng tẩy thực: hàn thực, nhiệt thực"
+   ],
+   [
+    1590,
+    "Thực tích và ngộ độc thực phẩm"
+   ],
+   [
+    1629,
+    "Đại hoàng cam thảo thang"
+   ]
+  ]
+ },
+ "51": {
+  "tom_tat": "Đại hoàng (liều, cách sắc, hàn cực sinh nhiệt); đình lịch tử; cát cánh và dĩ thông vi bổ; thanh hao; tuyền phúc hoa; mở đầu lê lô.",
+  "muc": [
+   [
+    0,
+    "Đại hoàng với mang tiêu và cam thảo"
+   ],
+   [
+    14,
+    "Bản kinh về đại hoàng"
+   ],
+   [
+    153,
+    "Liều và cách sắc đại hoàng"
+   ],
+   [
+    216,
+    "Ấn thiên khu, quan nguyên tìm nội thực"
+   ],
+   [
+    262,
+    "Ung thư giai đoạn cuối: phải thông ruột"
+   ],
+   [
+    313,
+    "Đại hoàng và hoàng liên khác nhau"
+   ],
+   [
+    346,
+    "Hàn cực sinh nhiệt, nhiệt cực sinh hàn"
+   ],
+   [
+    470,
+    "Chủ trị đại hoàng; dùng sống hay chế"
+   ],
+   [
+    534,
+    "Vị 271: đình lịch tử"
+   ],
+   [
+    754,
+    "Liều đình lịch tử; phối đại táo"
+   ],
+   [
+    798,
+    "Dịch ở phế: các bài tả phế"
+   ],
+   [
+    862,
+    "Kiêng kỵ đình lịch tử"
+   ],
+   [
+    911,
+    "Vị 272: cát cánh"
+   ],
+   [
+    1019,
+    "Dĩ thông vi bổ"
+   ],
+   [
+    1102,
+    "Bản kinh cát cánh; liều một lạng"
+   ],
+   [
+    1172,
+    "Nội lậu và cách phối ngũ cát cánh"
+   ],
+   [
+    1273,
+    "Vị 273: linh đương tử"
+   ],
+   [
+    1336,
+    "Thanh hao (số vị nghe không rõ)"
+   ],
+   [
+    1393,
+    "Hư nhiệt, thực nhiệt ở can đởm; sỏi mật"
+   ],
+   [
+    1533,
+    "Vị 275: tuyền phúc hoa"
+   ],
+   [
+    1612,
+    "Tuyền phúc hoa với đại giả thạch"
+   ],
+   [
+    1678,
+    "Bản kinh tuyền phúc hoa"
+   ],
+   [
+    1777,
+    "Vị 276: lê lô"
+   ]
+  ]
+ },
+ "52": {
+  "tom_tat": "Lê lô gây nôn; xạ can; thường sơn trị sốt rét; cam toại (thập táo thang, trục thuỷ, kiêng cam thảo); bạch liễm; thanh tương tử; bạch cập; mở đầu đại kích.",
+  "muc": [
+   [
+    0,
+    "Lê lô: thuốc gây nôn"
+   ],
+   [
+    79,
+    "Vị 277: cầu vẫn"
+   ],
+   [
+    92,
+    "Vị 278: xạ can"
+   ],
+   [
+    234,
+    "Vị 279 xà hàm; 280–281 thường sơn, thục tất"
+   ],
+   [
+    313,
+    "Thường sơn trị sốt rét"
+   ],
+   [
+    454,
+    "Vị 282: cam toại, chỉ một thang"
+   ],
+   [
+    550,
+    "Cam toại với khiên ngưu tử: trị cổ trướng"
+   ],
+   [
+    672,
+    "Kiêng muối sau khi tống nước"
+   ],
+   [
+    707,
+    "Cam toại, nguyên hoa, đại kích và thập táo thang"
+   ],
+   [
+    786,
+    "Ca thập táo thang bốc sai liều"
+   ],
+   [
+    923,
+    "Cam toại: tính vị và phản ứng sau uống"
+   ],
+   [
+    1075,
+    "Cam toại kỵ cam thảo; dùng sống"
+   ],
+   [
+    1147,
+    "Bạch liễm"
+   ],
+   [
+    1242,
+    "Vị 284: thanh tương tử"
+   ],
+   [
+    1382,
+    "Vị 285: toan khuẩn"
+   ],
+   [
+    1412,
+    "Bạch cập: phế thổ huyết, chấn thương"
+   ],
+   [
+    1564,
+    "Phối ngũ bài trị tổn thương phế"
+   ],
+   [
+    1611,
+    "Khi nào hết bệnh để dừng thuốc"
+   ],
+   [
+    1673,
+    "Bạch cập: ngoài da và kiêng kỵ"
+   ],
+   [
+    1735,
+    "Đại kích"
+   ]
+  ]
+ },
+ "53": {
+  "tom_tat": "Đại kích (liều, hồng táo, kiêng muối, đoạn thai); trạch tất; quán chúng; nhiêu hoa; lang nha; dương trịch trục; thương lục dán rốn; biển súc; lang độc; bạch đầu ông trị lỵ.",
+  "muc": [
+   [
+    0,
+    "Vị 287: đại kích"
+   ],
+   [
+    94,
+    "Liều hai hay ba tiền; thuốc sắc và thuốc bột"
+   ],
+   [
+    217,
+    "Phối hồng táo; kiêng muối sau tống nước"
+   ],
+   [
+    291,
+    "Danh Y Biệt Lục: hạch, đoạn thai, thai chết lưu"
+   ],
+   [
+    388,
+    "Đại kích khác cam toại; thập táo thang"
+   ],
+   [
+    477,
+    "Vị 288: triết thất (trạch tất)"
+   ],
+   [
+    567,
+    "Chỉ một liều, rồi mới bổ"
+   ],
+   [
+    653,
+    "Vị 289 và vị 290: quán chúng"
+   ],
+   [
+    824,
+    "Vị 291: nhiêu hoa (hoàng nguyên hoa)"
+   ],
+   [
+    903,
+    "Vị 292: lang nha"
+   ],
+   [
+    988,
+    "Vị 293: dương trịch trục"
+   ],
+   [
+    1033,
+    "Vị 294: thương lục, dán rốn"
+   ],
+   [
+    1240,
+    "Vị 295 và 296: dương đề, biển súc"
+   ],
+   [
+    1367,
+    "Vị 297: lang độc"
+   ],
+   [
+    1473,
+    "Vị 298: bạch đầu ông"
+   ],
+   [
+    1535,
+    "Hàn lỵ và nhiệt lỵ"
+   ],
+   [
+    1649,
+    "Bạch đầu ông thang và liều"
+   ],
+   [
+    1700,
+    "Ca lỵ hai năm ở Mỹ"
+   ]
+  ]
+ },
+ "54": {
+  "tom_tat": "Hết bạch đầu ông; liên kiều; tảo hưu trị rắn cắn; thạch tằng tằng; hạ khô thảo; nguyên hoa và thập táo thang; mở đầu ba đậu và tẩu mã thang.",
+  "muc": [
+   [
+    0,
+    "Bạch đầu ông: lý cấp hậu trọng"
+   ],
+   [
+    57,
+    "Liều, kiêng và phối ngũ bạch đầu ông"
+   ],
+   [
+    169,
+    "Vị 299–301 đã thất truyền"
+   ],
+   [
+    246,
+    "Vị 302: liên kiều"
+   ],
+   [
+    441,
+    "Vị 303–305 thất truyền; vị 306: tảo hưu"
+   ],
+   [
+    511,
+    "Thuốc giải độc dùng dạng sắc, không thêm cam thảo"
+   ],
+   [
+    600,
+    "Vị 307: thạch tằng tằng; vị 308–310"
+   ],
+   [
+    696,
+    "Vị 311: hạ khô thảo"
+   ],
+   [
+    725,
+    "Chuyện thổ phỉ và hạ khô thảo nấu trứng"
+   ],
+   [
+    845,
+    "Hạ khô thảo chỉ phòng, không trị lúc viêm"
+   ],
+   [
+    883,
+    "Hạ khô thảo: liều và can đởm"
+   ],
+   [
+    963,
+    "Nguyên hoa: tuấn tễ ở thượng tiêu"
+   ],
+   [
+    1103,
+    "Thập táo thang: trên nôn dưới tả; hồng táo"
+   ],
+   [
+    1235,
+    "Tính vị nguyên hoa; bắt cá"
+   ],
+   [
+    1321,
+    "Lý Thời Trân và nguyên nhân tràn dịch màng phổi"
+   ],
+   [
+    1509,
+    "Thập táo thang dùng bột sống"
+   ],
+   [
+    1605,
+    "Vị 313: ba đậu và tẩu mã thang"
+   ]
+  ]
+ },
+ "55": {
+  "tom_tat": "Ba đậu (chế, công dụng, giải độc); thục tiêu; táo giáp và táo thích; liễu hoa; ngũ linh chi; uất lý nhân; mãng thảo; lôi hoàn; đồng diệp.",
+  "muc": [
+   [
+    0,
+    "Ba đậu: tẩu mã thang với hạnh nhân"
+   ],
+   [
+    42,
+    "Ba đậu và hạt cà phê"
+   ],
+   [
+    144,
+    "Ba đậu: công dụng, chỉ một liều"
+   ],
+   [
+    249,
+    "Bào chế ba đậu; giải độc bằng nước lạnh"
+   ],
+   [
+    339,
+    "Thục tiêu (hoa tiêu)"
+   ],
+   [
+    585,
+    "Vị 315: táo giáp (bồ kết)"
+   ],
+   [
+    698,
+    "Táo giáp tẩy đờm, tính kiềm"
+   ],
+   [
+    825,
+    "Xông hậu môn bằng hùng hoàng"
+   ],
+   [
+    946,
+    "Táo giáp thích"
+   ],
+   [
+    1004,
+    "Vị 316: liễu hoa"
+   ],
+   [
+    1137,
+    "Vị 317: ngũ linh chi"
+   ],
+   [
+    1266,
+    "Vị 318: uất lý nhân"
+   ],
+   [
+    1405,
+    "Vị 319: mãng thảo"
+   ],
+   [
+    1490,
+    "Vị 320: lôi hoàn"
+   ],
+   [
+    1520,
+    "Vị 321: đồng diệp"
+   ]
+  ]
+ },
+ "56": {
+  "tom_tat": "Cuối phần bản kinh; phụ lục thầy bổ sung: xà thoái, địa long, ngô công, thuỷ điệt, ban miêu, bối tử, thiền thoái, bạch ngư; đào nhân và thiếu máu do ứ.",
+  "muc": [
+   [
+    0,
+    "Cuối đồng diệp; tử bạch bì"
+   ],
+   [
+    103,
+    "Những vị cuối bản kinh hầu như không dùng"
+   ],
+   [
+    155,
+    "Phụ lục: những vị thầy bổ sung từ Thương hàn tạp bệnh luận"
+   ],
+   [
+    193,
+    "Xà thoái (xác rắn lột)"
+   ],
+   [
+    400,
+    "Địa long (giun đất)"
+   ],
+   [
+    572,
+    "Ngô công (rết)"
+   ],
+   [
+    675,
+    "Thuỷ điệt (đỉa) và manh trùng"
+   ],
+   [
+    867,
+    "Nuốt phải đỉa: cách xưa và nay"
+   ],
+   [
+    937,
+    "Ban miêu (sâu độc)"
+   ],
+   [
+    1057,
+    "Bối tử và các vị côn trùng ít dùng"
+   ],
+   [
+    1149,
+    "Thiền thoái (xác ve) và thuốc nhỏ mắt"
+   ],
+   [
+    1305,
+    "Bạch ngư"
+   ],
+   [
+    1366,
+    "Đào nhân"
+   ],
+   [
+    1522,
+    "Bệnh lâu ắt có ứ; công kiên"
+   ],
+   [
+    1658,
+    "Đào nhân dưỡng da; thiếu máu do ứ huyết"
+   ]
+  ]
+ },
+ "57": {
+  "tom_tat": "Hết thiếu máu; đào nhân gây mụn; hạnh nhân; phục bối; khổ qua; thuỷ cần; bì chỉ (cuối bản kinh); phụ lục: thanh diêm, kha tử, hồng hoa, chi chu, xích tiểu đậu.",
+  "muc": [
+   [
+    0,
+    "Thiếu máu: lời thầy về Tây y và viên sắt"
+   ],
+   [
+    60,
+    "Đào nhân dễ gây mụn"
+   ],
+   [
+    149,
+    "Dược Trưng của Yoshimasu Tōdō về đào nhân"
+   ],
+   [
+    204,
+    "Vị hạnh nhân"
+   ],
+   [
+    240,
+    "Chuyện lao phổi ở Đông Bắc"
+   ],
+   [
+    337,
+    "Hạnh nhân: tuyên phế, nhuận tràng"
+   ],
+   [
+    499,
+    "Kiêng hạnh nhân; đậu hũ hạnh nhân"
+   ],
+   [
+    560,
+    "Vị 354: phục bối"
+   ],
+   [
+    599,
+    "Khổ qua và phân loại thuỷ thũng"
+   ],
+   [
+    781,
+    "Vị 356: thuỷ cần; vị 357: bì chỉ"
+   ],
+   [
+    848,
+    "Phụ lục: thanh diêm"
+   ],
+   [
+    1081,
+    "Kha lê lặc (kha tử)"
+   ],
+   [
+    1220,
+    "Hồng hoa"
+   ],
+   [
+    1433,
+    "Chi chu (nhện)"
+   ],
+   [
+    1561,
+    "Xích tiểu đậu"
+   ]
+  ]
+ },
+ "58": {
+  "tom_tat": "Phần phụ lục tiếp: ngải diệp, tử tô, di đường, bách diệp, đậu xị, kê thỉ bạch, một dược, nhũ hương, bạch chỉ, nẫm mễ, lý căn bạch bì, mở đầu tam thất; chuyện cháo khoai lang và chụp chiếu ung thư.",
+  "muc": [
+   [
+    0,
+    "Vị 6: ngải diệp (lá ngải cứu)"
+   ],
+   [
+    99,
+    "Ngải diệp nấu giấm bôi ngoài da"
+   ],
+   [
+    141,
+    "Ngải diệp và thống kinh"
+   ],
+   [
+    215,
+    "Vị 7: tử tô (tía tô)"
+   ],
+   [
+    381,
+    "Vị 8: di đường (kẹo mạch nha)"
+   ],
+   [
+    559,
+    "Vị 9: bách diệp (trắc bách diệp)"
+   ],
+   [
+    699,
+    "Vị 10: đậu xị"
+   ],
+   [
+    794,
+    "Vị 11: kê thỉ bạch; vị 12 chưa tìm được"
+   ],
+   [
+    938,
+    "Vị 13: một dược"
+   ],
+   [
+    1105,
+    "Vị 14: nhũ hương"
+   ],
+   [
+    1253,
+    "Vị 15: bạch chỉ"
+   ],
+   [
+    1401,
+    "Vị 16: nẫm mễ (gạo nếp)"
+   ],
+   [
+    1452,
+    "Cháo khoai lang buổi sáng"
+   ],
+   [
+    1518,
+    "Chuyện khối u và chụp chiếu"
+   ],
+   [
+    1637,
+    "Vị 17: lý căn bạch bì"
+   ],
+   [
+    1697,
+    "Tam thất (mở đầu)"
+   ]
+  ]
+ },
+ "59": {
+  "tom_tat": "Kết thúc phần dược vị: tam thất; kê tử hoàng, trư đờm, trư phu, uất kim, mộc thông, tân giáng, giới bạch, bạch tiền, thần khúc, tiểu mạch, táo tâm thổ; lời tổng kết về thuốc đại nhiệt.",
+  "muc": [
+   [
+    0,
+    "Tam thất (tiếp)"
+   ],
+   [
+    34,
+    "Vị 19: kê tử hoàng (lòng đỏ trứng gà)"
+   ],
+   [
+    192,
+    "Cholesterol theo lời thầy"
+   ],
+   [
+    284,
+    "Trứng gà dùng ngoài và kiêng cữ"
+   ],
+   [
+    391,
+    "Trư đờm (mật lợn)"
+   ],
+   [
+    492,
+    "Trư phu (da lợn)"
+   ],
+   [
+    530,
+    "Uất kim"
+   ],
+   [
+    669,
+    "Ích mẫu thảo và xung uý tử"
+   ],
+   [
+    706,
+    "Mộc thông"
+   ],
+   [
+    823,
+    "Vị 23: tân giáng"
+   ],
+   [
+    878,
+    "Vị 24: giới bạch (củ kiệu)"
+   ],
+   [
+    1055,
+    "Vị 25: bạch tiền"
+   ],
+   [
+    1158,
+    "Vị 26: thần khúc"
+   ],
+   [
+    1250,
+    "Vị 27: tiểu mạch (lúa mì)"
+   ],
+   [
+    1390,
+    "Vị 28: táo tâm thổ"
+   ],
+   [
+    1464,
+    "Thiên phao thương và đất sạch"
+   ],
+   [
+    1580,
+    "Hết phần dược vị"
+   ],
+   [
+    1650,
+    "Ngọn lửa của đông y: thuốc đại nhiệt"
+   ]
+  ]
+ },
+ "60": {
+  "tom_tat": "Lời kết khoá Thần Nông Bản Thảo Kinh: hẹn giảng thuốc lợi thuỷ ở Kim quỹ, chuyện khối u và hộp đen, giữ tâm thư thái, hẹn giảng Thương hàn luận.",
+  "muc": [
+   [
+    0,
+    "Hẹn giảng thuốc lợi thuỷ ở Kim quỹ"
+   ],
+   [
+    14,
+    "Kết thúc Thần Nông Bản Thảo Kinh"
+   ],
+   [
+    32,
+    "Khối u và chiếc hộp đen"
+   ],
+   [
+    70,
+    "Thọ mệnh 125 tuổi và giữ tâm thư thái"
+   ],
+   [
+    168,
+    "Đông Tây y kết hợp và tỷ lệ tử vong ung thư"
+   ]
+  ]
+ }
+}

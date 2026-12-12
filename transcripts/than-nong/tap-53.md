@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 53
 
+Phần 10: Hạ kinh: công hạ, trục thuỷ, trục đờm
+
+Đại kích (liều, hồng táo, kiêng muối, đoạn thai); trạch tất; quán chúng; nhiêu hoa; lang nha; dương trịch trục; thương lục dán rốn; biển súc; lang độc; bạch đầu ông trị lỵ.
+
 Video: https://www.youtube.com/watch?v=--D4kc3russ
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vị 287: đại kích
 
 [`00:00`](https://www.youtube.com/watch?v=--D4kc3russ&t=0s) Vị thuốc Đại Kích có hình dạng như thế này, đây chính là Đại Kích. Đại Kích là vị thuốc công phạt rất mạnh và dữ dội, dùng tùy tiện hai tiền là đủ dọa mười rồi. Đại Kích rất mạnh nên ta phải xác định rõ công năng của nó. Đây là một vị Tuấn Tễ.
 
@@ -17,6 +23,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:20`](https://www.youtube.com/watch?v=--D4kc3russ&t=80s) Và giải độc đậu khi sử dụng Đại Kích cho người có thể trạng trung bình. Nếu cẩn trọng thì dùng hai tiền, còn trường hợp bệnh nặng có thể dùng tới ba tiền.
 
+## Liều hai hay ba tiền; thuốc sắc và thuốc bột
+
 [`01:34`](https://www.youtube.com/watch?v=--D4kc3russ&t=94s) Tại sao lại dùng tới ba tiền? Lý do của việc dùng ba tiền là như thế này. Khi thể trạng người bệnh còn sung sức mà bị tích thủy, ta đánh một liều cho dứt điểm, thà cho liều nặng một chút. Thả dư một chút còn hơn là đánh không tới, dùng liều hai tiền là khi người bệnh đã hơi hư yếu, không nên dùng Trọng Tễ, cho nên nếu tinh thần bệnh nhân còn tốt nói năng còn có lực mà bị chướng nước tích thủy khi dùng đại kích hoặc cam tọa.
 
 [`02:03`](https://www.youtube.com/watch?v=--D4kc3russ&t=123s) Cùng các vị bài thủy như khiên ngưu, thương lục sẽ giới thiệu sau. Chỉ cần xác định bệnh nhân tinh thần tốt, tuy nguyên khí suy nhưng cơ thể chịu được thì ra tay phải rất nhanh. Khi dùng tuấn tễ, dạng thuốc sắc thang tễ và thuốc bột tuấn tễ có thời điểm sử dụng khác nhau.
@@ -29,6 +37,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:13`](https://www.youtube.com/watch?v=--D4kc3russ&t=193s) Đây là cơ hội dội một liều rút sạch nước, còn nếu mạch của bệnh nhân yếu đi thì phải lui về liều hai tiền để thủ. Phải lui lại phòng thủ. Việc gia giảm số tiền thuốc không chỉ dựa vào thể trạng vóc dáng mà ít nhất phải đánh giá thể chất kết hợp với tình trạng bệnh lúc đó để quyết định phần thông thường.
 
+## Phối hồng táo; kiêng muối sau tống nước
+
 [`03:37`](https://www.youtube.com/watch?v=--D4kc3russ&t=217s) Khi chúng ta dùng các vị thuốc công phạt mạnh như nguyên hoa, đại kích, cam tọa chúng ta đều ra thêm đại táo vào trong bài thuốc. Thêm hồng táo vào là vì các vị tuấn tễ này.
 
 [`03:53`](https://www.youtube.com/watch?v=--D4kc3russ&t=233s) Khi uống vào sẽ cuốn sạch dịch nhầy và dịch ruột trong dạ dày. Tốc độ giải trừ cực nhanh khiến bệnh nhân nôn mửa dữ dội và tiêu chảy mạnh.
@@ -38,6 +48,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:21`](https://www.youtube.com/watch?v=--D4kc3russ&t=261s) Về chủ trị, đây là yếu dược giải trừ thủy thấp tạng phủ và tiêu thủy thũng rất nhanh. Tốc độ tiêu sưng thũng rất mau. Nhớ kỹ rằng khi quý vị dùng đến thuốc tuấn tễ, dùng là đại kích, cam toại, nguyên hoa, thương lục hay khiêm ngưu là những dược liệu có tính công phạt mạnh.
 
 [`04:40`](https://www.youtube.com/watch?v=--D4kc3russ&t=280s) Sau khi rút hết nước, bắt buộc bệnh nhân phải kỵ muối tuyệt đối. Phải kiêng ăn muối vì theo y án ghi chép từ xưa, nếu ăn muối thì thủy thũng sẽ tái phát.
+
+## Danh Y Biệt Lục: hạch, đoạn thai, thai chết lưu
 
 [`04:51`](https://www.youtube.com/watch?v=--D4kc3russ&t=291s) Nếu kiêng muối tuyệt đối thì nước sẽ không tái tích tụ. Đây là một lưu ý vô cùng quan trọng. Tiếp theo, hãy chú ý xem phần này. Sách Danh Y Biệt Lục ghi chép các khối hạch ở vùng cổ, nách như ung thư hạch lympho hoặc dùng để phát hãn đều có thể dùng đại kích, thuốc giúp hạ huyết, phá tích khối, thông kinh nguyệt và đoạn thai.
 
@@ -49,6 +61,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:13`](https://www.youtube.com/watch?v=--D4kc3russ&t=373s) Có người hỏi nguyên khí đã kiệt sao lại dùng tuấn tễ? Nguyên khí suy kiệt là do hoại tử tích tụ bên trong, phải dọn sạch nó đi thì nguyên khí mới hồi phục được. Lúc này mà ra tay mềm nắn rắn buông là không được.
 
+## Đại kích khác cam toại; thập táo thang
+
 [`06:28`](https://www.youtube.com/watch?v=--D4kc3russ&t=388s) Giữa lại kích và cam toại có điểm khác biệt nhỏ. Đại kích chủ trị nước ngưng trệ giữa các tạng phủ. Khi nước tích ở tạng phủ ta dùng đại kích.
 
 [`06:39`](https://www.youtube.com/watch?v=--D4kc3russ&t=399s) Trong thập táo thang ta dùng cam toại, đại kích và nguyên hoa. Tại sao lại phối hợp ba vị thuốc khác nhau này? Bởi vì ba vị thuốc này tác động vào ba vùng cơ thể khác nhau. Đại kích giải quyết nước ở giữa các tạng phủ, làm tiêu thủy thũng. Ngoài ra, xem công năng khác như Đại Minh ghi chép, giải độc dược, trị thiên hành, tức là chứng thời nhiệt.
@@ -58,6 +72,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`07:28`](https://www.youtube.com/watch?v=--D4kc3russ&t=448s) Đây là vị thuốc rất hung hãn. Nếu dùng dạng bột thì tuyệt đối không dùng liều cao, liều dạng bột. Chỉ khoảng 1/3 tiền mà thôi.
 
 [`07:40`](https://www.youtube.com/watch?v=--D4kc3russ&t=460s) Uống dạng bột phối hợp thế nào khi phân tích? Các cổ phương trong Thương Hàn Luận, tôi sẽ giảng kỹ hơn về liều lượng.
+
+## Vị 288: triết thất (trạch tất)
 
 [`07:57`](https://www.youtube.com/watch?v=--D4kc3russ&t=477s) Tiếp theo là vị thứ hai 88. Triết thất. Trong Kim Quỹ Cổ Phương có bài Triết Thất Thang dùng vị Triết Thất. Thực chất Triết Thất chính là phần mầm non của cây đại kích.
 
@@ -69,6 +85,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:11`](https://www.youtube.com/watch?v=--D4kc3russ&t=551s) Có thể tẩy sạch dầu nhờn trên da khi trị thủy thũng, chân thũng. Ta dùng mầm đại kích tức là Triết Thất mầm. Đối với chứng phù thũng thuần túy ở hạ tiêu ta dùng.
 
+## Chỉ một liều, rồi mới bổ
+
 [`09:27`](https://www.youtube.com/watch?v=--D4kc3russ&t=567s) Các vị thuốc công thủy này, nhóm tuấn dược công thủy chỉ dùng trong tình thế khẩn cấp, nguy hiểm. Khi kê đơn thông thường chỉ mở một liều là đủ. Rút nước xong nếu nguyên khí bệnh nhân yếu ta kê ngay thuốc bổ để bồi bổ cơ thể, giúp thủy khí được khí hóa.
 
 [`09:42`](https://www.youtube.com/watch?v=--D4kc3russ&t=582s) Nếu nước tích tụ lại thì mới đánh liều thứ hai. Để dọn sạch thường một liều là xong. Dùng đến liều thứ hai là do bệnh nhân không biết.
@@ -78,6 +96,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`10:18`](https://www.youtube.com/watch?v=--D4kc3russ&t=618s) Uống Thập Táo Thang trước, chờ nôn mửa tiêu chảy xong xuôi mới cho uống Thập Toàn Đại Bổ. Nếu không thuốc bổ uống vào cũng nôn ra hết. Thuốc bổ nôn hết xuống chậu thì còn tác dụng gì nữa?
 
 [`10:29`](https://www.youtube.com/watch?v=--D4kc3russ&t=629s) Cơ thể không hấp thu được. Về các vị chuyên trị thủy thũng cần lưu ý kỵ dùng Xích Tiểu Đậu. Lực công phạt của Đại Kích cực kỳ dữ dội và mạnh mẽ.
+
+## Vị 289 và vị 290: quán chúng
 
 [`10:53`](https://www.youtube.com/watch?v=--D4kc3russ&t=653s) Đây là mầm cây Đại Kích. Khi sử dụng phải hết sức cẩn trọng. Tôi nhắc đi nhắc lại là phải cẩn thận. Vị 289 Vị hương nhu này rất ít khi dùng đến.
 
@@ -97,6 +117,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`13:18`](https://www.youtube.com/watch?v=--D4kc3russ&t=798s) Thông thường ta dùng một đến hai tiền là đủ nếu nhiễm giun nhiều thì dùng ba tiền. Triệu chứng nhiễm giun rõ nhất là buổi tối khi ngủ hậu môn rất ngứa, chứng tỏ trong bụng đang có giun.
 
+## Vị 291: nhiêu hoa (hoàng nguyên hoa)
+
 [`13:44`](https://www.youtube.com/watch?v=--D4kc3russ&t=824s) Vị thứ 291 Đào hoa còn gọi là hoàng nguyên hoa. Đây cũng là vị thuốc hạ thủy công tích rất mạnh, có khả năng trục thủy khí ở 12 đường kinh.
 
 [`14:03`](https://www.youtube.com/watch?v=--D4kc3russ&t=843s) Đây là chủ dược bài thủy, trị bụng tích nước, thủy thũng viêm màng phổi. Hiện nay chúng ta ít khi dùng đến đào hoa nên trên thị trường tương đối khó mua.
@@ -109,6 +131,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:50`](https://www.youtube.com/watch?v=--D4kc3russ&t=890s) Chân quyền nói vị này trị ho khí thượng nghịch sưng đầy ở họng tại sao lại ho và khí nghịch? Khí nước đọng trong cơ thể xông lên phế sẽ gây ra hiện tượng ho và khí nghịch.
 
+## Vị 292: lang nha
+
 [`15:03`](https://www.youtube.com/watch?v=--D4kc3russ&t=903s) Vì vậy đao hoa cũng là một vị tuấn dược. Vị thứ 292 có tên là nha tử. Nha tử là tên cổ ngày nay gọi là lang nha.
 
 [`15:21`](https://www.youtube.com/watch?v=--D4kc3russ&t=921s) Lang nha được dùng trong cổ phương để trị chứng âm hộ phụ nữ sinh nhọt lở loét. Vùng âm hộ rất khó khép miệng vết thương vì đây là nơi tân dịch luôn ẩm ướt nên khi có vết thương sẽ cực kỳ khó lành.
@@ -119,9 +143,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:09`](https://www.youtube.com/watch?v=--D4kc3russ&t=969s) Lang nha chủ yếu dùng ngoài chứ rất ít khi cho uống trong. Uống trong ít dùng. Tiếp theo, vị thứ 293 tên là Dương Trịch Trục, vị này cũng rất ít khi sử dụng.
 
+## Vị 293: dương trịch trục
+
 [`16:28`](https://www.youtube.com/watch?v=--D4kc3russ&t=988s) Một số dược liệu như vị này hoặc vị Mạn Đà La. Ngày xưa danh y Hoa Đà dùng làm bài Ma Phổi Thang. Gây mê bệnh nhân để phẫu thuật, nay ta ít dùng tới vì kỹ thuật gây mê tây y đã rất phổ biến, kinh nghiệm lâm sàng đông y không dùng độc dược này gây mê nữa.
 
 [`16:55`](https://www.youtube.com/watch?v=--D4kc3russ&t=1015s) Quý vị có thể tham khảo thêm. Nguồn gốc tên gọi vị thuốc này rất thú vị. Con dê ăn phải cỏ này chân sẽ co giật liên hồi rồi lăn ra chết do ngộ độc.
+
+## Vị 294: thương lục, dán rốn
 
 [`17:13`](https://www.youtube.com/watch?v=--D4kc3russ&t=1033s) Trang 294 vị Thương Lục. Quý vị quan sát hình dáng cây Thương Lục. Trông khá kỳ lạ. Đây là Thương Lục. Có một phương pháp bài thủy mà không làm tổn thương chính khí, bất luận nguyên khí bệnh nhân mạnh hay yếu đều áp dụng được. Tán Thương Lục thành bột mịn, trộn chút xạ hương có tính thấu triệt mạnh.
 
@@ -147,6 +175,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:25`](https://www.youtube.com/watch?v=--D4kc3russ&t=1225s) Liều thông thường một tiền, bệnh nặng dùng hai tiền. Quý vị phải nhớ dùng rễ thương lục màu trắng, rễ đỏ tuyệt đối không uống, chỉ dùng ngoài.
 
+## Vị 295 và 296: dương đề, biển súc
+
 [`20:40`](https://www.youtube.com/watch?v=--D4kc3russ&t=1240s) Đắp lên rốn vị 295. Dược đề vị này rất ít khi dùng quý vị. Đọc tham khảo là được, dược đề chủ trị diệt trùng, ngứa ghẻ ngoài da.
 
 [`20:55`](https://www.youtube.com/watch?v=--D4kc3russ&t=1255s) Thuốc này ít dùng. Uống nhiều gây tiêu chảy mạnh. Vị thứ 296. Biển súc, quý vị xem hình dáng cây biển súc. Vị thuốc này cũng dùng để sát trùng, diệt ký sinh trùng và trị các bệnh ngoài da rất hiệu quả.
@@ -161,6 +191,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:32`](https://www.youtube.com/watch?v=--D4kc3russ&t=1352s) Ở vùng nướu răng dưới sẽ thấy nhiều đốm trắng li ti như trứng giun mọc ở đó. Thứ ba, trong lòng trắng mắt có xuất hiện các đốm màu xanh lam.
 
+## Vị 297: lang độc
+
 [`22:47`](https://www.youtube.com/watch?v=--D4kc3russ&t=1367s) Vị thứ 297. Đây là vị thuốc Lang Độc. Lang Độc. Ở Đài Loan rất hiếm và chúng ta cũng ít khi sử dụng. Lang Độc chủ yếu trị cửu trùng tâm thống, bệnh tim lâu năm.
 
 [`23:19`](https://www.youtube.com/watch?v=--D4kc3russ&t=1399s) Về bệnh tim, các loại thuốc tây khống chế bệnh tim như viên ngậm dưới lưỡi, đông y thời xưa đều đã có. Ta phối hợp lưu hoàng cùng các dược liệu khác bào chế thành dạng thuốc ngậm dưới lưỡi.
@@ -171,9 +203,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:06`](https://www.youtube.com/watch?v=--D4kc3russ&t=1446s) Mãi không khỏi, ta lấy Lang Độc tán bột rắc lên trên. Khi uống trong trị cửu trùng tâm thống tuy dùng được nhưng ta đã có các cổ phương rất hay để điều trị tâm thống rồi. Vì Lang Độc chứa độc tính cao nên ít dùng uống. Ngày xưa người dân vùng núi lấy Lang Độc ngâm nước rồi tẩm vào đầu mũi tên độc.
 
+## Vị 298: bạch đầu ông
+
 [`24:33`](https://www.youtube.com/watch?v=--D4kc3russ&t=1473s) Để săn bắn khỉ hoặc chim chóc. Đó chính là lang độc. Vị thứ 298 Bạch Đầu Ông. Quý vị xem Bạch Đầu Ông có hình dạng thế này.
 
 [`24:57`](https://www.youtube.com/watch?v=--D4kc3russ&t=1497s) Bạch Đầu Ông được dùng rất nhiều trong cổ phương. Bạch Đầu Ông là chủ dược trị hạ lỵ của Trương Trọng Cảnh. Đây là vị thuốc trị tiêu chảy, kiết lỵ quan trọng. Thông thường dùng chữa chứng nhiệt lỵ. Quý vị chưa trải qua kiết lỵ chắc không hiểu được nỗi khổ đau đó.
+
+## Hàn lỵ và nhiệt lỵ
 
 [`25:35`](https://www.youtube.com/watch?v=--D4kc3russ&t=1535s) Một ngày đi ngoài 40 lần thì làm sao sống nổi. Đúng như vậy, tôi từng có bệnh nhân ngồi trước mặt trao đổi mới 10 15 phút mà phải đi vệ sinh hai lần. Hỏi quầy lễ tân thì biết lúc mới đến đi một lần, lúc ngồi chờ đi một lần.
 
@@ -189,6 +225,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`27:07`](https://www.youtube.com/watch?v=--D4kc3russ&t=1627s) Có tên khác là Dã Tàng Nhân, tôi cũng không rõ ý nghĩa tên gọi này. Thuốc vị đắng cay, tính ấm. Bạch Đầu Ông là yếu dược trị lỵ, công năng thanh nhiệt lương huyết, trị độc lỵ, mủ máu, đau bụng.
 
+## Bạch đầu ông thang và liều
+
 [`27:29`](https://www.youtube.com/watch?v=--D4kc3russ&t=1649s) Cho nên khi bệnh nhân bị lỵ rất nặng, Cổ Phương có bài Bạch Đầu Ông thang lấy vị này làm chủ dược. Kết hợp với vài vị thuốc khác.
 
 [`27:39`](https://www.youtube.com/watch?v=--D4kc3russ&t=1659s) Khi giảng tới bài thuốc đó tôi sẽ phân tích kỹ hơn. Khi kê đơn Bạch Đầu Ông, nếu bệnh nặng tôi thường khai ba tiền, vị này không quá nặng.
@@ -196,6 +234,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:51`](https://www.youtube.com/watch?v=--D4kc3russ&t=1671s) Ba tiền là liều khá cao rồi, bệnh nhân uống xong bát đầu tiên sắc sáu bát còn hai bát hoặc chín bát còn ba bát, uống xong bát đầu tiên là chứng lỵ giảm ngay.
 
 [`28:02`](https://www.youtube.com/watch?v=--D4kc3russ&t=1682s) Tác dụng thần tốc tới mức bệnh nhân còn kinh ngạc hỏi sao chuyển biến nhanh thế. Do thầy thuốc trước chẩn trị kém thôi, bài Bạch Đầu Ông thang đã dùng mấy ngàn năm, hiệu quả đương nhiên phải nhanh. Khỏi rồi mà vẫn thắc mắc vì họ đã ôm bệnh quá lâu. Chúng tôi rất hay gặp những bệnh nhân bị lỵ lâu năm như vậy.
+
+## Ca lỵ hai năm ở Mỹ
 
 [`28:20`](https://www.youtube.com/watch?v=--D4kc3russ&t=1700s) Quý vị đừng tưởng y học Mỹ phát triển, Tây y càng phát triển thì đôi khi càng bế tắc, bệnh nhân càng khổ. Có người tới khám bị lỵ suốt hai năm trời, uống đủ mọi loại thuốc Tây vẫn vậy.
 

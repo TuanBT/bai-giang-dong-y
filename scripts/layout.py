@@ -6,7 +6,7 @@ import unicodedata
 from transcript import ROOT, load_courses
 
 SITE = ROOT / "docs"            # gốc của trang web: trang chủ, assets, các bộ giảng
-DOCS = SITE / "noi-kinh"        # bộ có phần biên soạn (build.py, synthesis.py ghi vào đây)
+DOCS = SITE / "noi-kinh"        # nơi Nội Kinh từng nằm ở docs/ gốc; home.redirects() để lại trang chuyển hướng
 CHANNEL_URL = "https://www.youtube.com/@Coyky"
 SITE_NAME = "Chép lời bài giảng Đông y"
 SITE_SUB = "Bài giảng Đông y từ kênh Cổ Y Ký, chép thành chữ có mốc thời gian, kèm video và tìm kiếm."
@@ -19,7 +19,6 @@ COURSES = {
     c["id"]: {**c, "thu_muc": c["id"] + "/", "menu": _MENU_FULL if c["bien_soan"] else _MENU_BASIC}
     for c in load_courses()
 }
-NOI_KINH = COURSES["noi-kinh"]
 DISCLAIMER = (
     "Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, "
     "không thay thế việc khám và chữa bệnh."
@@ -60,7 +59,12 @@ def write(path, content):
     path.write_text(content)
 
 
-def page(title, body, depth=0, active="", scripts=(), course="noi-kinh"):
+def course_dir(course):
+    """Thư mục docs/ của một bộ giảng."""
+    return SITE / COURSES[course]["thu_muc"]
+
+
+def page(title, body, depth=0, active="", scripts=(), *, course):
     """`depth`: số thư mục từ trang tới gốc của bộ giảng (hoặc tới docs/ nếu `course` là None: trang chung)."""
     here = COURSES[course] if course else None
     base = "../" * depth                 # tới gốc của bộ giảng

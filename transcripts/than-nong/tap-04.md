@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 4
 
+Phần 1: Nhập môn: dược tính, năm vị, bào chế
+
+Xem hình thể, màu, vị mà đoán đường đi của thuốc; cách phối các vị và phép bổ tả năm tạng.
+
 Video: https://www.youtube.com/watch?v=8Fe0TPBHh-s
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Nặng nhẹ, rỗng đặc, khô nhuận
 
 [`00:00`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=0s) Nhìn thấu được dược tính như vậy, ta mới thấy nhiều nơi kê đơn thuốc bị sai. Thưa thầy, thiển thoái một lượng. Lại thêm mẫu lệ một tiền, thôi hỏng rồi. Chẳng cần xem nữa đơn thuốc kê bậy bạ thế này sao chữa khỏi bệnh. Đúng không nào?
 
@@ -25,6 +31,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:59`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=119s) Nếu bốc trúng vị thuốc màu trắng hay có cay nồng thì biết nó nhập phế, đúng không? Kết hợp quan sát thể chất nặng nhẹ của dược liệu, ta suy ra nó quy vào kinh tạng nào.
 
+## Bộ phận cây và đường đi
+
 [`02:12`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=132s) Cho nên dược liệu chia thành rễ, mầm, hoa, quả. Ví như khi dùng các loại hoa, hoa thường mọc trên ngọn cây mà mắt và mũi người cũng nằm ở phần trên cơ thể.
 
 [`02:21`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=141s) Bởi thế ta dùng tân di hoa xương bồ để tân tán phát biểu chuyên trị viêm xoang và các bệnh ở mũi. Khi cần dùng dược liệu ở ngọn cao như thương truật và bạch truật thì thương truật mọc ở ngọn.
@@ -32,6 +40,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`02:36`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=156s) Nên đối với bệnh polyp mũi, niêm mạc sưng nề và tiết dịch quá nhiều, muốn thu liễm lượng dịch ấy phải dùng thương truật. Bạch truật ở gốc nên không thu được. Cùng một loại cây nhưng phần ngọn làm thương truật, phần rễ làm bạch truật.
 
 [`02:53`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=173s) Do dược tính khác nhau nên y học mới phân định thuốc có tính thăng đề hay trầm giáng. Tiếp theo mục thứ sáu là sắc thái vị thuốc, màu sắc thuốc quy vào các kinh mạch.
+
+## Màu và vị quy vào kinh nào
 
 [`03:08`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=188s) Hễ thấy dược liệu hay thực phẩm có màu xanh thì nếu tương ứng với sắc xanh, vị chua, tính táo. Thuốc hành mộc đều quy nhập túc quyết âm can kinh. Tính táo còn nhận biết qua nhiều hiện tượng khác.
 
@@ -61,6 +71,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:29`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=389s) Tại sao lại là lưu hoàng? Vì nó có màu vàng. Dùng thạch lưu hoàng mới cứu được mạng người, còn thổ lưu hoàng uống vào gây tử vong. Hai loại này bản chất hoàn toàn khác nhau. Khi giảng đến từng vị thuốc tôi sẽ giải thích rõ hơn, ở đây chỉ lấy ví dụ cho quý vị dễ hình dung.
 
+## Các vị phối với nhau
+
 [`06:50`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=410s) Lại xem dòng thứ hai từ dưới lên, thuốc có quan hệ tương tu, nghĩa là hai vị cùng loại không thể tách rời. Hai vị thuốc này thường phối ngũ cùng nhau, ví dụ như bạch truật và phục linh.
 
 [`07:02`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=422s) Bạch truật và phục linh thường đi đôi với nhau theo quan hệ tương tu. Cùng loại mà không thể tách rời, hỗ trợ lẫn nhau, lại có những vị phụ thuộc nương tựa nhau. Như quế chi và bạch thược thường nương tựa nhau, còn tương ố là coi nhau như kẻ thù. Tương ố nghĩa là công năng vị thuốc này triệt tiêu vị kia.
@@ -76,6 +88,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:10`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=490s) Khi cần thiết phải dùng thì vẫn dùng, còn tương sát là vị này giải độc vị kia, ví như dùng phụ tử chế có độc. Ta tìm cách khử độc tính hay như ô đầu có độc, ta làm sao triệt tiêu độc của ô đầu.
 
 [`08:23`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=503s) Những trường hợp đó gọi là tương sát, tức dùng vị này để giải độc vị kia. Chuyển sang trang thứ 12 bàn về phương pháp bổ tả ngũ tạng.
+
+## Bổ tả tạng can
 
 [`08:37`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=517s) Dùng thuốc cũng tiến hành bổ tả như trong châm cứu. Thực thì tả con, hư thì bổ mẹ, dùng thuốc cũng tuân theo nguyên tắc bổ tả này.
 
@@ -102,6 +116,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:22`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=682s) Tôi suy nghĩ mãi làm sao tìm thứ thay thế cam thảo nhưng thật sự rất khó. Nếu ở sa mạc gặp chứng gan cấp, cần vị ngọt để hoãn.
 
 [`11:34`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=694s) Mà không có dưa hấu, dưa lê hay chuối thì dùng cam thảo cấp dụng cam dị hoãn trì. Thế nên chúng tôi ngại áp đặt tên bệnh. Cố định tên bệnh thì thần khí trị liệu cũng mất đi. Trận bệnh cũng vậy, dán cái nhãn tên bệnh là mất sự linh hoạt, không chữa nổi bệnh nữa.
+
+## Đừng chữa theo tên bệnh
 
 [`11:51`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=711s) Thầy thuốc Đông y ngày nay bị Tây y hóa. Phán ngay đây là xơ cứng rải rác MS, dùng bài trị MS hay loét dạ dày thì trị loét dạ dày thế là hỏng.
 
@@ -135,6 +151,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:41`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=941s) Vậy làm sao để sơ tán? Phải dùng vị cay để phát tán Can Mộc. Vị cay. Dùng để phát tán nên vị cay cũng có tác dụng bổ Can, do đó khi trị bệnh Can ta thường gia vị cay để sơ tán Can khí, dùng vị chua để tả bớt.
 
+## Bổ tả tạng tâm
+
 [`16:05`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=965s) Vì vị chua có tính thu tả. Vị chua đi vào Can thì tả bớt, còn Tâm thuộc Hỏa. Tâm sợ hoãn nên phải dùng vị chua thu liễm.
 
 [`16:21`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=981s) Nhịp tim không thể quá chậm, chậm quá thì nhiệt lượng sinh ra không đủ. Hoàng đế nội kinh dạy, một nhịp thở tim đập bốn nhịp là chuẩn.
@@ -163,6 +181,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:15`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1155s) Trước đó phải rắc rất nhiều muối lên than. Phải rắc thật nhiều muối không sẽ bị bỏng. Thực chất nhờ rắc nhiều muối vì vị mặn chế ngự được hỏa, dập bớt nhiệt giúp than hạ nhiệt.
 
+## Bổ tả tỳ, phế, thận
+
 [`19:30`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1170s) Rắc ít muối thì đi qua vẫn bị bỏng rát chân như thường. Mấy trò đó tôi biết rất rõ. Lại nói về tỳ. Tỳ tạng ghét nhất là thấp. Tỳ tuy chủ thấp nhưng thấp trệ quá mức sẽ thành gánh nặng. Muốn trừ thấp phải dùng vị đắng để tào thấp. Vị đắng trừ thấp cho nên khi tỳ quá ẩm thấp, mỏi mệt vùng bụng dưới.
 
 [`20:06`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1206s) Xem rêu lưỡi dày nhớt, nước bọt nhiều. Rêu lưỡi bẩn dày chính là biểu hiện của thấp, dùng vị đắng sẽ tào thấp. Tỳ thích hoãn nếu cơ bắp co rút cấp bách.
@@ -185,6 +205,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:04`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1384s) Để bổ thận tinh học Đông y phải hiểu theo bản chất tự nhiên. đừng học vẹt cái tên. Thỏ Ty Tử khai thác nhiều sắp tuyệt chủng.
 
+## Chọn thuốc khi gặp phong, nhiệt
+
 [`23:18`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1398s) Bằng Phúc Bồn Tử. cả thôi, dùng thuốc phải linh hoạt. cứng nhắc bắt buộc phải đúng vị đó mới xong. Mục thứ tám Lục Dâm Chủ Trị. Lục Dâm gồm phong, hàn, thử, thấp, táo, hỏa ở đây.
 
 [`23:40`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1420s) Và hỏa quy về cùng bản chất khi có chứng phong. Phong tà nhập bên trong thì dùng vị cay mát để trị, phối hợp đắng ngọt để hoãn và vị cay phát tán. Làm sao biết có phong tà bên trong? Chứng trạng do phong gây ra di chuyển không cố định.
@@ -198,6 +220,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`24:51`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1491s) Phối hợp vị ngọt đắng, dùng vị chua thu liễm và vị đắng phát tán. Bệnh nhân bên trong tích nhiệt nặng, ngoài miệng khô lưỡi đắng thì đêm ngủ không cần đắp chăn. Dù trời lạnh họ vẫn đạp chăn ra, người nóng hừng hực do nội nhiệt quá trệ.
 
 [`25:13`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1513s) Khi nội nhiệt quá nặng, phép trị là dùng vị mặn tính hàn. Thông thường người ta dùng thuốc hàn lương thanh nhiệt khi sốt cao mê sảng.
+
+## Nhiệt đến cực thì xử trí ra sao
 
 [`25:25`](https://www.youtube.com/watch?v=8Fe0TPBHh-s&t=1525s) Dùng thạch cao, ngưu hoàng là thuốc hàn lương, nhưng nhiều khi dùng thuốc hàn nhiệt không hạ, người ta lại tăng liều. Thường thấy thuốc chỉ kê vài tiền đến một lượng thạch cao, Đại Lục Giả không dùng quá một lượng. Tôi kê thạch cao khởi điểm bốn năm lượng, trừ khi dùng bài Đại Thanh Long thang thì thạch cao mới khoảng tám tiền hay một lượng.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 26
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt
+
+Cam tất, ngũ gia bì, mạn kinh thực, tân di (chữa mũi), tang ký sinh, đỗ trọng, nữ trinh tử, mộc lan bì, nhụy hạch; mở đầu trần bì.
+
 Video: https://www.youtube.com/watch?v=tvKO2Q7GnZE
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Cam tất (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=0s) Bản thân vị Cam Tất trong Thần Nông Bản Thảo Kinh không có độc, nó vốn là nhựa cây sơn khô. Loại nhựa này chính là thành phần tạo nên sơn.
 
@@ -37,6 +43,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:05`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=185s) Chỉ cần kê đơn hoạt huyết hóa ứ, bệnh tình của bệnh nhân đều chuyển biến tốt rõ rệt. Với các biểu hiện của chứng huyết ứ tôi đã nói, như vùng cẳng chân có mảng da trắng, da khô như vảy cá hoặc trên lưỡi xuất hiện các điểm tím đen, còn về hình dáng lưỡi, bình thường lưỡi sẽ láng mịn, nếu viền lưỡi có nhiều vết hằn răng.
 
+## Vị thứ 103: ngũ gia bì
+
 [`03:29`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=209s) Đó chính là biểu hiện của huyết ứ, chúng ta đều có thể dùng thuốc hoạt huyết hóa ứ. Kế tiếp là vị thứ 103 Ngũ Gia Bì. Ngũ Gia Bì từng được một hãng bia ở Đài Loan dùng để ngâm rượu Ngũ Gia Bì.
 
 [`03:48`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=228s) Bộ phận dùng làm thuốc là vỏ rễ, có tác dụng khử phong thấp, tráng cân cốt. Ngũ Gia Bì cũng có thể ngâm rượu, tính ấm và không có độc.
@@ -48,6 +56,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:34`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=274s) Nhưng phải nhớ rõ tính hàn nhiệt của bệnh, ngũ gia bì vốn là vị thuốc tính ấm nên thường dùng cho chứng hàn, còn như sa sàng tử chữa thấp nhiệt lại là thuốc tính hàn.
 
 [`04:46`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=286s) Khi đó bạn phải dùng sa sàng tử, hai vị này trái ngược nhau về tính hàn nhiệt, các vị khác cũng tương tự. Ngũ gia bì ngâm rượu rất tốt, người thích uống rượu có thể dùng được ngay.
+
+## Vị thứ 104: mạn kinh thực
 
 [`05:02`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=302s) Vị thứ 104 Mạn kinh thực hay còn gọi là mạn kinh tử. Vị thuốc này có công dụng chủ yếu là thu phong lương huyết. Khi đọc thần nông bản thảo kinh, quý vị sẽ phát hiện nhiều vị thuốc điều trị trùng lặp nhau do tính vị khác nhau như mạn kinh thực đây.
 
@@ -62,6 +72,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`06:19`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=379s) Mùi thơm của nó rất nồng. Vị cay giúp phát tán thể chất lại nhẹ, thuốc thể nhẹ đều đi lên vùng đầu. Nên giúp giải trừ đau đầu, sáng mắt, trừ phong ở đầu và chữa chứng đầu phong.
 
 [`06:32`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=392s) Từ đây ta có thể dùng mạn kinh thực phân biệt với các vị thuốc khác. Thuốc vào khớp dùng loại vào khớp, chữa đau đầu ta dùng mạn kinh thực. Dĩ nhiên có nhiều vị chữa đau đầu, mạn kinh thực là một trong số đó.
+
+## Vị thứ 105: tân di (hoa)
 
 [`06:49`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=409s) Vị thứ 105. 105 là tân di, vị thuốc rất hay dùng trong đơn chính là tân di hoa. Bộ phận dùng là nụ hoa.
 
@@ -112,6 +124,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:36`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=756s) Thầy thuốc phải điềm tĩnh mới nhìn rõ diễn biến của bệnh. Hãy nhớ nguyên tắc cay thơm phát tán, tiêu đen vị nồng cay thơm phát tán.
 
 [`12:49`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=769s) Khí của nó dày nên đi vào huyết phần. Nên rắc lên thức ăn vị rất hợp. Khi cấp cứu thổi vào mũi thuộc khí phân vẫn có hiệu quả, cần hiểu nguyên lý phân biệt khí huyết, thuốc mùi vị đậm đà là khí dày.
+
+## Vị thứ 106: tang ký sinh
 
 [`13:09`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=789s) Khí mọc đi lên phế vị dày đi vào tâm. Cứ thế mà phân biệt. Vị tiếp theo là tang ký sinh. Có người thắc mắc sao phải đúng là loài ký sinh trên cây dâu.
 
@@ -171,6 +185,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`21:31`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1291s) Tang ký sinh ngoài chữa thai nghén, ra máu không ngừng, còn có khả năng bổ can thận, mạnh gân xương an thai. Tang ký sinh an thai và cầm máu rất tốt.
 
+## Vị thứ 107: đỗ trọng
+
 [`21:49`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1309s) Hình dáng tang ký sinh thái lát sấy khô là thế này. Vị thứ 107. Đỗ trọng là vị thuốc. Được ứng dụng rất rộng rãi.
 
 [`22:14`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1334s) Nguồn gốc từ Thiểm Tây, từ xuyên vỏ cây khi bóc ra. Vỏ cây đỗ trọng. Chính là mẫu này, Đỗ Trọng thuộc hàng dược liệu đắt tiền.
@@ -197,9 +213,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`25:15`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1515s) Uống bồi bổ lại vẫn có hiệu quả. Đỗ Trọng giúp phục hồi da rất hay nhờ tượng hình của sợi tơ. Lấy tượng hình suy ra dược tính để trị bệnh.
 
+## Vị thứ 108: nữ trinh tử
+
 [`25:32`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1532s) Vị thứ 108 Nữ Trinh Tử. Nữ Trinh Tử thuộc nhóm dược liệu dùng quả hạt. Thuốc từ quả hạt. Thường giúp an ngũ tạng, tư bổ cơ thể vì năng tính bình, đi vào tâm rất tốt cho tim.
 
 [`25:59`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1559s) Nữ Trinh Tử trừ nhiệt, ích tinh là vị thuốc tư bổ rất hay dùng. Với người lớn tuổi, gia thêm Nữ Trinh Tử vào bài thuốc để giúp bồi bổ hạt Nữ Trinh Tử.
+
+## Vị thứ 109: mộc lan bì
 
 [`26:18`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1578s) Vị cong như quả thận thu nhỏ, màu tối sẫm, ngả sang đen. Nếm thử có vị đắng. Vị 109. Mộc Lan Bì. Dùng vỏ cây hoa Mộc Lan, Mộc Lan Bì vị đắng tính hàn.
 
@@ -207,11 +227,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`27:09`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1629s) Có thể sấy khô tán bột làm thuốc uống hoặc bôi. Cần nhớ nguyên tắc. Mộc Lan Bì tính hàn, người thể trạng hư hàn không nên dùng.
 
+## Vị thứ 110: nhụy hạch
+
 [`27:21`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1641s) Người thể hàn gầy yếu hay tiêu chảy, sắc mặt u ám. Đó là biểu hiện của chứng hàn. Vị thứ 110. Vị Nhụy Hạch.
 
 [`27:45`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1665s) Nhụy Hạch ít khi dùng trên lâm sàng. Vị này nếu dùng sống thì chữa chứng hay buồn ngủ, ngủ nhiều. Sao chín lại chữa mất ngủ, tác dụng trái ngược nhau rất kỳ diệu.
 
 [`28:14`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1694s) Vị thuốc này bổ can, hay dùng chữa các bệnh về mắt. Dùng nhân hạt làm thuốc. Trị mất ngủ và bệnh về mắt, tính vị thiên về tính ấm.
+
+## Vị thứ 111: quất bì (trần bì)
 
 [`28:38`](https://www.youtube.com/watch?v=tvKO2Q7GnZE&t=1718s) Người bệnh có thực nhiệt cần cẩn trọng. Dùng chín tức là qua bào chế, sao chín hoặc nướng qua. Vị này ít dùng, vị quất trần bì.
 

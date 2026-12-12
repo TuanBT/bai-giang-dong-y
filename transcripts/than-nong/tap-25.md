@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 25
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt
+
+Hòe thực, kỷ tử, bách tử nhân, phục linh, du bì, toan táo nhân, hoàng bá; mở đầu cam tất.
+
 Video: https://www.youtube.com/watch?v=6NkBeHSlUv4
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vị thứ 95: hòe thực
 
 [`00:00`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=0s) Vị thứ 95. Vị số 95. Vị này tên là gì? Vị này gọi là hòe thực. Quả của cây hòe gọi là hòe thực.
 
@@ -41,6 +47,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:33`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=273s) Văn học xưa ưa dùng từ nhã nhặn gọi hậu môn nghe thô kệch nên mới dùng từ cổ đạo. Mỗi ngày bôi ba lần, tức là một ngày thay thuốc ba lần. Phụ nữ có nhọt cứng, lở nứt ở vú hay chứng âm kiển ngứa ngáy đều dùng được.
 
+## Vị thứ 96: kỷ tử
+
 [`04:51`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=291s) Hoặc chứng đầu phong hoa mắt chóng mặt đều sắc uống bên trong vị hòe thực này. Công dụng cực kỳ rộng rãi. Vị thuốc thứ 96 chính là kỷ tử.
 
 [`05:11`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=311s) Vị kỷ tử này rất quen thuộc, hay dùng hầm gà có ghi trong Thần Nông Bản Thảo Kinh. Chưa từng ai ăn kỷ tử mà bị ngộ độc cả, vị thuốc thực phẩm này rất an toàn. Quả của cây kỷ tử là kỷ tử còn phần rễ của nó được gọi là địa cốt bì.
@@ -72,6 +80,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:49`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=529s) Muốn cứu được người phải hiểu rõ nguyên nhân gây tổn hại sức khỏe. Kỷ tử giúp khỏe gân cốt, dùng lâu ngày làm đẹp da, dưỡng nhan.
 
 [`09:00`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=540s) Giúp sắc mặt hồng hào tươi trẻ. Khi thận tạng suy yếu đều dùng được vị này để bồi bổ khí lực. Ngày xưa khi hầm gà người ta thường bỏ thêm một nắm kỷ tử vào.
+
+## Vị thứ 97: bách tử nhân (bách thực)
 
 [`09:19`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=559s) Mời các bạn mở trang 97, vị số 97 là bách thực. Vị thuốc này kê đơn thường ghi là bách tử nhân để tránh nhầm lẫn.
 
@@ -115,6 +125,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:52`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=892s) Bắt buộc phải hiểu rõ lý do phối ngũ gia giảm chứ đừng học vẹt. Phải thấu hiểu dược tính một cách thấu đáo. Trương Trọng Cảnh rất hay, dùng Bách Tử Nhân trong cổ phương.
 
+## Vị thứ 98: phục linh
+
 [`15:11`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=911s) Tiếp theo là Phục Linh. Phục Linh vỏ ngoài màu đen, gọt bỏ vỏ thì bên trong màu trắng. Cách phân biệt Phục Linh thật giả rất quan trọng. Phục Linh khi nhập về nguyên củ lớn, cắt thành từng miếng, soi miếng Phục Linh thật qua ánh đèn sẽ thấy bên trong có các đường xơ óng ánh, những đường vân xơ rất mịn màng.
 
 [`16:01`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=961s) Còn nếu làm giả bằng bột mì, trông rất giống Phục Linh trắng nhưng bỏ vào nồi nấu sẽ biến thành cục bột nhão. Soi ánh sáng hoàn toàn không có đường vân xơ nào.
@@ -157,6 +169,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`21:43`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1303s) Nên có khả năng hóa khí hành thủy cực mạnh. Khi tỳ căn gặp sự cố như viêm gan, xơ gan, ung thư gan hay suy thận không tiểu được đều phải dùng Phục Linh. Đều phải nhờ đến Phục Linh.
 
+## Vị thứ 99: du bạch bì
+
 [`22:01`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1321s) Phục Linh. Vị thứ 99 gọi là du bì. Còn gọi là du bạch bì tức lớp vỏ màu trắng bên trong cây du. Vỏ trắng cây du là thuốc chuyên trị thông lợi thủy đạo, trục nước ứ đọng, lợi thủy tiêu thũng rất tốt.
 
 [`22:40`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1360s) Vị ngọt, tính bình, trơn trượt, khinh độc. Có thể kết hợp phục linh với du bì rất tốt. Hai vị thuốc này đều lợi thủy nhưng không hề xung đột. Dựa vào hình tượng dược liệu để phân biệt.
@@ -169,6 +183,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:00`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1440s) Có những bài thuốc giúp bệnh nhân uống trong hai tuần. Giảm 20 đến 30 pound, nhờ thoát hết nước tích tụ. Lý luận đông y rất chuẩn xác sau này bước vào lâm sàng.
 
+## Vị thứ 100: toan táo nhân
+
 [`24:19`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1459s) Vấn đề là các bạn biết vận dụng nó như thế nào mà thôi. Vị thứ 100 là toan táo nhân. Thường gọi tắt là toan táo nhân.
 
 [`24:42`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1482s) Loại cây này có nhiều giống. Hạt quả táo chua thu hái làm thuốc gọi là toan táo nhân. Gọi là toan táo nhân vì hạt có vị chua. Vị thuốc có chữ nhân.
@@ -178,6 +194,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:28`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1528s) Trị hư phiền mất ngủ, bài toan táo nhân thang rất hiệu quả chính là bài toan táo nhân thang. Vì vị chua vào can, toan táo nhân bổ can dưỡng gân, trị co quắp rất tốt.
 
 [`25:45`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1545s) Vì vị này có tính thu liễm nên khi dùng các bài thuốc công hạ xả tà thì không dùng toan táo nhân bởi tính chất của nó là thu giữ lại. Khi bệnh nhân có thực nhiệt tà khí như viêm gan cấp thì không được kê toan táo nhân vào đơn thuốc.
+
+## Vị thứ 101: hoàng bá
 
 [`26:08`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1568s) Liều dùng từ một tiền đến bốn tiền. Vị thứ 101 chính là hoàng bá còn gọi là bá mộc. Nhưng khi kê đơn nên ghi rõ là hoàng bá.
 
@@ -194,6 +212,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:18`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1698s) Lựa chọn vị thuốc căn cứ chủ yếu vào dược tính. Trước đây Bài phong thủy đan. Phối Hoàng Bá với Cam Thảo sa nhân để phong thận khí lực quá yếu. Muốn phong thận khí hiệu quả thì trước tiên phải nhóm ngọn hỏa lên, chi tiết tôi sẽ giảng giải từ từ sau.
 
 [`28:54`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1734s) Trong Cổ Phương, Hoàng Bá chủ yếu dùng để thanh lý nhiệt hạ hỏa. Bài phong thủy đan lực thuốc quá yếu. Vị thứ 102.
+
+## Vị thứ 102: cam tất (bắt đầu)
 
 [`29:09`](https://www.youtube.com/watch?v=6NkBeHSlUv4&t=1749s) 102. Vị này là Cam Tất, vị thuốc Cam Tất này gây nhiều tranh cãi từ xưa đến nay. Mặc dù Thần Nông Bản Thảo Kinh ghi nhận không có độc.
 

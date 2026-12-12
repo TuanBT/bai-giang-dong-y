@@ -1,13 +1,21 @@
 # Thần Nông Bản Thảo Kinh, tập 8
 
+Phần 2: Thượng kinh: thuốc đá
+
+Mang tiêu, hoạt thạch, thạch đảm, không thanh và vũ dư lương.
+
 Video: https://www.youtube.com/watch?v=yxi_A2cEOeM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Tiêu thạch (tiếp)
+
 [`00:00`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=0s) Nói đến tiêu thạch, kiêng kỵ nhất đương nhiên là lửa. Liều lượng thông thường chỉ từ năm phân đến một tiền, lượng không nhiều, thường dùng sống. Dùng sống thì quý vị đừng lấy cái bát đồng ngày xưa ra để tán.
 
 [`00:17`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=17s) Tán thành bột xong, quý vị bảo thưa thầy, em tán tiêu thạch xong rồi nhưng sao nghiền ra lại phát nổ thế này? Nó nổ chẳng khác nào một quả lựu đạn, nếu quý vị cứ tiếp tục giã như thế chẳng khác nào nhóm lửa châm ngòi sẽ gây họa chết người đấy.
+
+## Vị thứ 7: phác tiêu, mang tiêu
 
 [`00:37`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=37s) Chúng ta sẽ dùng đến vị này trong Kim Phương có sử dụng. Vị thuốc thứ bảy là Phác Tiêu chính là Mang Tiêu ngày nay.
 
@@ -103,6 +111,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:48`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=768s) Dùng đúng bệnh thì mang tiêu cực kỳ hiệu nghiệm. Khi phân khô cứng đã tống hết rồi thì dừng mang tiêu. Nếu vẫn còn táo bón nhẹ thì tiếp tục giữ lại Đại Hoàng, dùng thuốc như thế mới chuẩn. Nhớ cẩn thận nhé, nhất là khi dùng cho mẹ vợ phải hết sức thận trọng với mang tiêu, dùng không đúng phân không ra.
 
+## Vị thứ 8: hoạt thạch
+
 [`13:04`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=784s) Dùng quá liều cũng không được, cần đặc biệt cẩn trọng. Vị thứ tám là Hỏa Thạch. Đây chính là Hỏa Thạch. Đây là Hỏa Thạch tự nhiên, không phải loại phấn Hỏa Thạch dùng cho câu lạc bộ bi đa đâu.
 
 [`13:24`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=804s) Quý vị đừng lấy nhầm phấn bi đa về dùng. Hỏa Thạch tự nhiên có hình dạng như thế này. Hỏa Thạch tự nhiên vốn có vị ngọt, tính hàn, phụ nữ sau sinh bị tắc sữa, người mẹ cho con bú bị bí tiểu. Trường hợp thường dùng Hỏa Thạch nhất chính là khi bị sỏi tắc nghẽn như sỏi bàng quang, sỏi thận, Hỏa Thạch có khả năng vì tính ngọt hàn giúp lợi thấp thanh nhiệt nên thường dùng trị.
@@ -135,6 +145,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:09`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1029s) Bào chế không phức tạp chỉ cần loại bỏ tạp chất, rửa sạch rồi tán bột. Đây là hình ảnh hỏa thạch đã được tán thành bột mịn.
 
+## Vị thứ 9: thạch đảm (đảm phàn)
+
 [`17:23`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1043s) Vị thuốc chi tiết tiếp theo là thạch đảm chính là đảm phàn mà chúng ta đã nhắc đến trước đây. Thạch đảm được khai thác từ các mỏ đồng, thạch đảm.
 
 [`17:31`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1051s) Không thanh, tăng thanh đều là khoáng vật ở vùng mỏ đồng. Khi khai thác mỏ đồng, sản phẩm phụ đi kèm chính là thạch đảm thương nhân.
@@ -152,6 +164,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:02`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1142s) Trên lâm sàng thạch đảm dùng để gây nôn và dùng ngoài. Các vết lở loét ngoan cố không liền miệng đều dùng được. Vì tính vị của thạch đảm rất hàn lương nên người tỳ vị hư nhược không được uống.
 
 [`19:26`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1166s) Danh y Ngô Cực Thiện một nhà kim phương cận đại đã dùng đảm phàn trị hôi nách rất nghiệm, tôi chép lại nghiệm phương ở đây cho quý vị tham khảo. Một là phẫu thuật trị hôi nách, hai là dùng bài thuốc này.
+
+## Vị thứ 10: không thanh, tăng thanh
 
 [`19:43`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1183s) Nếu muốn trị hôi nách thì dùng phương pháp đảm phàn này rất hiệu quả. Vị thứ 10 là không thanh. Không thanh và thạch đảm đều đến từ các mỏ đồng.
 
@@ -184,6 +198,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`22:47`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1367s) Cháy lây lan nên trùm tóc lại, xịt thuốc DDT vào rồi buộc chặt. Diệt sạch cháy rận. Có bà mẹ ở quê không biết DDT là gì.
 
 [`22:57`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1377s) Lại đem thuốc trừ sâu xịt lên đầu con, nghĩ rằng thuốc trừ sâu diệt được sâu trên đồng thì diệt được cháy. Xịt thuốc trừ sâu xong kéo một cái tóc rụng sạch thành hói đầu ngày xưa. Các vị thuốc khoáng vật này đều có khả năng diệt ký sinh trùng cực mạnh, tán bột xắc lên gội đầu diệt sạch rụng sán, cháy rận.
+
+## Vị thứ 11: vũ dư lương
 
 [`23:30`](https://www.youtube.com/watch?v=yxi_A2cEOeM&t=1410s) Vị tiếp theo là dư lương, dư lương còn gọi là vũ dư lương. Truyền thuyết kể rằng khi Đại Vũ trị thủy, lương thực ăn rơi rớt xuống hóa thành đá này nên gọi là vũ dư lương.
 

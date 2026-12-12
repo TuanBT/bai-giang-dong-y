@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 50
 
+Phần 9: Hạ kinh: phụ tử, ô đầu, bán hạ; Phần 10: Hạ kinh: công hạ, trục thuỷ, trục đờm
+
+Bán hạ (sinh bán hạ, gừng tươi, kiêng kỵ), hổ chưởng (thiên nam tinh), uyển quỳ, đại hoàng và bài đại hoàng cam thảo thang.
+
 Video: https://www.youtube.com/watch?v=-LOkV00ASZI
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Sinh bán hạ: trừ đàm, khai họng, tam sinh ẩn
 
 [`00:00`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=0s) Khả năng trục thủy của vị thuốc này cực kỳ mạnh. Trong cổ phương Đông y, các danh y thời Kim Quỹ dùng sinh bán hạ để hóa đàm, trừ đàm.
 
@@ -17,6 +23,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:06`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=66s) Dùng sinh bán hạ ở dạng dùng sống chính là một lấy dược lực nhanh chóng của nó, tác dụng phát huy cực kỳ nhanh.
 
+## Sinh bán hạ làm mất tiếng; gừng tươi giải
+
 [`01:22`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=82s) Cho nên khi kê đơn dùng sống tuy có độc tính nhưng phát huy rất nhanh, hiệu quả thấy ngay tại chỗ. Sinh bán hạ ngày xưa ít ai dám dùng vì sợ ngộ độc, nhưng như tôi đã ghi rõ, ngộ độc này không gây chết người mà chỉ là mất tiếng. Ngày xưa khi mẹ chồng soi mói nàng dâu, dân gian bảo bếp không chứa nổi hai người phụ nữ, mẹ chồng cằn nhằn suốt ngày khiến nàng dâu bực bội.
 
 [`01:49`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=109s) Chịu không nổi mới lén bỏ ít sinh bán hạ vào bát canh vì bán hạ không màu không mùi, nên nấu lên ăn xong là cổ họng mất tiếng ngay. Vì vậy người ta mới vui đây là thuốc trị mẹ chồng. Muốn phục hồi giọng nói rất đơn giản, vì sinh khương chuyên giải độc bán hạ, chỉ cần ngậm một lát gừng tươi.
@@ -27,6 +35,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:32`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=152s) Mẹ chồng thắc mắc sao lúc con dâu ở nhà thì mất tiếng, lúc đi vắng giọng lại hồi phục. Mà không hại gì tính mạng nên mới có tên gọi dân gian đó.
 
+## Luôn đi cùng gừng tươi
+
 [`02:44`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=164s) Đó là câu chuyện về gừng tươi. Khi bệnh nhân ho dữ dội và ta kê đơn có bán hạ. Nếu toa đã có can khương hoặc sinh khương thì không cần dùng khương bán hạ, cứ ra gừng tươi vào. Cho nên khi sử dụng không cần cầu kỳ các dạng chế khác mà chỉ cần chuẩn bị gừng tươi.
 
 [`03:04`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=184s) Thầy thuốc phải nhớ, hễ kê sinh bán hạ thì luôn đi kèm với sinh khương. Dùng lượng sinh khương gấp đôi bán hạ là an toàn. Làm vậy mới hiệu quả, còn nếu bán hạ đã bào chế thành khương bán hạ, bạn không cần thêm gừng tươi nữa.
@@ -35,6 +45,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:36`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=216s) Y học Trung Quốc hay Nhật Bản đều phân chia nhiều trường phái bào chế khác nhau. Tuy nhiên, cách bào chế ra sao không quan trọng bằng việc phối hợp với gừng tươi.
 
+## Bán hạ trừ thuỷ ở thượng tiêu
+
 [`03:49`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=229s) Cách kết hợp và ứng dụng thực tế mới là mấu chốt. Trong cơ thể nước ở vị trí cao nhất. Việc dùng bán hạ cùng gừng tươi.
 
 [`04:05`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=245s) Chính là để xử lý vùng nước ở thượng tiêu. Khi nước ứ đọng lâu ngày ở phần trên, ta dùng bán hạ phối hợp sinh khương để giải trừ phế bị ứ dịch, thủy cũng dùng bán hạ kèm gừng tươi.
@@ -42,6 +54,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:20`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=260s) Đông y có nhiều vị trục thủy rất mạnh, nếu phế tràn dịch nhẹ gây ho liên tục và ngứa họng, chỉ cần dùng bán hạ với gừng tươi là hết ho ngay.
 
 [`04:32`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=272s) Nếu nước vẫn chưa thoát ra hết, đông y vẫn còn những vị thuốc mạnh hơn. Luôn có các giải pháp tiếp theo. Với nhiều cấp độ chữa trị, nếu đã dùng hết mà nước vẫn không tháo được thì mới thực sự bó tay.
+
+## Nước nuôi cả khối u; phù đầu phù chân
 
 [`04:53`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=293s) Nếu mọi người đều dùng đông y chữa trị cảm sốt, bệnh tật ngay từ đầu thì đã hạn chế được bệnh ung thư. Tôi hi vọng sau này sẽ cùng nhau phát dương quang đại nền y học này. Từ chuyện về thủy, đàm và bán hạ có thể thấy nước sinh ra muôn loài.
 
@@ -57,6 +71,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:40`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=400s) Nam sợ phù chân, nữ sợ đội mũ, đầu sưng to như đội mũ là triệu chứng rất nguy hiểm. Khi đàm thủy ứ đọng ở vị trí cao nhất phải dựa vào bán hạ để tháo trừ.
 
+## Bản kinh về bán hạ; cầm nôn
+
 [`06:51`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=411s) Ở đây chúng ta tập trung giảng giải theo bản thảo kinh. Nguyên văn về sinh bán hạ trong bản thảo kinh. Chủ trị tâm hạ kiên hạ khí, họng sưng đau, chóng mặt hoa mắt, bụng sôi ùng ục chỉ hạ.
 
 [`07:13`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=433s) Về tính vị bán hạ vị cay, tính độc, các vị cay nồng thường có độc. Bán hạ là vị thuốc trừ thấp hóa đàm, cầm nôn, chỉ ở hơi nấc cụt.
@@ -67,6 +83,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:01`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=481s) Nếu chỉ có thấp mà không hàn dùng sinh Bán Hạ phối hợp sinh Khương. Để cầm nôn, giảm buồn nôn. Vì tác dụng cầm nôn của Bán Hạ rất mạnh, lại giúp trục thủy hiệu quả.
 
+## Hỏi khát trước khi dùng bán hạ
+
 [`08:25`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=505s) Nên trước khi kê đơn sinh Bán Hạ, thầy thuốc luôn phải hỏi có khát nước không. Nếu người bệnh đang rất khát thì không nên dùng Bán Hạ.
 
 [`08:41`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=521s) Vì Bán Hạ nuốt nước rất mạnh, uống vào càng khát hơn, không khát mới dùng Bán Hạ. Đó là nguyên tắc kê Bán Hạ.
@@ -74,6 +92,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:50`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=530s) Cần xem miệng có khát hay không trước khi dùng Bán Hạ. Tuy nhiên khi cấp cứu bệnh nhân hôn mê, đàm tắc họng phải linh hoạt sử dụng.
 
 [`09:03`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=543s) Quan sát mẫu dược liệu này. Những hạt tròn màu trắng chính là sinh Bán Hạ. Loại thái lát đã chế gừng là chế Bán Hạ.
+
+## Bán hạ khác ngô thù du; lời các danh y
 
 [`09:26`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=566s) Nếu các bạn thắc mắc Ngô Thù Du cầm nôn được, Bán Hạ cũng cầm nôn được, khác nhau thế nào? Ngô Thù Du trị nôn do can hàn, còn Bán Hạ trị nôn do thủy ẩm ứ đọng.
 
@@ -95,6 +115,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:26`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=686s) Vị thuốc thu hoạch vào giữa mùa hè bán hạ nên mới gọi là bán hạ. Thu hái mùa hè sơ chế mùa thu nên hấp thụ tạo kim chi khí, đó chính là dược tính của bán hạ.
 
+## Ứng dụng: họng bít, giấm, lòng trắng trứng
+
 [`11:42`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=702s) Trên lâm sàng ứng dụng vị thuốc này như sau. Theo dược Trương bán hạ trị thủy ẩm, nôn mửa và đau họng. Hễ đau họng, buồn nôn, ho dữ dội là nhớ đến bán hạ, nhớ hỏi bệnh nhân có khát hay không.
 
 [`11:59`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=719s) Nếu không khát thì dùng rất an toàn, còn đại khát thì tuyệt đối không dùng. Với chứng sưng đau họng để khai thông đường thở.
@@ -106,6 +128,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:41`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=761s) Giúp dược chất thấm qua niêm mạc, ra thêm lòng trắng trứng theo phương Trương Trọng Cảnh. Lòng trắng trứng phối hợp bán hạ tạo thành khổ tử thang giúp thông họng.
 
 [`12:53`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=773s) Nếu chưa thông có thể dùng tiêu thạch hoặc ba đậu. Họng bít kín chỉ cần ba đậu là thông ngay, nhưng ba đậu cực kỳ mãnh liệt.
+
+## Kiêng kỵ: huyết chứng, thai phụ
 
 [`13:04`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=784s) Kiêng kỵ của bán hạ, bệnh nhân mắc huyết chứng. Âm hư huyết thiểu, tân dịch suy kiệt đều gây khát, người có huyết chứng thường rất khát, nhiều bệnh nhân bảo tôi rất khát nước.
 
@@ -119,6 +143,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:43`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=883s) Khi dùng sinh bán hạ có gừng tươi làm tá dược sẽ an toàn thiếu gừng tươi. Mới gây nguy cơ bán hạ phản ô đầu, kỵ hải tảo, dương huyết. Đó là vị bán hạ.
 
+## Vị 268: hổ chưởng (thiên nam tinh)
+
 [`15:08`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=908s) Trên lâm sàng ho hay buồn nôn đa phần đều ứng dụng bán hạ. Cả việc tháo nước ứ đọng hay trị phù dịch não bộ. Vị thuốc 268 Hổ Trưởng.
 
 [`15:25`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=925s) Hổ Trưởng chính là tên gọi khác của Thiên Nam Tinh. Tên gốc ban đầu là Hổ Trưởng nghĩa là vết chân hổ. Đừng nhầm với móng chân hổ thật.
@@ -126,6 +152,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:42`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=942s) Hổ Trưởng thường gọi là Nam Tinh hoặc Thiên Nam Tinh. Đó là tên gọi ngày xưa. Thiên Nam Tinh cũng là vị thuốc có độc.
 
 [`16:04`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=964s) Công năng trục đàm cực kỳ mạnh. Công năng trục đàm cực kỳ mạnh mẽ. Trấn bảy giảm về hải cáp. Tức là vỏ ngao, vỏ sò.
+
+## Hải cáp và nam tinh trừ đàm
 
 [`16:35`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=995s) Hải cáp cũng trừ ngoan đàm. Nhưng là đàm tích ở vùng cổ họng, người bị bướu cổ, phì đại tuyến giáp, viêm tuyến mang tai, viêm họng, ung thư vòm họng, thanh quản.
 
@@ -139,6 +167,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:56`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1076s) Dược lực hai vị này rất mạnh, ta có bài Mông Thạch Cổn Đàm Hoàn. Khống Diên Đan và nhiều bài trừ đàm khác về đơn vị.
 
+## Thiên nam tinh và tam sinh ẩn
+
 [`18:08`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1088s) Thiên nam tinh là vị tiêu biểu. Thiên nam tinh tính vị đắng ấm, có độc, chữa đau vùng tim, lợi thủy đạo. Thiên Tinh chuyên trị khu phong, trừ thấp, trục các loại ngoan đàm ứ đọng dai dẳng.
 
 [`18:33`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1113s) Nên người trúng phong cấm khẩu, họng đầy đàm trệ, phải dùng máy hút đàm, chính là lúc cần dùng Thiên Nam Tinh. Dùng Nam Tinh dọn sạch đàm ứ như bài Tam Sinh Ẩn.
@@ -148,6 +178,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:01`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1141s) Nam Tinh thiên về trừ đàm, nên phối hợp cả hai để công trừ đàm thủy. Khi giải trừ đàm ứ, nhiều bệnh quái lạ sẽ thoái lui, gặp các chứng bệnh kỳ lạ không rõ nguyên nhân.
 
 [`19:14`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1154s) Các danh y đều quy về trừ đàm vì đàm sinh quái bệnh. Chỉ cần trừ được đàm thì các bệnh khác tự thuyên giảm.
+
+## Đàm sinh bệnh lạ; liều dùng
 
 [`19:29`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1169s) Có bệnh nhân ngứa da dữ dội chữa không đỡ nhưng cổ họng lại vướng đàm ho nhiều, kê bài trừ đàm, đàm sạch thì ra hết ngứa ngay.
 
@@ -165,15 +197,21 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`21:51`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1311s) Trương Hạo Cổ ghi chép năng bổ can phong hư, trị trùng thú cắn, công năng trừ đàm tương tự Bán Hạ. Bán Hạ thiên về tháo nước, Thiên Nam Tinh thiên về trừ đàm đặc.
 
+## Kiêng kỵ nam tinh; vị 269 uyển quỳ
+
 [`22:11`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1331s) Nghỉ giải lao một chút rồi tiếp tục. Về Thiên Nam Tinh, mời xem trang 174. Kiêng kỵ nếu dùng nhầm gây ngộ môi lưỡi sẽ bị tê dại.
 
 [`22:28`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1348s) Lưỡi tê là dấu hiệu có độc, dùng phòng phong để giải độc. Phòng phong giải độc thiên nam tinh rất tốt. Vị số 269 Vị thuốc uyển quỳ cùng họ với xạ can, diệp can.
+
+## Vị 270: đại hoàng
 
 [`22:57`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1377s) Vị này ít dùng trên lâm sàng, xem qua là được. Vị xạ can nằm ở mục số 278. Vị số 270 Đại Hoàng. Đại Hoàng còn có biệt danh gọi là Xuyên Quân.
 
 [`23:31`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1411s) Do xuất xứ từ Tứ Xuyên. Dược lực dũng mãnh như tướng quân nên gọi là Xuyên Quân. Đại Hoàng ở Cam Túc có vân thẫm, trắng chỉ như gấm gọi là Cẩm Văn Đại Hoàng.
 
 [`23:54`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1434s) Loại hay dùng là Xuyên Quân, Đại Hoàng Tứ Xuyên, vị Đại Hoàng này. Ta đã học sinh chế phụ tử, xạ hạ thiên nam tinh, Đại Hoàng mang tiêu, các thầy phái ôn bệnh ít khi dùng. Họ lo ngại các vị thuốc này có độc tính mạnh nên không dám đụng vào.
+
+## Đại hoàng tẩy thực: hàn thực, nhiệt thực
 
 [`24:16`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1456s) Về Đại Hoàng nguyên tắc cốt lõi trong cổ phương là để tẩy thực. Dùng công trừ thực Trị thực chứng trong Bát cương. Nếu bệnh nhân thể hư thì không dùng Đại hoàng.
 
@@ -189,9 +227,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`26:07`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1567s) Tiêu chảy cao ruột rất khó chịu. Do đó không được dùng độc vị tùy tiện. Phải phân biệt rõ ràng hàn nhiệt. Thực tế ít khi có thuần thực đơn thuần.
 
+## Thực tích và ngộ độc thực phẩm
+
 [`26:30`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1590s) Thuần thực thường xuất hiện lúc bệnh mới khởi phát. Ví dụ ngộ độc thực phẩm do ăn đồ thiêu hỏng. Thức ăn ứ đọng tại vị gây khó chịu.
 
 [`26:48`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1608s) Đó chính là sơ chứng thực tích. Lúc này dùng Đại Hoàng để tống xuất ra ngoài. Khi chưa kịp hóa hàn hay nhiệt cần dựa vào Đại Hoàng.
+
+## Đại hoàng cam thảo thang
 
 [`27:09`](https://www.youtube.com/watch?v=-LOkV00ASZI&t=1629s) Tuy nhiên không kê độc vị Đại Hoàng, Đại Hoàng mệnh danh Xuyên Quân tính dược vô cùng dũng mãnh. Nếu dùng độc vị, thuốc chạy xuống quá nhanh khiến thực tích chưa kịp đẩy ra độc tố chưa kịp giải trừ mà thức ăn nhiễm độc vẫn mắc kẹt ở dạ dày.
 

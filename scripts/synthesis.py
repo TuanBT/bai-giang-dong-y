@@ -8,32 +8,38 @@ Mốc không hợp lệ làm việc dựng web dừng lại.
 import re
 import unicodedata
 
-from layout import DOCS, NOI_KINH, esc, nfc, page, read, watch_url, write
+from layout import COURSES, course_dir, esc, nfc, page, read, watch_url, write
 from transcript import ROOT, clock
 
-DATA = ROOT / "data" / "tonghop"
-CORE = "Mười một điều cốt lõi"  # mục của tong-ket.md hiện ở trang Bắt đầu
-OVERVIEW = ("Khoá giảng đi tới đâu", "Lập trường riêng của người giảng")  # các mục hiện ở trang Chuyên đề
 CITE = re.compile(r"\{(?:(\d+):)?(\d+)\}")
 REVIEW = "do AI biên soạn từ lời giảng, chưa được người có chuyên môn rà soát, không phải khuyến cáo y khoa."
 NOTE = f"Phần chuyên đề và ý chính {REVIEW}"
 SECTIONS = {"Ý chính": "y", "Chuyện lâm sàng và vị thuốc": "chuyen", "Cần thận trọng": "than_trong"}
-# Sơ đồ hệ thống: từng chặng và các chuyên đề thuộc chặng đó.
-MAP = (
-    ("Nền tảng lý luận", ("am-duong", "ngu-hanh")),
-    ("Cơ thể", ("tang-phu", "kinh-lac")),
-    ("Bệnh sinh ra", ("nguyen-nhan",)),
-    ("Nhận ra bệnh", ("vong-van", "mach")),
-    ("Chữa và giữ gìn", ("tri-phap", "duong-sinh")),
-)
-
-NO_DEFINITION = ("Bệnh chứng", "Vị thuốc")  # nhóm thuật ngữ bài giảng không định nghĩa
 MAX_DEFINITION = 35  # số chữ tối đa của một định nghĩa
 # Cụm từ chứa tên tạng một chữ nhưng mang nghĩa khác: không nối.
 NOT_TERMS = ("cẩn thận", "thận trọng", "trọng tâm", "tĩnh tâm", "trung tâm", "quan tâm", "tâm trạng",
              "can thiệp", "can đảm")
 
 _lessons = {}
+
+# Bộ giảng đang dựng; use() đặt các biến này, mọi hàm bên dưới đọc và ghi theo bộ đó.
+C = {}        # cấu hình trong data/courses.json
+DATA = None   # thư mục tonghop/ của bộ
+DOCS = None   # thư mục docs/ của bộ
+MAP = ()      # sơ đồ hệ thống: từng chặng và các chuyên đề thuộc chặng đó
+UNIT = "Bài"  # cách gọi một buổi giảng: Bài, Tập
+PART = {}     # cách gọi một phần của sách: Thiên, Phần
+
+
+def use(course):
+    global C, DATA, DOCS, MAP, UNIT, PART
+    C = COURSES[course]
+    DATA = ROOT / "data" / C["du_lieu"] / "tonghop"
+    DOCS = course_dir(course)
+    MAP = tuple((name, tuple(slugs)) for name, slugs in C["ban_do"])
+    UNIT = C["don_vi"]
+    PART = C["phan"]
+    _lessons.clear()
 
 
 # ---------- dẫn nguồn ----------
@@ -64,7 +70,7 @@ def refs(text, default=None):
 def cite_link(number, seconds, base):
     p = paragraph_at(number, seconds)
     return (f'<a class="cite" href="{base}bai/{_lessons[number]["slug"]}.html#{p["anchor"]}" '
-            f'title="Đọc đoạn này">Bài {number} · {clock(p["t"])}</a>')
+            f'title="Đọc đoạn này">{UNIT} {number} · {clock(p["t"])}</a>')
 
 
 def inline(text, base, linker=None):
@@ -96,7 +102,7 @@ def term_regex(patterns):
 
 def load_terms():
     """Các nhóm thuật ngữ trong data/terms.json, đã kiểm tra định nghĩa, dẫn nguồn và mục chuyên đề."""
-    groups = read("terms.json")
+    groups = read(C["du_lieu"] + "terms.json")
     anchors = {f"{t['slug']}#muc-{k}" for t in load_topics() for k, _, _ in outline(t["body"]) if k}
     seen = set()
     for group in groups:
@@ -110,7 +116,7 @@ def load_terms():
                 raise SystemExit(f"Thuật ngữ {name}: không có mục chuyên đề {term['xem']}")
             definition = term.get("dinh_nghia")
             if definition is None:
-                if group["nhom"] not in NO_DEFINITION:
+                if group["nhom"] not in C["khong_dinh_nghia"]:
                     raise SystemExit(f"Thuật ngữ {name}: thiếu định nghĩa")
                 continue
             text, found = refs(definition)
@@ -180,7 +186,26 @@ def _warning(item, links):
             f'<p><span class="note">Lưu ý:</span> {esc(item["luu_y"])}</p></li>')
 
 
-def lesson_blocks(lesson):
+def listed_terms(groups):
+    """{số bài: [(thuật ngữ, giây)]} của các nhóm được liệt kê ngay trên trang bài, như Vị thuốc.
+
+    Một thuật ngữ thuộc về bài ở dẫn nguồn đầu tiên trong định nghĩa của nó.
+    """
+    found = {}
+    for group in groups:
+        if group["nhom"] not in C.get("liet_ke_trong_bai", []):
+            continue
+        for term in group["muc"]:
+            _, cites = refs(term.get("dinh_nghia", ""))
+            if cites:
+                number, seconds = cites[0]
+                found.setdefault(number, []).append((term, seconds))
+    for rows in found.values():
+        rows.sort(key=lambda row: row[1])
+    return found
+
+
+def lesson_blocks(lesson, listed=()):
     notes, n = lesson["ghi_chu"], lesson["so"]
 
     def items(rows, prefix=""):
@@ -195,8 +220,13 @@ def lesson_blocks(lesson):
         rows = "".join(_warning(r, "".join(_seek_link(*ref) for ref in r["refs"])) for r in notes["than_trong"])
         warning = (f'<details class="warn" open><summary>Cần thận trọng ({len(notes["than_trong"])})</summary>'
                    f'<ul>{rows}</ul></details>')
+    if listed:
+        links = "".join(f'<li><a class="term" href="../tra-cuu.html#{term["id"]}">{esc(term["ten"])}</a> '
+                        f'{_seek_link(n, seconds)}</li>' for term, seconds in listed)
+        out.append(f'<section class="summary herbs"><h2>Vị thuốc trong {UNIT.lower()}</h2><ul>{links}</ul></section>')
     if notes["y"]:
-        out.append(f'<section class="summary" id="y-chinh"><ul>{items(notes["y"], "y")}</ul></section>')
+        title = "<h2>Ý chính</h2>" if listed else ""
+        out.append(f'<section class="summary" id="y-chinh">{title}<ul>{items(notes["y"], "y")}</ul></section>')
     if notes["chuyen"]:
         out.append(f'<section class="summary"><h2>Chuyện lâm sàng và vị thuốc</h2>'
                    f'<p class="meta">Lời kể của người giảng, không phải hướng dẫn điều trị.</p>'
@@ -315,6 +345,12 @@ def topic_backlinks():
             for number, topics in found.items()}
 
 
+
+def han(c):
+    """Chữ Hán của phần/thiên, nếu có."""
+    return f' <span class="han" lang="zh">{c["han"]}</span>' if c.get("han") else ""
+
+
 def load_chapters(chapters):
     blocks = {}
     current = None
@@ -333,7 +369,7 @@ def note_box(base="", text=NOTE):
 
 def _shell(title, content, path, depth=1):
     note = note_box("" if depth else "he-thong/")
-    write(DOCS / path, page(f"{title} · {NOI_KINH['ten']}", note + content, depth=depth, active="topics"))
+    write(DOCS / path, page(f"{title} · {C['ten']}", note + content, depth=depth, active="topics", course=C["id"]))
 
 
 def build(lessons, chapters, terms):
@@ -357,16 +393,16 @@ def build(lessons, chapters, terms):
 <nav class="pager">{''.join(step)}</nav>
 </article>""", f"he-thong/{topic['slug']}.html")
 
-    # Tóm tắt theo thiên
+    # Tóm tắt theo thiên (hoặc theo phần)
     parts = []
     for c, points in load_chapters(chapters):
-        links = "".join(f'<a class="chip" href="../bai/{_lessons[n]["slug"]}.html">Bài {n}</a>' for n in c["bai"])
+        links = "".join(f'<a class="chip" href="../bai/{_lessons[n]["slug"]}.html">{UNIT} {n}</a>' for n in c["bai"])
         bullets = "".join("<li>" + inline(point, "../") + "</li>" for point in points)
-        parts.append(f'<h2 id="thien-{c["so"]}">Thiên {c["so"]}. {esc(c["ten"])} '
-                     f'<span class="han" lang="zh">{c["han"]}</span></h2><div class="chips">{links}</div>'
+        parts.append(f'<h2 id="{PART["neo"]}-{c["so"]}">{PART["ten"]} {c["so"]}. {esc(c["ten"])} '
+                     f'{han(c)}</h2><div class="chips">{links}</div>'
                      f'<ul>{bullets}</ul>')
-    _shell("Tóm tắt thiên", f'<article class="doc"><p class="eyebrow"><a href="../chuyen-de.html">Chuyên đề</a></p>'
-           f'<h1>Tóm tắt 19 thiên</h1>{"".join(parts)}</article>', "he-thong/theo-thien.html")
+    _shell(f"Tóm tắt {PART['ten'].lower()}", f'<article class="doc"><p class="eyebrow"><a href="../chuyen-de.html">Chuyên đề</a></p>'
+           f'<h1>{PART["tieu_de"]}</h1>{"".join(parts)}</article>', f"he-thong/{PART['slug']}.html")
 
     # Hai trang gom từ ghi chú từng bài
     def gathered(key, title, lead, path, as_warning):
@@ -380,14 +416,14 @@ def build(lessons, chapters, terms):
             for r in rows:
                 links = "".join(cite_link(*ref, "../") for ref in r["refs"])
                 lis.append(_warning(r, links) if as_warning else f'<li>{esc(r["text"])} {links}</li>')
-            parts.append(f'<h2>Bài {lesson["so"]}</h2><ul>{"".join(lis)}</ul>')
+            parts.append(f'<h2>{UNIT} {lesson["so"]}</h2><ul>{"".join(lis)}</ul>')
         cls = "doc warnings" if as_warning else "doc"
         _shell(title, f'<article class="{cls}"><p class="eyebrow"><a href="../chuyen-de.html">Chuyên đề</a></p>'
                f'<h1>{title}</h1><p class="lead">{lead}</p>{"".join(parts)}</article>', path)
         return total
 
     cases = gathered("chuyen", "Chuyện lâm sàng và vị thuốc",
-                     "Lời kể và cách làm của người giảng, gom theo bài. Không phải hướng dẫn điều trị.",
+                     f"Lời kể và cách làm của người giảng, gom theo {UNIT.lower()}. Không phải hướng dẫn điều trị.",
                      "he-thong/ca-benh.html", False)
     warnings = gathered("than_trong", "Cần thận trọng",
                         "Những điều trong bài giảng trái với y học hiện đại hoặc có thể gây hại nếu làm theo. "
@@ -401,13 +437,13 @@ def build(lessons, chapters, terms):
                         f'<span>{esc(by_slug[s]["mo_ta"])}</span></a>' for s in slugs)
         stages.append(f'<li><h3><span>{step}</span>{name}</h3><div>{cards}</div></li>')
     overview = sections((DATA / "tong-ket.md").read_text())
-    parts = "\n".join(f"## {name}\n\n{overview[name]}" for name in OVERVIEW)
+    parts = "\n".join(f"## {name}\n\n{overview[name]}" for name in C["tong_quan"])
     _shell("Chuyên đề", f"""<article class="doc wide">
 <h1>Chuyên đề</h1>
-<h2>Sơ đồ 5 chặng</h2>
+<h2>Sơ đồ {len(MAP)} chặng</h2>
 <ol class="map">{''.join(stages)}</ol>
 <div class="shortcuts">
-<a href="he-thong/theo-thien.html"><strong>Tóm tắt 19 thiên</strong><span>Đi theo trình tự sách Tố Vấn.</span></a>
+<a href="he-thong/{PART["slug"]}.html"><strong>{PART["tieu_de"]}</strong><span>{PART["the"]}</span></a>
 <a href="he-thong/ca-benh.html"><strong>Chuyện lâm sàng và vị thuốc</strong><span>{cases} mục gom từ các bài.</span></a>
 <a class="danger" href="he-thong/than-trong.html"><strong>Cần thận trọng</strong><span>{warnings} điều nên đọc trước khi áp dụng.</span></a>
 </div>
@@ -423,21 +459,21 @@ def export(lessons, chapters, order):
     def link(match, default=None):
         number, seconds = int(match[1] or default), int(match[2])
         p = paragraph_at(number, seconds)
-        return f"[Bài {number} · {clock(p['t'])}]({watch_url(_lessons[number]['id'], p['t'])}) "
+        return f"[{UNIT} {number} · {clock(p['t'])}]({watch_url(_lessons[number]['id'], p['t'])}) "
 
     def convert(text, default=None):
         return CITE.sub(lambda m: link(m, default), text)
 
-    out = [f"# {NOI_KINH['ten']}: tổng hợp bài giảng", "", f"> {NOTE}", "", "# Tổng kết", "",
+    out = [f"# {C['ten']}: tổng hợp bài giảng", "", f"> {NOTE}", "", "# Tổng kết", "",
            convert((DATA / "tong-ket.md").read_text())]
     for topic in order:
         out += [f"# {topic['ten']}", "", f"> {topic['mo_ta']}", convert(topic["body"]), ""]
-    out += ["# Tóm tắt theo thiên", ""]
+    out += [f"# Tóm tắt theo {PART['ten'].lower()}", ""]
     for c, points in load_chapters(chapters):
-        out += [f"## Thiên {c['so']}. {c['ten']}", ""] + [f"- {convert(p)}" for p in points] + [""]
+        out += [f"## {PART['ten']} {c['so']}. {c['ten']}", ""] + [f"- {convert(p)}" for p in points] + [""]
     out += ["# Ý chính từng bài", ""]
     for lesson in lessons:
-        out += [f"## Bài {lesson['so']}", "", lesson["tom_tat"], ""]
+        out += [f"## {UNIT} {lesson['so']}", "", lesson["tom_tat"], ""]
         for title, key in SECTIONS.items():
             rows = lesson["ghi_chu"][key]
             if not rows:
@@ -451,4 +487,4 @@ def export(lessons, chapters, order):
                 out.append(f"- {r['text']} {cites}{tail}")
             out.append("")
     text = "\n".join(out) + "\n"
-    write(ROOT / "TONG-HOP.md", text)
+    write(ROOT / C["tep_tong_hop"], text)

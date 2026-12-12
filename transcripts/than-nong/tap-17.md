@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 17
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Tế tân và đau đầu theo sáu kinh; thạch hộc, ba kích thiên, bạch anh, bạch hao và thiên ma.
+
 Video: https://www.youtube.com/watch?v=8xiap8j4VzA
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Tế tân (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=0s) Cẩn thận là một chuyện, nhưng chúng ta vẫn có rất nhiều cách. Khí dương trong nước bốc hơi, ta có tiểu tướng, trung tướng, đại tướng và tế tân là tiểu tướng. Vẫn chưa đến mức dùng trung tướng hay đại tướng, đây mới chỉ là tiểu tướng, mà ngay cả tiểu tướng thì nam phái đã không dám dùng.
 
@@ -47,6 +53,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:07`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=307s) Tế Tân là vị thuốc hàng đầu trị phong đau, đau đầu, đau khớp hay đau phong thấp đều dùng được. Vì mang tính nhiệt, vị cay nồng có tính phát tán và hoành hành. Hoành hành nghĩa là không đâu không tới. Sức phát tán của nó cực kỳ mạnh mẽ, không gì cản nổi cho nên khi cơ thể có các chứng hàn phong ta đều có thể sử dụng Tế Tân.
 
+## Tế tân chỉ dùng cho chứng hàn
+
 [`05:28`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=328s) Có người hỏi Tế Tân giúp trừ thủy đúng không? Nhưng nếu ho dữ dội ho ra đờm vàng, rêu lưỡi vàng tức nhiệt khái thì không dùng Tế Tân vì nó có tính nhiệt.
 
 [`05:38`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=338s) Nhất định phải là hàn khái mới dùng Tế Tân. Ho ra đờm trắng, người không khát cứ ho liên tục. Ho ra dịch đờm lỏng như nước hoặc ho không đờm không khát, sắc mặt nhợt nhạt, rêu lưỡi trắng bệch.
@@ -79,6 +87,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:53`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=533s) Đúng không nào? Còn nhiệt tắc tùng, nhiệt thì sưng trướng. Nhiệt làm chỗ đau sưng phồng lên. Phát chứng ra ngoài. Cho nên cơ mặt bị giật co rút là do hàn, lúc này phải dùng thuốc ấm, dùng dương dược tính nhiệt.
 
+## Đau đầu theo sáu kinh
+
 [`09:15`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=555s) Để trục hàn đi, Trương Nguyên Tố nói dùng độc hoạt trị thiếu âm đầu thống, còn chứng trọng cảnh thì phân định rõ ràng, thái dương đầu thống dùng khương hoạt, tương tự như độc hoạt ta nói hôm qua.
 
 [`09:28`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=568s) Thiếu âm chứng dùng Tế Tân, dương minh chứng dùng bạch chỉ, quyết âm chứng dùng xuyên khung, ngô thù du. Thiếu dương chứng dùng sài hồ, danh y thành vô kỷ thời Kim Nguyên. Cũng nói đạm khí bất túc thì dùng Tế Tân.
@@ -98,6 +108,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:06`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=666s) Như ăn hoa tiêu chẳng hạn, dĩ nhiên phụ tử, ô đầu cũng gây tê lưỡi nhưng ta biết cách chế ngự. Vì vậy thầy thuốc phải nắm rõ dược tính để biết khi nào nên dùng, đừng dại lấy ô đầu đi nấu lẩu cay.
 
 [`11:19`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=679s) Làm thế là sai hoàn toàn nhưng chúng ta có phương pháp phối ngũ để hóa giải độc tính ô đầu khi cần thiết. Dần dần mọi người sẽ đi sâu vào trọng tâm vấn đề.
+
+## Vị thứ 42: thạch hộc
 
 [`11:32`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=692s) Những vị thuốc trong Thương Hàn luận tôi sẽ phân tích kỹ, đó đều là các vị kinh phương hay dùng. Vị tiếp theo, vị thứ 42 gọi là Thạch Hộc.
 
@@ -134,6 +146,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:56`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=956s) Thạch học giúp tư âm hạ hỏa, trẻ nhỏ bị vị nhiệt rêu lưỡi dính nhớt chính là hiện tượng vị nhiệt. Lúc này các vị đều có thể dùng thạch học.
 
 [`16:10`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=970s) Thuốc tư âm như tôi vừa nói, bình thường đều uống được. Nếu vị hơi hàn một chút thì người sẽ gầy đi. Nên người vị hàn đa số là người gầy, muốn thiết kế bài thuốc giảm cân chỉ cần làm cho vị hơi hàn đi là gầy ngay. Vị hàn sẽ bớt thèm ăn, người béo phì tích nước và mỡ ta rút bớt tân dịch thừa trong cơ bắp ra là tự khắc thon gọn lại ngay.
+
+## Vị thứ 43: ba kích thiên
 
 [`16:36`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=996s) Đến phần các vị thuốc đó tôi sẽ giới thiệu chi tiết. Vị thuốc thứ 43 Ba Kích Thiên. Đây chính là củ thạch hộc, mọi người xem màu nó vàng ươm.
 
@@ -201,6 +215,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:45`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1485s) Bình thường không bệnh cũng có thể hầm canh hoặc dùng dạng thuốc viên. Bài Hán đường số 68 chính là từ nguyên lý này. Bình thường phải biết bảo dưỡng cơ thể, đừng để đến khi bệnh nặng mới chữa thì rất vất vả.
 
+## Vị thứ 44: bạch anh
+
 [`25:01`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1501s) Mời các vị xem vị thuốc thứ 44 trong Thần Nông Bản Thảo Kinh. Bạch Anh. Bạch Anh là loại dùng toàn cây làm thuốc.
 
 [`25:18`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1518s) Từ rễ, thân đến lá của cây Bạch Anh đều dùng được, vị ngọt tính lạnh. Vị thuốc này ít khi dùng trên lâm sàng vì vị ngọt tính lạnh.
@@ -211,11 +227,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`25:48`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1548s) Trị chứng phong chẩn ở trẻ em vì Bạch Anh vị ngọt. Tính lạnh nên giải các chứng nhiệt bệnh, trẻ em phong nhiệt, sốt cao, nổi phong chẩn.
 
+## Vị thứ 45: bạch hao
+
 [`25:58`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1558s) Mẩn đỏ, xuất phát ban đều có thể dùng. Vị thứ 45. Bạch Hào, chữ này đọc là Hào. Bạch Hào. Bạch Hào. Vị thuốc này vị ngọt bình, giúp bổ ích khí lực mọc tóc.
 
 [`26:38`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1598s) Và làm đen tóc, loại mọc dưới nước là tốt nhất. Bạch mao sống dưới nước, vị thuốc này khi kê đơn ít khi dùng, tuy nhiên được xếp trong Thần Nông Bản Thảo Kinh.
 
 [`26:52`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1612s) Đều là những vị thượng phẩm quan trọng. Các vị có thể tìm hiểu thêm, bạch mao giúp nuôi dưỡng mái tóc. Bổ ích khí lực, thuốc mang tính dưỡng thích hợp dùng bồi bổ hàng ngày.
+
+## Vị thứ 46: thiên ma (xích tiễn)
 
 [`27:09`](https://www.youtube.com/watch?v=8xiap8j4VzA&t=1629s) Uống vào không có tác dụng phụ. Vị ngọt, tính bình, không đắng. Vị thứ 46 Xích Kiếm. Nếu bạn kê tên Xích Kiếm trong đơn thuốc mang ra tiệm Đông y, rất ít người biết đó là vị gì, nhưng nếu ghi Thiên Ma thì tiệm thuốc nào cũng biết.
 

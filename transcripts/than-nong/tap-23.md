@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 23
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Sa sâm; mười hai vị từ bạch thố hoắc tới đông quỳ tử, trong đó nhiều vị nay không còn dùng; mở đầu quế chi.
+
 Video: https://www.youtube.com/watch?v=kkihGF1u7w4
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Sa sâm (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=0s) Dùng liều cao là được, vị thuốc này vốn không có độc. Nên khi sử dụng quý vị hoàn toàn không cần lo lắng. Phàm các vị thuốc có khả năng tư âm bổ phế, nhuận phế, bồi bổ phế khí đều có thể tư dưỡng can mộc, chế ngự can khí.
 
@@ -23,9 +29,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:07`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=127s) Còn khi chữa bệnh phế nặng dù cấp tính hay nguy kịch tôi đều không dùng các vị tư bổ này mà sẽ dùng kinh phương nói về phế hàn.
 
+## Vị thứ 80: bạch thố hoắc
+
 [`02:20`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=140s) Khi phế bị nhiễm hàn ta phải dùng thuốc đại nhiệt như can khương để trừ phế hàn, hiệu quả vượt trội sa sâm hay nhân sâm. Vì thế các y gia nam phái như kim nguyên tứ đại gia thường thiên về dùng thuốc tư bổ. Thưa quý vị vị thứ 80 là bạch thỏ hoắc, đây là vị thuốc lâu đời ngày xưa rất hay dùng để giải độc nhưng ngày nay hầu như không còn ai nhận biết nữa, sách ghi trị chó dại cắn rắn cắn, ong đốt hay ngộ độc thức ăn đều có thể dùng.
 
 [`02:56`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=176s) Người hiện đại không còn biết hình dáng vị thuốc này nữa. Thời gian quá lâu khiến nó bị thất truyền. Y học cổ truyền của chúng ta có nhiều tinh hoa thất truyền thật đáng tiếc.
+
+## Vị thứ 81: từ trường khanh
 
 [`03:14`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=194s) Đến vị thứ 81 Từ Trường Khanh. Hiện nay có rất nhiều người sử dụng vị thuốc này. Tên vị thuốc chính là tên của danh y từng dùng nó chữa khỏi rất nhiều bệnh.
 
@@ -41,17 +51,23 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:38`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=278s) Đều có thể dùng Từ Trường Khanh. Các bệnh truyền nhiễm đều có thể gia giảm vị thuốc này. Chúng ta chuyển sang vị tiếp theo.
 
+## Vị thứ 82: thạch long sô
+
 [`04:50`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=290s) Vị thuốc thứ 82 là Thạch Long Chu. Tên hiện đại của nó gọi là Long Tu Thảo. Long Tu Thảo giúp thanh nhiệt ở tâm kinh, giải tỏa uất nhiệt và thông lợi tiểu trường.
 
 [`05:10`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=310s) Nó có công năng tương tự Hoàng Bá hay các vị thuốc lợi niệu, lợi bàng quang đã học. Tác dụng điều trị tương tự nhau.
 
 [`05:22`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=322s) Thánh Y Trương Trọng Cảnh không sử dụng Long Tu Thảo hay Từ Trường Khanh. Các chứng lâm bệnh tiểu ra máu quý vị có thể tham khảo thêm trong sách. Thuốc này thuộc nhóm hàn lương.
 
+## Vị thứ 83: hy thiêm
+
 [`05:40`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=340s) Vị thuốc thứ 83 gọi là Hy Thiêm, tục gọi là Lộc Hàm Thảo. Chữ Lập này có người viết thế này. Mang tính hàn lương. Vị thuốc này chủ trị các triệu chứng bụng chướng to như cái trống chi dưới, yếu sức hoặc bị tràn dịch ổ bụng, ngoài ra chữa phong thấp xương khớp cũng vô cùng hiệu quả.
 
 [`06:21`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=381s) Sách Hoàng Đế Nội Kinh cũng có đề cập đến. Vị Lộc Hàm Thảo này tuy nhiên có một điều cấm kỵ quan trọng. Phụ nữ đang mang thai hoặc muốn thụ thai tuyệt đối không được dùng. Phụ nữ dùng Lộc Hàm Thảo sẽ rất khó thụ thai. Vị thuốc này vốn chuyên trị thủy thũng, thông lợi khớp xương, chữa phong thấp.
 
 [`06:46`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=406s) Nhưng đại kỵ với người chuẩn bị mang thai vì gây khó thụ thai. Do đó có thể dùng Lộc Hàm Thảo để ngừa thai.
+
+## Vị thứ 84: vân thực
 
 [`07:01`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=421s) Vị thuốc thứ 84 gọi là Vân Thạch. Trong Đông y, quý vị thấy đấy, Đông y vô cùng kỳ diệu. Tác dụng trị sốt Z của vân.
 
@@ -64,6 +80,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`09:13`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=553s) Rất nhiều người thiệt mạng chỉ vì tiêu chảy không cầm được. Chết vì tiêu chảy thật chua xót, vốn dĩ cứu được nhưng họ không biết cách chữa, trong khi Đông y có Thường Sơn, Vân Thạch. Ta có vô số vị thuốc hiệu nghiệm trị sốt rét hay tiêu chảy, Đông y cứ căn cứ theo chứng trạng mà biện chứng luận trị.
 
 [`09:31`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=571s) Dù là chứng lỵ nặng đến đâu, ta kết hợp lợi tiểu cũng có thể cầm lỵ hoàn toàn. Đó chính là công hiệu của Vân Thạch.
+
+## Vị thứ 85: vương bất lưu hành
 
 [`09:42`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=582s) Vì thế sau này hễ gặp bệnh sốt rét hay trong bụng có giun sán, nhiễm ký sinh trùng, quý vị đều có thể dùng vị thuốc này. Vị thuốc thứ 85 gọi là Vương Bất Lưu Hành. Trong Kinh Phương có bài Vương Bất Lưu Hành Tán, lấy Vương Bất Lưu Hành làm chủ.
 
@@ -84,6 +102,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:58`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=718s) Các bệnh lý ở vú đả thông huyết mạch, thông sữa, quý vị thấy đấy. Còn điều trị kinh nguyệt không đều. Trong các bài thuốc dân gian dùng rất nhiều như Xạ Mạch Nha có khả năng tiêu sữa, còn bài thông tuyến thang.
 
 [`12:18`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=738s) Dùng cho phụ nữ thiếu sữa, kết hợp móng giò heo chứa nhiều chất keo dinh dưỡng. Uống vào sữa tiết ra rất nhiều, kết hợp vương bất lưu hành với các vị thuốc bổ khác.
+
+## Vị thứ 86: thăng ma
 
 [`12:30`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=750s) Quý vị có thể tham khảo áp dụng. Vị thứ 86 là thăng ma. Đây là vị thuốc được sử dụng rất phổ biến. Thăng ma. Thăng ma. thuốc thăng ma này quý vị sẽ...
 
@@ -107,6 +127,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:13`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=913s) Mụn nhọt, lở loét chân răng lợi, khả năng thanh nhiệt giải độc cực kỳ mạnh mẽ. Quý vị nên nhớ thuốc tốt nhất là thuốc vừa dùng ngoài vừa uống trong.
 
+## Vị thứ 87: thanh nhương (hồ ma)
+
 [`15:37`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=937s) Thoa bên ngoài, sắc uống bên trong, phối hợp hai chiều. Vị thứ 87 gọi là thanh lang, hình dáng của nó như thế này.
 
 [`15:46`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=946s) Thanh lang. Vị thuốc thanh lang này thời cổ ngày nay chính là hồ ma hạt vừng. Hồ ma tử. Thồ nghĩa là từ nước ngoài du nhập vào, ma là vừng ép ra dầu.
@@ -120,6 +142,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:26`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1046s) Bổ sung não tủy rất tốt. Hàng ngày quý vị có thể rang chín để ăn. Càng rang dầu càng tiết ra nhiều. Dùng làm thực phẩm hay làm thuốc đều được, phần phụ lục phía sau có ghi chép.
 
 [`17:50`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1070s) Giải thích của y gia cổ đại về công dụng của dầu vừng, quý vị có thể đọc thêm. Để hiểu công hiệu của hồ ma.
+
+## Vị thứ 88: đông quỳ tử
 
 [`18:08`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1088s) Vị thứ 88 gọi là cự hoạt. Nói cự hoạt nhiều người chưa hình dung ra chính là đương quy tử. Đương quy tử. Tức vị cự hoạt, quý vị xem hình minh họa.
 
@@ -139,6 +163,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:34`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1234s) Phương pháp của đông y vô cùng phong phú. Các bài thuốc kinh nghiệm ở phần sau quý vị tự tham khảo. Đại danh y Tôn Tư Mạc khen Đông Quỳ là món rau bổ tỳ dùng đọt lá Đông Quỳ nấu canh ăn để bồi bổ tỳ tạng lợi vị khí nhuận đại tràng ngày xưa.
 
+## Vị thứ 89, 90, 91: bạch kỳ, khu thảo, hoài mộc
+
 [`20:56`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1256s) Lá Đông Quỳ thường được xào ăn vừa ngon miệng vừa kiện tỳ nhuận tràng vị. Vị thứ 89 là Bạch Cờ, vị thuốc này ngày nay không còn ai dùng, đã thất truyền.
 
 [`21:17`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1277s) Quý vị đọc qua cho biết, vị thứ 90 là Khu Thảo. Vị thứ 91 là Hoài Mộc. Ba vị thuốc này đến nay không ai còn biết đến, rất đáng tiếc. Sau này có cơ hội đi khảo sát thực địa, chúng ta sẽ tìm kiếm lại.
@@ -146,6 +172,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:34`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1294s) Nhiều khi phải nhạy bén vì tên thuốc liên quan đến tiếng địa phương. Như trong kinh phương có bài Đễ Đương Thang. Tên gọi bắt nguồn từ thổ ngữ Thiểm Tây, Đễ Đương nghĩa là thỏa đáng chính xác nhất. Không phương cách nào thay thế được nên mới gọi là Đễ Đương Thang.
 
 [`21:57`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1317s) Do đó nghiên cứu đông y cũng cần có chút năng khiếu ngôn ngữ, muốn hiểu thổ ngữ thì nghe kịch Tương Thanh để biết người Sơn Tây, Thiểm Tây phát âm ra sao.
+
+## Vị thứ 92: mẫu quế (quế chi)
 
 [`22:13`](https://www.youtube.com/watch?v=kkihGF1u7w4&t=1333s) Khi nghe người dân bản địa phát âm, ta liền nhận ra vị thuốc cổ. Hiện tại một số vị đã thất truyền. Tiếp theo ta tìm hiểu vị Mẫu Quế, Quế có hai loại.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 11
 
+Phần 3: Thượng kinh: các vị bổ chính
+
+Kiêng kỵ của nhân sâm; thiên môn đông, cam thảo và địa hoàng.
+
 Video: https://www.youtube.com/watch?v=6R5VXiKPkFE
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Nhân sâm (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=0s) Củ này trông như thế nào? Chắc mọi người cũng từng nhìn thấy rồi. Nếu như chúng ta không có nhân sâm, không thể kiếm được nhân sâm thì có thể phối hợp hoàng kỳ với cam thảo để thay thế. Đây chính là điểm mấu chốt. Cách này rất hiệu quả nhờ giúp bổ khí, hành khí trong các phương tễ cổ như bài Tiểu Sài Hồ Thang trong Kinh Phương.
 
@@ -22,6 +28,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:50`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=110s) Khi cơ thể suy kiệt đại hư hoặc khi bệnh nhân đã hồi phục nhưng khí huyết chưa đủ mới là lúc thích hợp dùng nhân sâm.
 
 [`02:00`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=120s) Tuy nhiên nếu người bệnh nhân sâm và bị bốc hỏa, gây lở loét miệng hoặc khô họng khát nước, đó là hiện tượng thượng hỏa do sâm. Nguyên nhân là vì phế da vốn đã có nhiệt, không hợp dùng nhân sâm. Lúc này quý vị chỉ cần thanh trừ phế nhiệt là được.
+
+## Vị thứ 22: thiên môn đông
 
 [`02:19`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=139s) Vậy làm sao để thanh trừ phế nhiệt? Quý vị hãy xem trang 28, vị thuốc thứ 22. Vị thuốc thứ 22 trong bản kinh có tên là Thiên Môn Đông.
 
@@ -82,6 +90,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`09:51`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=591s) Vậy mà có nơi lại cấm đoán, vị thuốc tốt không độc thì cấm, còn thuốc thực sự hại người lại không quản lý. Quản lý y tế hiện nay rất bất cập. Cho nên làm chính sách vì dân nhưng thực tế lại gây bất lợi, chỉ làm lợi cho nhóm.
 
 [`10:12`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=612s) Độc quyền hoặc nhà sản xuất riêng lẻ, điều đó hoàn toàn sai lầm. Đến mức nói thật cũng phải giấu tên vì sợ ảnh hưởng.
+
+## Vị thứ 23: cam thảo
 
 [`10:24`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=624s) Cho nên ngày nay nhiều khi khó mà nói thẳng, nói thật công khai. Chúng ta chuyển sang vị thuốc tiếp theo. Vị thứ hai ba Cam thảo. Công dụng của Cam thảo vô cùng rộng rãi, xuất hiện trong hầu hết các bài thuốc Đông y.
 
@@ -166,6 +176,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`22:19`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=1339s) Khi cần công hạ trục thủy mà dùng cam thảo sẽ làm trệ thủy không thoát ra được. Nam phải ôn bệnh, có bài Lục Nhất Tán, sáu phần Hoạt Thạch phối một phần Cam Thảo.
 
 [`22:37`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=1357s) Đó là dùng cho chứng thấp nhiệt nhẹ, Hoạt Thạch tính hàn lương thanh nhiệt. Còn Trúc Thủy cấp bách tuyệt đối không ra Cam Thảo.
+
+## Vị thứ 24: can địa hoàng
 
 [`22:47`](https://www.youtube.com/watch?v=6R5VXiKPkFE&t=1367s) Tiếp theo là vị Cam Địa Hoàng. Vị thứ 24 Cam Địa Hoàng. Vị ngọt tính hàn, nhiều người thấy Sinh Địa, Thục Địa màu đen ngỡ quy kinh thận. Nhưng củ Địa Hoàng nguyên bản màu vàng nên mới gọi tên Địa Hoàng. Qua cửu chưng cửu sái mới chuyển sang sắc đen.
 

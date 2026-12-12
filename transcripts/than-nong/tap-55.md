@@ -1,15 +1,23 @@
 # Thần Nông Bản Thảo Kinh, tập 55
 
+Phần 10: Hạ kinh: công hạ, trục thuỷ, trục đờm; Phần 11: Phụ lục: những vị thầy bổ sung
+
+Ba đậu (chế, công dụng, giải độc); thục tiêu; táo giáp và táo thích; liễu hoa; ngũ linh chi; uất lý nhân; mãng thảo; lôi hoàn; đồng diệp.
+
 Video: https://www.youtube.com/watch?v=3PpQeQq0fmI
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ba đậu: tẩu mã thang với hạnh nhân
 
 [`00:00`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=0s) Dù quý vị xử lý ra sao hay dùng Đại Hoàng thì cũng chẳng có tác dụng gì, hoàn toàn vô hiệu. Vì thức ăn tích tụ quá nhiều, lúc này chỉ có thể trông cậy vào vị Ba Đậu. Về Ba Đậu chính là dùng bài Tẩu Mã Thang kết hợp Ba Đậu với Hạnh Nhân.
 
 [`00:16`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=16s) Tôi chưa dạy quý vị cách chế biến ngay bây giờ, cho đến khi giảng sâu vào phần Kinh Phương ta sẽ nói tiếp. Chỉ cần uống một liều là tống sạch tích trệ ra ngoài, nhưng phải chế biến đúng cách. Vị này không sắc mà chỉ hãm nước. Hãy bảo bệnh nhân ngồi sẵn lên bồn cầu trước rồi mới cho uống thuốc, nếu không sẽ không kịp chạy.
 
 [`00:32`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=32s) Thuốc vào là tống ra ngay tức thì, tác dụng cực kỳ nhanh. Không có vật gì cản nổi sức tống của nó, lực của Ba Đậu dữ dội vô cùng.
+
+## Ba đậu và hạt cà phê
 
 [`00:42`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=42s) Còn về vị thuốc này, mời quý vị quan sát. Tính vị của nó cay nồng, tính đại nhiệt, dược tính rất hung hãn. Đây là vị thuốc tính đại nhiệt và có độc tính rất cao, là hạt của cây Ba Đậu thân gỗ cao lớn.
 
@@ -25,6 +33,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:11`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=131s) Người phương Tây dùng được là vì sau khi sao rang cháy, đặc tính của nó đã thay đổi. Còn Đông y chúng ta chỉ cần phơi khô trực tiếp là dùng về chủ trị.
 
+## Ba đậu: công dụng, chỉ một liều
+
 [`02:24`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=144s) Ba đậu là vị thuốc tấn hạ công kích rất mạnh, đi thẳng vào tạng phủ, đả thông bế tắc, phá trừ tích tụ. Trị các chứng đại phúc thủy thũng, bụng tích trệ nước và thức ăn.
 
 [`02:36`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=156s) Thức ăn tắc nghẽn trong đường ruột hoặc cổ họng bế tắc đều có thể dùng ba đậu. Ba đậu vừa vào là cổ họng khai thông ngay, không thứ gì cản nổi sức mạnh của ba đậu.
@@ -39,6 +49,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:52`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=232s) Chỉ dùng đúng một thang, tuyệt đối không dùng đến thang thứ hai. Đường Tông Hải nhận định, dầu ba đậu có tính trơn trượt, chủ đi xuống, thông đại tiện rất mạnh. Vị của nó đại tân đại nhiệt, cay nồng dữ dội, nhiệt cực thì sinh hãn, tác dụng nhanh chóng không dừng.
 
+## Bào chế ba đậu; giải độc bằng nước lạnh
+
 [`04:09`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=249s) Khi bào chế bài tẩu mã thang, nếu ngón tay trực tiếp chạm vào hạt ba đậu, thả vào nước vắt lấy dịch chung với hạnh nhân thì ngón tay chạm vào từ móng tay cho đến vùng da xung quanh đều sẽ bị đau rát, nóng bỏng như ớt sát vào, dược lực vô cùng hung hãn.
 
 [`04:30`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=270s) Nó chủ trị các độc khí tích tụ ở vùng ngực và thượng vị. Nói chung, khi bệnh nhân bị bế tắc hoàn toàn, mọi phương thuốc đều bất lực, quý vị phải nghĩ ngay đến ba đậu. Ba đậu là tuyến phòng thủ cuối cùng, là vị thuốc công kiên phá tích cuối cùng của người thầy thuốc.
@@ -48,6 +60,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`05:11`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=311s) Nếu quý vị bảo uống ba đậu rồi mà phân vẫn chưa ra, đó là do liều lượng chưa đủ. Tuyệt đối không có chuyện không ra, chắc chắn do liều lượng chưa tới.
 
 [`05:22`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=322s) Các bác sĩ phái ôn bệnh đều biết đến vị thuốc này nhưng họ không dám sử dụng. Khi sử dụng, chúng ta chỉ dùng vài hạt chứ không dùng đến một hay hai chỉ làm bệnh nhân hoảng sợ.
+
+## Thục tiêu (hoa tiêu)
 
 [`05:39`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=339s) Chỉ cần vài hạt là đủ rồi. Khi giảng đến thương hàn luận, tôi sẽ phân tích kỹ lại vị này. Tiếp theo xin mời quý vị quan sát vị thục tiêu. Chữ thục này chính là vùng tư xuyên.
 
@@ -81,6 +95,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:29`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=569s) Rang thục tiêu cùng với muối xong chà sát lên miếng thịt ba chỉ đem treo phơi gió, thịt sẽ rất thơm ngon và không bị hỏng. Đó là nhờ khả năng sát trùng kháng khuẩn của thục tiêu.
 
+## Vị 315: táo giáp (bồ kết)
+
 [`09:45`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=585s) Khi chọn dược liệu nhớ chọn loại nứt miệng, loại khép miệng tuyệt đối không dùng. Đó là vị thục tiêu. Mời quý vị xem vị thuốc tiếp theo Táo Giáp Bồ Kết. Về Táo Giáp đây là loại tôi mang từ Mỹ về.
 
 [`10:16`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=616s) Quả táo giáp khô có hình dạng như thế này. Vì quả đã khô nên bẻ một cái là gãy ngay. Ta cho vào cối đập nát ra rồi mới đem đi sắc.
@@ -92,6 +108,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:10`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=670s) Người ta dùng táo giáp để giặt đồ, vò trực tiếp quả táo giáp thì không ra bọt đâu. Nên phải ngâm táo giáp vào nước.
 
 [`11:22`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=682s) Đặt quần áo lên thớt gỗ rồi dùng chày đập liên tục. Đập như vậy mới tạo ra chất kiềm để giặt sạch. Bây giờ đương nhiên không ai dùng táo giáp để giặt đồ nữa.
+
+## Táo giáp tẩy đờm, tính kiềm
 
 [`11:38`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=698s) Táo giáp có tính kiềm rất mạnh. Nên khi cần tẩy loại đờm rất đặc, vàng nồng chúng ta phải dùng táo giáp. Đời thời dân quốc nhiều người hút thuốc phiện, cổ họng đọng đầy đờm đặc. Nhiều hơn cả người hút thuốc lá, ta dùng táo giáp để tẩy sạch đờm tích tụ.
 
@@ -109,6 +127,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`13:31`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=811s) Hai vị này nhất định phải đi đôi với nhau, đó là phản xạ tự động. Nó giúp phá kiên chẩn, trị tràng rung, viêm ruột mưng mủ, đau bụng.
 
+## Xông hậu môn bằng hùng hoàng
+
 [`13:45`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=825s) Các mụn nhọt sưng độc đều có thể dùng. Sách Ôn Cơ Ghi đốt lấy khói xông trị trĩ lậu, lòi dom. Táo giáp đốt thành khói dùng để xông hậu môn. Khi bị mụn nhọt hậu môn lở loét không khép miệng ta lấy một mảnh ngói nướng nóng lên phía dưới đốt lửa nhưng không ngồi trực tiếp lên mảnh ngói.
 
 [`14:12`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=852s) Làm chiếc ghế gỗ có lỗ ở giữa, phía dưới đặt bếp than nhỏ. Đặt mảnh ngói lên trên, rắc hùng hoàng lên vòi nướng nóng.
@@ -125,6 +145,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:32`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=932s) Đặc biệt là dạng đờm khô dính cứng đầu. Thường gặp ở người già, người hút thuốc lá, thuốc phiện mãn tính. Thì không thể không dùng táo giáp.
 
+## Táo giáp thích
+
 [`15:46`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=946s) Các vị thuốc khác không tẩy nổi vì táo giáp có tính kiềm tẩy rửa rất mạnh. Tiếp theo là táo giáp thích hay còn gọi là bồ kết.
 
 [`15:58`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=958s) Vị táo giáp thích có vị cay, tính ấm, không độc, công hiệu khu phong, sát trùng. Công năng tương tự táo giáp nhưng lực đả thông còn mạnh mẽ hơn. Khi cổ họng bị sưng bế tắc nghẽn, ta đều có thể dùng táo giáp thích.
@@ -132,6 +154,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`16:12`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=972s) Hoặc các vết lở loét mưng mủ mãn tính. Phòng khám của tôi luôn có sẵn táo giáp và và giáp thích. Ở Mỹ không sợ hàng vì ít người nhập vị này.
 
 [`16:24`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=984s) Quý vị cứ yên tâm. Tôi lại mong người khác ít dùng để giá dược liệu không bị đẩy lên cao. Chỉ sợ mọi người tranh nhau mua làm giá thuốc tăng vọt.
+
+## Vị 316: liễu hoa
 
 [`16:44`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1004s) Vị số 36 là liễu hoa. Ở vùng Giang Nam ven sông hồ trồng rất nhiều liễu. Công viên ở Đài Trung cũng trồng nhiều liễu ven hồ.
 
@@ -149,6 +173,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:39`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1119s) Khi chưa phẫu thuật xâm lấn hay sinh thiết, dùng rễ liễu sắc uống. Cho hiệu quả rất tuyệt vời, có thể tự đào rễ liễu về dùng. Đào vài nhánh rễ liễu tươi về sắc uống, không tốn kém gì.
 
+## Vị 317: ngũ linh chi
+
 [`18:57`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1137s) Dược liệu này quý vị tự đi thu hái. Vị số 37 là ngũ linh chi. Vị ngũ linh chi tôi ứng dụng lâm sàng rất nhiều.
 
 [`19:14`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1154s) Đây là vị thuốc nằm trong Bản thảo cương mục và Thần nông bản thảo. Tính vị của ngũ linh chi vị đắng, tính hơi hàn. Vị đắng, tính hơi hàn giúp giải nhiệt, giảm đau dữ dội.
@@ -164,6 +190,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`20:45`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1245s) Rất tiện lợi và an toàn, ngũ linh chi giúp thông đại tiểu tràng. Chữa sán khí, sưng đau tinh hoàn do kinh can đình trệ.
 
 [`20:57`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1257s) Hễ sưng đau tinh hoàn hay sa ruột đều có thể dùng ngũ linh chi. Vị này ứng dụng rất rộng rãi, hiệu quả lâm sàng vượt trội.
+
+## Vị 318: uất lý nhân
 
 [`21:06`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1266s) Mời quý vị quan sát vị thuốc tiếp theo, uất lý nhân. Vị chua, tính bình, không có độc. Bản thảo kinh ghi chuyên trị đại phúc thuỷ thũng, mặt mắt và bốn chi sưng thũng.
 
@@ -181,6 +209,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:47`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1367s) Thông đại tràng táo kết và giải trừ thủy khí toàn thân rất giỏi. Tuy nhiên dùng quá liều có thể gây tiêu chảy mất nước nên cần lưu ý liều lượng. Trong trường hợp cấp cứu khi nguyên khí chưa suy kiệt, ta có thể dùng liều mạnh tả thủy.
 
+## Vị 319: mãng thảo
+
 [`23:25`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1405s) Vị số 39 là Mãng thảo. Vị Mãng thảo thông thường chúng ta không dùng để uống trong. Chỉ dùng nấu nước rửa bên ngoài.
 
 [`23:53`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1433s) Hiện nay các tiệm thuốc Bắc ít khi bán vị Mãng thảo này. Quý vị đọc tham khảo để biết công dụng của nó. Cây Mãng thảo mọc dại rất nhiều trên núi rừng mình.
@@ -189,9 +219,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:27`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1467s) Phát tán rộng không trung. Nếu có xu hướng đi ra phần biểu và bề mặt da. Nấu nước rửa ngoài giá trị mẩn ngứa, ghẻ lở, diệt trùng cực kỳ hiệu quả.
 
+## Vị 320: lôi hoàn
+
 [`24:50`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1490s) Vị số 320 là Lôi Hoàn. Vị Lôi Hoàn rất phổ biến, nhà thuốc nào cũng có bán. Lôi Hoàn thường được ứng dụng trong nhi khoa.
 
 [`25:07`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1507s) Ta có thể chế Lôi Hoàn thành dạng cao bôi ngoài da cho trẻ em. Tính vị của Lôi Hoàn, vị đắng mặn, tính lạnh có độc nhẹ.
+
+## Vị 321: đồng diệp
 
 [`25:20`](https://www.youtube.com/watch?v=3PpQeQq0fmI&t=1520s) Công dụng chính là tẩy giun sán, diệt trùng tích ở trẻ em, trị tiêu hóa kém. Đặc biệt nhạy đối với giun đũa. Vị số 321 là Đồng Diệp, là cây ngô đồng.
 

@@ -1,11 +1,19 @@
 # Thần Nông Bản Thảo Kinh, tập 46
 
+Phần 8: Trung kinh: chi tử, hậu phác, sừng và côn trùng
+
+Hết bạch cương tàm; các vị côn trùng và động vật hiếm: oa du, thạch long tử, manh trùng, thuỷ điệt, gián, địa biệt trùng, phục dực; ô mai, đậu quyển, thấu mễ.
+
 Video: https://www.youtube.com/watch?v=318wr3jQq4k
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Bạch cương tàm và đau đầu (tiếp)
+
 [`00:00`](https://www.youtube.com/watch?v=318wr3jQq4k&t=0s) Đến khi khối u trong não tương đối lớn, tùy thuộc vị trí, nó sẽ gây liệt hoặc ảnh hưởng đến thị lực. Khi khối u còn rất nhỏ hoặc mới xuất hiện tổn thương âm chứng, thiết bị chưa dò ra được nhưng thuốc đông y đưa vào có thể báo hiệu nếu uống thuốc mà vẫn đau ở vị trí đó thì chắc chắn nơi đó có vấn đề.
+
+## Đà ngư giáp và các vị hiếm
 
 [`00:26`](https://www.youtube.com/watch?v=318wr3jQq4k&t=26s) Cho nên ứng dụng lâm sàng của phương pháp này rất rộng rãi. Xin mời quý vị xem trang 239, vị thuốc này đọc là đà.
 
@@ -13,11 +21,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:01`](https://www.youtube.com/watch?v=318wr3jQq4k&t=61s) Tiếp theo là ô tặc ngư cốt, mai mực và bạch cương tàm. Cương tàm. Ở đây quý vị có thể thấy vị thuốc này.
 
+## Trĩ rừng (hiếm dùng)
+
 [`01:16`](https://www.youtube.com/watch?v=318wr3jQq4k&t=76s) Bạch cương tàm. Bạch cương tàm chính là con tằm vôi. Chuyển sang trang 240. Đây là loài chim trĩ, gà rừng thuộc họ trĩ là dược liệu nguồn gốc động vật.
 
 [`01:42`](https://www.youtube.com/watch?v=318wr3jQq4k&t=102s) Giúp tươi nhuận nhan sắc, bổ trung khí nói chung. Các loại trĩ rừng đều có công năng bồi bổ rất tốt. Quý vị tham khảo là được, đừng kê vào đơn thuốc vì sẽ không tìm mua được đâu.
 
 [`01:57`](https://www.youtube.com/watch?v=318wr3jQq4k&t=117s) Tiệm thuốc không có bán, trừ khi nhờ dân tộc miền núi đi bắt giúp. Loại này quý vị tự bắt ăn thì được, chứ đưa vào đơn thuốc thì rất khó.
+
+## Oa du (sên trần)
 
 [`02:13`](https://www.youtube.com/watch?v=318wr3jQq4k&t=133s) Trang 241, đây chính là Oa Du. Quý vị có biết là con gì không? Hiện nay rất nhiều người không còn thấy loài này nữa, đó chính là con sên trần, loại ốc sên không vỏ.
 
@@ -38,6 +50,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:13`](https://www.youtube.com/watch?v=318wr3jQq4k&t=253s) Tùy lựa chọn cách làm, đó là công việc của người thu hái dược liệu. Con hoa du này trông khá ghê. Nó chính là loài sên trần nhớt nhát đấy.
 
 [`04:29`](https://www.youtube.com/watch?v=318wr3jQq4k&t=269s) Quý vị tham khảo là được. Chuyển sang trang 242. Vị hoa du này quý vị vẫn nên biết phòng khi gặp sự cố rơi vào rừng rậm.
+
+## Thạch long tử (thằn lằn nhỏ)
 
 [`04:41`](https://www.youtube.com/watch?v=318wr3jQq4k&t=281s) Trang 242, Thạch Long Tử. Thạch Long Tử chính là con thằn lằn. Thằn lằn vị mặn, tính lạnh, hơi có độc, chuyên trị chứng ngũ lâm.
 
@@ -64,6 +78,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`07:30`](https://www.youtube.com/watch?v=318wr3jQq4k&t=450s) Gây tác dụng phụ họ còn không thừa nhận như đứa trẻ làm vỡ ly mà không nhận lỗi. Đứa trẻ như vậy rất hư, nhìn thấy tận mắt mà họ vẫn chối phắt.
 
 [`07:45`](https://www.youtube.com/watch?v=318wr3jQq4k&t=465s) Vị thuốc này có công năng thông lâm, hạ huyết, trục huyết ứ. Thông thường khi kê đơn dùng từ một đến hai con chứ không kê theo lượng.
+
+## Manh trùng (ruồi trâu) và thuỷ điệt (đỉa)
 
 [`07:58`](https://www.youtube.com/watch?v=318wr3jQq4k&t=478s) Thường kê một hai con đem sao thành tro. Đó là vị Long Tử. Trang 243, 244 đề cập đến Mộc Mã và Phỉ Mã. Mã Trùng.
 
@@ -101,6 +117,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:44`](https://www.youtube.com/watch?v=318wr3jQq4k&t=764s) Trường hợp chấn thương tai nạn thường đưa đi cấp cứu tây y trước. Nhưng nếu sau cấp cứu bệnh nhân vẫn phát cuồng tìm đến đông y ta mới kê mãn trùng.
 
+## Phỉ liêm (gián)
+
 [`13:00`](https://www.youtube.com/watch?v=318wr3jQq4k&t=780s) Đến bài thương hàn luận tôi sẽ phân tích kỹ hơn. Tiếp theo trang 2 trang 45. Vị phỉ liên chính là con gián. Tên cổ xưa của con gián là phỉ liên.
 
 [`13:21`](https://www.youtube.com/watch?v=318wr3jQq4k&t=801s) Vị mặn hơi độc trị huyết ứ tích tụ. Côn trùng vỏ cứng có tác dụng công kiên, trị viêm khớp rất hiệu quả. Người phương Tây cho rằng gián chứa lượng đạm rất cao.
@@ -112,6 +130,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`14:17`](https://www.youtube.com/watch?v=318wr3jQq4k&t=857s) Đúng chứng thì uống một liều là khỏi, khỏi rồi dừng ngay. Bệnh nhân khỏi rồi mà vẫn tiếp tục cho uống. Dùng thuốc công phạt quá mạnh sẽ làm cơ thể bị hư suy.
 
 [`14:36`](https://www.youtube.com/watch?v=318wr3jQq4k&t=876s) Hết ứ huyết mà đánh phá tiếp thì cơ thể không chịu nổi. Đạt mục đích điều trị là dừng ngay. Con gián cũng giúp hoạt huyết hóa ứ.
+
+## Địa biệt trùng (giá trùng)
 
 [`14:47`](https://www.youtube.com/watch?v=318wr3jQq4k&t=887s) Trị các khối u xơ, khối tích tụ ứ huyết rất tốt. Đó chính là Phỉ Liên. Trang 246 chúng ta xem loài này. Mẫu này đã sao giòn khô nên cứ xem thoải mái. Vị này gọi là Địa Biệt Trùng.
 
@@ -135,6 +155,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:58`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1078s) Huyết ứ không giải phóng khiến cơ thể suy nhược mệt mỏi. Làm việc chút là kiệt sức, đó là can huyết lao. Chữa chứng hư lao này bắt buộc dùng côn trùng vỏ cứng để giải tỏa tích tụ. Dấu hiệu can lao ra vùng cẳng chân khô sần như vảy cá. Đó là triệu chứng điển hình nhất.
 
+## Phục dực (phân dơi)
+
 [`18:30`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1110s) Cuối cùng xem vị thuốc này. Đây là Phục Dược, khi kê đơn dùng một hai chỉ là Dược Lực đã rất mạnh không cần kê liều quá cao.
 
 [`18:47`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1127s) Mãng trùng có thể kê từ một hai chỉ hoặc khoảng 10 con. Vị Phục Dược này. Phục Dược chính là phân con dơi. Phục Dược chính là phân dơi.
@@ -149,11 +171,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:42`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1242s) Bướu cổ hay bệnh tuyến giáp đều thuộc phạm vi loa lịch. Nhưng ứng dụng quan trọng nhất vẫn là trị mờ mắt. Suy giảm thị lực, quáng gà, mộng mắt.
 
+## Tóm tắt nhóm côn trùng và cá
+
 [`21:06`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1266s) Các vị thuộc nhóm côn trùng và cá trong Bản Thảo Trung Phẩm. Gồm 17 vị bản gốc ghi 16 vị. Bổ sung thêm vị Phục Dược.
 
 [`21:22`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1282s) Nhớ kỹ các vị thuốc nguồn gốc côn trùng. Đều có dược lực công phá mạnh loại nguồn gốc cá. Thường là cá nước ngọt sông hồ, không dùng cá biển.
 
 [`21:40`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1300s) Nhìn chung đều là những vị công tiệt mạnh mới cần viện đến. Chúng ta tạm nghỉ ít phút trước khi tiếp tục. Mời mọi người xem Lộ Phong Phòng và Biệt Giáp Mài Ba Ba.
+
+## Mai thực (ô mai)
 
 [`22:04`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1324s) Lộ Phong Phòng và Biệt Giáp quý vị truyền tay nhau xem. Đây là hình dáng nguyên bản của dược liệu. Nguyên văn Thần Nông Bản Thảo Kinh ghi vị.
 
@@ -189,6 +215,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`27:14`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1634s) Tiêu trừ tổ chức hoại tử mà không hại thịt lành. Do đó ứng dụng lâm sàng của ô mai rất rộng rãi. Trang 249.
 
+## Đại đậu hoàng quyển
+
 [`27:34`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1654s) Đại đậu hoàng quyển, thường gọi tắt là đậu quyển. Vị này làm từ mầm đậu đen. Cần đính chính lại tài liệu là đậu đen. Vị ngọt, tính bình.
 
 [`27:59`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1679s) Công dụng chủ yếu. Yếu tích trệ, kiện tợ khai vị, giúp ăn ngon. Dùng trong bệnh đường tiêu hóa, kinh phương ít dùng vị này.
@@ -196,6 +224,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:15`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1695s) So với các vị kiện tợ trong kinh phương chương trọng cảnh, dược lực đậu quyển khá yếu như giá đậu ăn hàng ngày. Thuốc ôn bệnh nhẹ nhàng như rửa mặt súc miệng.
 
 [`28:30`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1710s) Chỉ làm sạch bên ngoài, còn kinh phương đánh sâu vào bên trong. Sức mạnh của kinh phương hoàn toàn khác biệt. Đậu quyển dùng làm món ăn bài thuốc giúp hành thủy trừ thấp.
+
+## Thấu mễ
 
 [`28:49`](https://www.youtube.com/watch?v=318wr3jQq4k&t=1729s) Nhuận tràng, dưỡng thể. Tràng 250. Vị thấu mễ hạt kê đen. Hạt thấu mễ có màu tối. Vị mặn, tính hàn. Là loại thực dược giàu dinh dưỡng, thuộc nhóm ngũ cốc dinh dưỡng.
 

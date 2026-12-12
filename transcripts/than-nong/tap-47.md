@@ -1,11 +1,19 @@
 # Thần Nông Bản Thảo Kinh, tập 47
 
+Phần 9: Hạ kinh: phụ tử, ô đầu, bán hạ
+
+Hết thấu mễ; thử mễ, giới bạch và hành; mở đầu quyển Hạ; thạch hôi, dự thạch, duyên đơn, phấn tích, đại giả thạch, muối, bạch ác và phụ tử.
+
 Video: https://www.youtube.com/watch?v=yJh7uCOT3R0
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Thấu mễ (tiếp) và gạo trắng
+
 [`00:00`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=0s) Loại gạo trắng biến đổi giống này không tốt, hàm lượng chất xơ. Bên trong thực vật rất ít, thực sự không tốt chút nào.
+
+## Vị thứ 251: thử mễ
 
 [`00:13`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=13s) Đến vị thứ 251 thử mễ. Loại thử mễ này chính là đan thử mễ, có loại màu đỏ sẫm và loại màu vàng. Cây phát triển giống như cây ngô, vị ngọt tính ấm, tác dụng bổ trung ích khí. Các loại ngũ cốc và hạt tạp lương này đông y xưa gọi chung là thực cốc.
 
@@ -20,6 +28,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:33`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=93s) Nhiều người bị táo bón khó đi ngoài mà loại gạo họ ăn hàng ngày lại chẳng có chất xơ. Gạo trắng tuy nấu lên rất thơm ngon nhưng thực chất không tốt cho sức khỏe.
 
 [`01:43`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=103s) Đó là do các sản phẩm này đã bị cải tạo và tinh chế quá mức. Tiếp theo mời các vị cùng xem xét nhóm thực phẩm liệu pháp. Chúng ta cùng đi tiếp nhóm thực liệu pháp.
+
+## Các vị rau củ: giới bạch và hành
 
 [`01:53`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=113s) Ở phía sau các vị thứ 252, 253, 254 như mễ ngũ thập. Trùng thạch, thủy xơ hiện nay rất hiếm khi được sử dụng.
 
@@ -39,9 +49,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:46`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=226s) Việc điều chỉnh trị liệu thông qua chế độ ăn uống là vô cùng thiết yếu. Tiếp theo là các vị thuộc nhóm rau củ.
 
+## Bắt đầu quyển Hạ: 125 vị tá sứ
+
 [`03:58`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=238s) Các vị rau củ và ngũ cốc này đều thuộc về thực liệu dưỡng sinh. Dùng để chữa bệnh nặng thì dược lực chưa đủ mạnh, nhưng thực liệu lại có vai trò cực kỳ quan trọng. Việc điều chỉnh trị liệu thông qua chế độ ăn uống là vô cùng thiết yếu. Hôm nay chúng ta bắt đầu tìm hiểu sang quyển Hạ của Bộ Thần Nông Bản Thảo Kinh.
 
 [`04:20`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=260s) Mời các vị quan sát các vị thuốc trong quyển Hạ. Có tổng cộng 125 vị đóng vai trò làm tá sứ, thuốc dùng trị bệnh thường mang dược tính rất độc. Chủ yếu dùng chữa bệnh hiểm nghèo và có tính độc cao, tuyệt đối không được uống kéo dài. Muốn xua đuổi tà khí hàn nhiệt, phá giải các khối tích tụ hay khối u rắn ta phải dựa vào các vị thuốc thuộc quyển Hạ của Bản Thảo Kinh.
+
+## Thạch hôi (vôi sống)
 
 [`04:45`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=285s) Cho nên những vị thuốc ở quyển Hạ này được Trương Trọng Cảnh sử dụng rất nhiều. Vị thứ 254 Vị thứ Thạch Hôi tức là vôi sống.
 
@@ -59,9 +73,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:34`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=394s) Dùng đường uống rất ít, Trương Trọng Cảnh cũng không dùng để uống mà chủ yếu thi thoảng mới đắp ngoài. Khi đắp ngoài cũng chỉ rắc một lượng rất nhỏ hòa cùng bột thuốc mà thôi.
 
+## Vị thứ 256: dự thạch (thanh phân thạch)
+
 [`06:45`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=405s) Vị thứ 256 Ngọc Thạch. Loại ngọc thạch này ngày xưa còn có tên gọi khác là thanh phân thạch hay cố dương thạch. Người bình thường uống vào tử vong ngay vì độc tính cực kỳ dữ dội, nhưng con tằm ăn vào lại không thấy đói. Con tằm ăn thứ này vào thì không nhả tơ nữa, ăn xong không thấy đói mà cũng không chết.
 
 [`07:11`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=431s) Thuốc có vị cay, tính đại nhiệt và có độc, thông thường vị ngọc thạch này chúng ta rất ít khi sử dụng. Rất ít khi dùng đến, các vị chỉ cần biết qua sự tồn tại của nó là được.
+
+## Vị thứ 257: duyên đơn (chì đỏ)
 
 [`07:23`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=443s) Vị thuốc này chủ trị điều gì? Các vị hãy nhìn vào mục chủ trị. Vị thứ 257 Duyên Đơn Một Chỉ Đỏ. Duyên Đơn có một trường hợp đặc biệt hay dùng, đó là chữa bệnh điên giản động kinh. Các loại khoáng vật kim loại này có dược tính rất nặng và tính sâu.
 
@@ -76,6 +94,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:41`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=521s) Giúp ngừng nôn mửa và có thể gây đoạn nhai. Sách Đại Minh ghi nó trấn tâm an thần, đều ứng dụng trong bệnh điên dại. Thông thường nó dùng để giải độc khi bị sâu bọ, rắn rết cắn. Do thể trọng của nó cực kỳ nặng nề nên dễ gây cản trở tiêu hóa.
 
 [`08:52`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=532s) Những người thể trạng hư yếu, đường tiêu hóa kém thì nên hạn chế dùng. Về liều lượng của Duyên Đơn thông thường chỉ dùng khoảng một chỉ.
+
+## Vị thứ 258: phấn tích (chì phấn)
 
 [`09:05`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=545s) Một chỉ đã là một lượng rất nặng rồi. Trường hợp cần dùng đến Phấn Tích chính là khi da nổi các khối cứng. Tên bệnh này gọi là vị thứ 258.
 
@@ -92,6 +112,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`10:26`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=626s) Dùng trị bệnh ngoài da. Các ứng dụng thực tế các vị có thể tham khảo thêm trong sách đã ghi chép. Thêm vào đó, nếu sử dụng quá nhiều chất này sẽ tổn hại đến huyết.
 
 [`10:45`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=645s) Đối với các khối mụn cứng ngoài da, ta chỉ cần rắc trực tiếp một ít bột lên vùng tổn thương là được. Đây là thuốc dùng ngoài.
+
+## Vị thứ 259: đại giả thạch
 
 [`11:18`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=678s) Vị thứ 259 Đại Giả Thạch. Đại Giả Thạch thuộc nhóm khoáng vật đá, Trương Trọng Cảnh rất hay sử dụng vị này. Về nguồn gốc, loại đá màu đỏ này có rất nhiều ở các vùng núi miền Bắc. Tính vị của nó là vị đắng ngọt, tính lạnh vì là vị thuốc tính lạnh.
 
@@ -114,6 +136,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`13:25`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=805s) Khi bệnh nhân bị nôn mửa dữ dội, cho đại giả thạch vào là cảm giác buồn nôn lập tức biến mất. Tây y không hiểu rõ nguyên nhân trào ngược axit bắt nguồn từ đâu. Đường Tông Hải từng nói, đại giả thạch là vị thuốc trọng trấn, lực đè giáng xuống rất mạnh.
 
 [`13:40`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=820s) Đá sắc đỏ nên đi vào phần huyết, vì thế còn có tên gọi khác là huyết thạch. Cho nên Cổ Phương có bài tuyển phúc hoa đại giả thạch thang giúp giáng vị khí, trị trào ngược axit. Tôi khám bệnh ở Mỹ, 10 người đến thì có tới chín người bị trào ngược axit dạ dày.
+
+## Trào ngược axit và đường tinh luyện
 
 [`13:58`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=838s) Axit dạ dày từ đâu ra nếu bạn ăn đường mía tự nhiên? Đường mía sẽ không sinh ra axit dạ dày vì phân tử đường tự nhiên rất lớn.
 
@@ -148,6 +172,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:12`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1032s) Kem Haagen-Dazs ăn ngon thật đấy nhưng tuyệt đối không được ăn, ăn vào hỏng dạ dày ngay sau này. Nếu ai ở đây mở tiệm bánh hay tiệm kem mà dùng đường mía tự nhiên làm, tôi sẽ tuyên truyền cho cả thế giới đến mua, bảo đảm các bạn sẽ phát tài lớn.
 
 [`17:29`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1049s) Nếu như không triệt tiêu được lượng axit này, cứ để dạ dày bị dư axit liên tục thì lâu dần sẽ biến chứng thành ung thư dạ dày hay ung thư tuyến tụy. Bởi vì vị chua thuộc mộc khắc tỳ thổ, axit quá nhiều sẽ hủy hoại dạ dày.
+
+## Vị thứ 260: lỗ hàm (muối)
 
 [`17:47`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1067s) Do đó khi trị bệnh, nếu không tìm ra nguyên nhân gốc rễ thì bệnh vẫn sẽ tái phát. Vị thứ 260. Lỗ hàm muối, chúng ta có hai loại muối chính hải diêm, muối biển.
 
@@ -193,6 +219,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:49`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1369s) Giấm ở đây là loại giấm đen lên men tự nhiên từ gạo, không phải giấm hóa chất. Mấy loại giấm hoa quả đều không tốt bằng giấm đen tự nhiên.
 
+## Vị thứ 261: bạch ác (đất sét trắng)
+
 [`22:59`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1379s) Vị thứ 261 Bạch Nga. Bạch Nga thực chất là một loại đất sét màu trắng. Đất sét trắng. Ngày xưa các họa sĩ thường dùng loại đất trắng này làm phẩm màu để vẽ tranh. Thúc vị đắng, tính ấm, không độc, dược liệu thuộc nhóm thổ đều có khả năng táo khô độ ẩm.
 
 [`23:34`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1414s) Bản thân đất có tính chất làm khô độ ẩm và làm ấm tạng phủ, giúp chữa thổ huyết như vị Táo Tâm Thổ. Bạch Nga.
@@ -201,7 +229,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:02`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1442s) Nhưng khi đê sàn lở người ta dùng đất đắp đê ngăn lũ cho nên vị thuốc hệ thổ có khả năng cầm tiêu chảy rất mạnh. Những trường hợp tiêu chảy kiết lỵ nghiêm trọng đều có thể ứng dụng vị này.
 
+## Vị thứ 262–263: hiếm dùng
+
 [`24:14`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1454s) Vị 262 là Đông Hôi Trâu Bếp, vị 263 là Thanh Lang Can. Thất Túc, mấy vị này hiện nay hầu như không còn ai dùng. Trong Bản Thảo Kinh có nhiều vị hiện đã bỏ.
+
+## Vị thứ 264: phụ tử
 
 [`24:30`](https://www.youtube.com/watch?v=yJh7uCOT3R0&t=1470s) Nhưng vị thứ 264 này thì cực kỳ tuyệt vời. Phụ tử. Trương Trọng Cảnh là bậc đại sư sử dụng phụ tử bậc nhất trong lịch sử.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 58
 
+Phần 11: Phụ lục: những vị thầy bổ sung
+
+Phần phụ lục tiếp: ngải diệp, tử tô, di đường, bách diệp, đậu xị, kê thỉ bạch, một dược, nhũ hương, bạch chỉ, nẫm mễ, lý căn bạch bì, mở đầu tam thất; chuyện cháo khoai lang và chụp chiếu ung thư.
+
 Video: https://www.youtube.com/watch?v=ePEdpO5lb2w
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vị 6: ngải diệp (lá ngải cứu)
 
 [`00:00`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=0s) Ngâm cả tiếng đồng hồ cũng không sao. Vị thứ sáu Ngải Diệp tức là ngày cứu. Khi tìm hiểu về cứu pháp, thuật ngữ cứu chính là dùng lá ngải cứu này.
 
@@ -19,11 +25,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:22`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=82s) Vị thuốc này được sử dụng vô cùng phổ biến. Tô Công có nói thuốc trị chảy máu cam, đại tiện ra máu, tiêu chảy ra máu mủ tất cả đều có thể dùng ngải diệp. Các chứng băng huyết, huyết bạch cũng đều dùng được. Sách ghi khổ tử tọa tiện trị tẫn, thế nào là khổ tử tọa tiện?
 
+## Ngải diệp nấu giấm bôi ngoài da
+
 [`01:39`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=99s) Đó chính là dùng giấm đun nấu chung với lá ngải cứu. Khi nấu giấm với ngải diệp trị các chứng hắc tơ, lở ngứa ra rất tốt nhưng không dùng để uống. Mà sau khi đun xong, dùng nước đó bôi ngoài da lên vùng tổn thương. Hiệu quả rất tốt vì giấm có tính chua thu liễm, còn ngải diệp thanh nhiệt giải độc, bôi lên là thấy tác dụng ngay.
 
 [`01:58`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=118s) Hiệu quả rất rõ rệt. Khi bị hắc tơ ngoan cố thành từng mảng, chỉ cần dùng ngải diệp nấu với giấm. Đun nấu chung hai vị đó với nhau là được.
 
 [`02:08`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=128s) Còn về loại giấm này, bạn đừng mua các loại giấm trái cây hay giấm táo công nghiệp. Thời xưa chưa có mấy loại giấm đó, người ta dùng giấm gạo, dùng giấm gạo là tốt nhất.
+
+## Ngải diệp và thống kinh
 
 [`02:21`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=141s) Đường Tông Hải nhận định ngải diệp vị đắng tính ấm, còn ngải nhung lại có thể bắt lửa, phát lửa. Cho nên nó có thể ôn can bổ hỏa, mà can kinh lại chạy vào tử cung, tức đi vào huyết thất.
 
@@ -36,6 +46,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`03:01`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=181s) Ta gia thêm chút bạch thược, bạn lại hỏi gia thêm chút tây hồng hoa. Gia thêm một ít xuyên khung được không? Cách phối phương linh hoạt như vậy nhất định sẽ có hiệu quả. Bạn cứ áp dụng thử nghiệm lâm sàng là biết ngay. Đã nắm được nguyên lý rồi đúng không?
 
 [`03:17`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=197s) Kinh phương là nền tảng cơ sở cho bạn. Những trường hợp kinh phương không có, bạn phải tự biết linh hoạt phối ngũ. Vốn dĩ kinh phương đã thất truyền khá nhiều, tôi chỉ đưa ra ví dụ cho quý vị dễ hiểu thôi.
+
+## Vị 7: tử tô (tía tô)
 
 [`03:35`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=215s) Vị thứ bảy tử tô tức là tía tô. Người Nhật dùng tử tô rất nhiều trong ẩm thực, là tía tô lật mặt sau lại.
 
@@ -59,6 +71,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:08`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=368s) Tính thăng đề ít hơn, bởi vì cành lá của nó vốn xòe rộng sang hai bên. Cho nên khi cổ họng bị khí ách tắc, đặc biệt là phụ nữ trong phụ khoa rất hay dùng tử tô.
 
+## Vị 8: di đường (kẹo mạch nha)
+
 [`06:21`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=381s) Đó là vị tử tô. Vị thứ tám di đường tức kẹo mạch nha. Di đường chính là kẹo mạch nha. Mua kẹo mạch nha trôi nổi ngoài thị trường thì chất lượng khó đảm bảo. Phải đến tiệm đông dược mua kẹo mạch nha mới tốt, vì mạch nha trong hiệu thuốc đã qua tuyển chọn kỹ lưỡng.
 
 [`06:43`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=403s) Kẹo mạch nha làm thuốc có chất lượng rất tốt, loại mạch nha này. Vốn được cô đặc từ mầm lúa mạch và gạo, vị ngọt tính ấm.
@@ -76,6 +90,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:07`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=487s) Tuy nhiên, trong có cảnh báo, ăn nhiều kẹo mạch nha dễ làm hại răng nên cần lưu ý điểm này. Còn đường mía của chúng ta lại giúp chắc răng, bảo vệ răng. Kẹo mạch nha dễ hại răng vì rất dính, lý do hại răng chính là do chất dính đó. Bình thường uống thuốc hòa tan mạch nha thì không sao nhưng nếu trước khi đi ngủ ăn trực tiếp kẹo mạch nha rồi há miệng ngủ, vi khuẩn thừa cơ xâm nhập ăn chất ngọt đó mà gây sâu răng.
 
 [`08:42`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=522s) Vị thứ chín. Mọi người xem lại một chút, đây là xích tiểu đậu. Đây là ngải diệp, xích tiểu đậu và ngải diệp, mọi người xem. Tôi quên chưa đưa cho mọi người xem, xích tiểu đậu nhìn giống đậu đỏ, còn đây là ngải diệp.
+
+## Vị 9: bách diệp (trắc bách diệp)
 
 [`09:19`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=559s) Vị thứ chín bạch diệp tức là chắc bách. Lá chắc bách diệp này. Quý vị chú ý, đây chính là lá của cây bách.
 
@@ -95,6 +111,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:21`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=681s) Hoặc ép lấy nước lá trắc bách bôi lên da đầu cũng rất tốt. Các bộ phận khác như nhựa, dầu hay vỏ rễ trắc bách diệp quý vị tự tham khảo thêm là được.
 
+## Vị 10: đậu xị
+
 [`11:39`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=699s) Vị thứ 10 đậu xị còn gọi là hương xị. Đậu xị được chế biến từ hạt đậu đen còn gọi là hương xị chính là loại đậu xị chúng ta hay ăn hàng ngày.
 
 [`12:02`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=722s) Như món cá hấp đậu xị ngoài hàng màu sắc đen, vị mặn không độc. Nhìn màu đen của nó, màu đen đi vào tạng thận.
@@ -106,6 +124,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:48`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=768s) Trị chứng tâm trung phiền muộn, thắt ngực đau đớn, lồng ngực đầy chướng, bức bối không dưỡng phương có bài Chi Tử Đậu Sị Thang.
 
 [`12:58`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=778s) Bài Chi Tử Đậu Sị Thang thường dùng trị chứng mất ngủ sau khi cơ thể trải qua một đợt đại hưng, sau khi hồi phục từ một trận bệnh lớn mà xuất hiện mất ngủ, ta mới dùng đến bài Chi Tử Đậu Sị Thang này.
+
+## Vị 11: kê thỉ bạch; vị 12 chưa tìm được
 
 [`13:14`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=794s) Vị thứ 11 Kê Thị Bạch tức phân gà trắng. Kê Thị Bạch Gà thả núi ăn sâu bọ, sỏi cát, phân thải ra có phần màu trắng được thu gom lại.
 
@@ -122,6 +142,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:03`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=903s) Trong Thương khoa cuốn Tố Vấn trang 220 có ghi chép về kê thỉ bạch trị chứng cổ trướng, quý vị học thêm được. Một vị thuốc trị chứng cổ trướng rất hay chính là kê thỉ bạch.
 
 [`15:19`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=919s) Liều dùng thường từ một đến ba tiền, hòa rượu chiêu uống là tốt nhất. Vị thứ 12 tôi tìm suốt nửa năm vẫn không thấy. Trong Kinh Phương có bài Vương Bất Lưu Hành Tán. Có vị Thang Trạch Tả Diệp hiện nay không ai nhận diện được nữa nên tạm thời bỏ qua.
+
+## Vị 13: một dược
 
 [`15:38`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=938s) Sau này tìm được tài liệu sẽ bổ sung sau. Vị thứ 13 và 14 nhũ hương và một dược. Vị 13 là một dược, vị 14 là nhũ hương, hai vị này đều là nhựa tiết ra từ thân cây.
 
@@ -141,6 +163,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:07`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1087s) Nếu can huyết thiếu hụt, hồn siêu bạt không thể tàng giữ trong can, người đó sẽ bị mất ngủ. Đó chính là thời điểm thích hợp để ta sử dụng một dược.
 
+## Vị 14: nhũ hương
+
 [`18:25`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1105s) Vị thứ 14, Nhũ Hương. Nhũ Hương có ở vùng Tây Tạng, Tứ Xuyên. Vân Nam, Quý Châu, nhựa cây này tỏa hương rất thơm, đun đốt lên có.
 
 [`18:43`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1123s) Mùi như nhựa thông, vị đắng cay, tính ấm. Nhũ Hương là vị thuốc hoạt huyết sinh cơ, khi cơ chân co rút căng cứng ta sẽ dùng Nhũ Hương.
@@ -157,6 +181,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:42`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1242s) Tùy trường hợp cần thiết cứ dùng liều cao không sao cả. Nhũ hương có hình dạng như thế này, đều là nhựa cây tiết ra.
 
+## Vị 15: bạch chỉ
+
 [`20:53`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1253s) Quý vị có thể mở hộp nhũ hương ra ngửi thử. Vị thứ 15 Bạch chỉ. Vị thuốc bạch chỉ này. Mọi người nhìn sắc trắng của nó, bạch chỉ là vị thuốc thuộc kinh Dương Minh. Ví dụ đau đầu kinh Dương Minh, đau đầu có nhiều loại, đau vùng trán thuộc kinh Dương Minh.
 
 [`21:27`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1287s) Khi đau trán về châm cứu ta châm huyệt Trung Quản. Kê đơn thuốc ta dùng bạch chỉ đầu tiên. Về tính vị của bạch chỉ vị cay thơm, tính ấm, sắc trắng đi vào phế.
@@ -171,6 +197,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:58`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1378s) Bạch chỉ còn có thể tán thành bột mịn để thoa lên mặt. Các loại bột thuốc đắp mặt làm đẹp như ngọc cơ tán. Dùng bột đậu xanh phối hợp với bạch chỉ đều là những phương thuốc làm đẹp đắp ngoài rất hiệu quả.
 
+## Vị 16: nẫm mễ (gạo nếp)
+
 [`23:21`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1401s) Vị thứ 16 Nẫm mễ tức gạo nếp hoặc gạo tẻ hạt tròn. Nẫm mễ thời xưa là loại gạo hạt cứng, ngày nay ứng dụng làm thuốc ta thường dùng gạo nếp. Nẫm mễ giúp bổ tỳ thanh phế.
 
 [`23:39`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1419s) Trong kinh phương, bài Bạch Hổ Thang có sử dụng gạo nếp. Sở dĩ dùng gạo nếp là vì nó bổ tỳ thanh phế, lại có tính tư nhuận.
@@ -179,6 +207,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:00`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1440s) Để thanh nhiệt và bổ sung tân dịch bị hao tổn, Trương Văn Tiềm nhận định nấu cháo ăn giúp sảng khoái vị khí, sinh tân dịch ăn vào buổi sáng.
 
+## Cháo khoai lang buổi sáng
+
 [`24:12`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1452s) Khi bụng đói là tốt nhất. Nếu bạn dùng gạo lứt nấu cháo với khoai lang đỏ, món ăn dân dã người quê rất chuộng thì lại càng tuyệt vời hơn nữa.
 
 [`24:31`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1471s) Tôi đã hỏi rất nhiều cụ ông, cụ bà sống thọ. Buổi sáng họ đều ăn cháo khoai lang đỏ. Món cháo này thực sự rất dưỡng sinh và bổ dưỡng, khoai lang mọc dưới đất.
@@ -186,6 +216,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`24:55`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1495s) Vỏ sắc đỏ mang tính chất giao thoa giữa hỏa và thổ, vị ngọt. Khoai lang đỏ tốt hơn khoai lang trắng, khi nấu cháo cháo thuốc thổ kiện vị dưỡng tỳ.
 
 [`25:07`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1507s) Là thực phẩm vị ngọt tính mát giúp bồi bổ tỳ vị vô cùng hiệu quả. Gần đây mọi người có thể xem bài viết tôi mới chia sẻ.
+
+## Chuyện khối u và chụp chiếu
 
 [`25:18`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1518s) Bàn về việc phối hợp đông tây y điều trị ung thư nhưng bạn đi tìm lại không thấy về tây y. Đông y họ chỉ dùng toàn phục hoa đại giả thạch để cầm nôn giảm đau dạ dày. Thực ra chúng ta hoàn toàn có thể kết hợp đông tây y.
 
@@ -203,11 +235,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`26:59`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1619s) Từ 7:00 đến 9:00 là lúc vị khí vượng nhất, lúc này ăn món dưỡng vị nhất như khoai lang và cháo nóng chất dinh dưỡng thẩm thấu khắp cơ thể, lan tỏa ra da thịt.
 
+## Vị 17: lý căn bạch bì
+
 [`27:17`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1637s) Táo phủ đây là bí quyết dưỡng sinh tốt nhất có đồ ăn kèm như ruốc, mướp hương tùy thích. Riêng món cháo khoai lang đã vô cùng vị với 17 lý căn bạch bì tức vỏ rễ cây mận. Thời xưa bảo phải lấy rễ cây mận hướng Đông Nam vì Đông Nam thuộc quẻ tốn khu phong.
 
 [`27:30`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1650s) Lý căn bạch bì vị mặn tính đại hàn là vị thuộc giải nhiệt trị chứng tiêu khát. Lý căn bạch bì chủ trị tiêu khát. Hiện nay ngoài tiệm thuốc khó mua được, bạn phải đến nhà vườn trồng mận đào vài cái rễ mận lên tự chế biến.
 
 [`27:58`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1678s) Công dụng chủ yếu là trị tiêu khát. Háo khát uống hàng trăm lít nước vẫn không đỡ hoặc trị chứng bôn đôn khí. Chứng bôn đôn khí khiến bệnh nhân thấy tim đập dồn dập, trong người như nước sôi trào dâng. Có người tả lại cảm giác kỳ lạ như thể có ai dội cả ấm nước nóng từ trên đầu dội xuống.
+
+## Tam thất (mở đầu)
 
 [`28:17`](https://www.youtube.com/watch?v=ePEdpO5lb2w&t=1697s) Nhưng khi sờ da thịt bên ngoài vẫn lạnh khi đang có cảm giác lung tung khắp cơ thể như vậy đều thuộc chứng bôn đôn khí. Mọi người xem đây là tam thất. Tam thất có hình dạng như thế này là vị thuốc thương khoa tuyệt vời.
 

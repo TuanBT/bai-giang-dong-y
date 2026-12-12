@@ -1,0 +1,155 @@
+[
+ {
+  "so": 1,
+  "ten": "Nhập môn: dược tính, năm vị, bào chế",
+  "y": "Vì sao học dược tính trước; khí vị, ngũ vị, ngũ sắc, phối thuốc, kiêng kỵ, tên thuốc và cách bào chế.",
+  "bai": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "so": 2,
+  "ten": "Thượng kinh: thuốc đá",
+  "y": "Đan sa, vân mẫu, ngọc, nhũ đá, phèn, diêm tiêu, hoạt thạch, thạch anh; thuốc khoáng nặng, trấn xuống.",
+  "bai": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "so": 3,
+  "ten": "Thượng kinh: các vị bổ chính",
+  "y": "Nhân sâm, cam thảo, địa hoàng, bạch truật, ngưu tất, sài hồ, mạch môn đông, hoài sơn, ý dĩ, trạch tả.",
+  "bai": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "so": 4,
+  "ten": "Thượng kinh: cỏ, thông kinh lạc, quế",
+  "y": "Tế tân, thiên ma, xuyên khung, hoàng liên, hoàng kỳ, tục đoạn, ngũ vị tử, quế chi và nhục quế.",
+  "bai": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ {
+  "so": 5,
+  "ten": "Thượng kinh: cây, động vật và vị ngọt",
+  "y": "Kỷ tử, phục linh, toan táo nhân, đỗ trọng, trần bì, long cốt, a giao, mật ong, mẫu lệ, cá chép, hạt sen, hồng táo.",
+  "bai": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ]
+ },
+ {
+  "so": 6,
+  "ten": "Trung kinh: khoáng vật",
+  "y": "Hùng hoàng, thạch lưu huỳnh, thuỷ ngân, thạch cao, từ thạch và những vị khoáng khác.",
+  "bai": [
+   31,
+   32,
+   33,
+   34
+  ]
+ },
+ {
+  "so": 7,
+  "ten": "Trung kinh: giải biểu, sinh tân, thanh nhiệt",
+  "y": "Can khương, cát căn, ma hoàng, đương quy, thược dược, bách hợp, tri mẫu, hoàng cầm, bạch vi, hải tảo, mẫu đơn bì.",
+  "bai": [
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ]
+ },
+ {
+  "so": 8,
+  "ten": "Trung kinh: chi tử, hậu phác, sừng và côn trùng",
+  "y": "Kinh giới, tang bạch bì, ngô thù du, chi tử, chỉ thực, hậu phác, long nhãn, lộc nhung, tê giác, biệt giáp, bạch cương tàm.",
+  "bai": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ },
+ {
+  "so": 9,
+  "ten": "Hạ kinh: phụ tử, ô đầu, bán hạ",
+  "y": "Quyển Hạ mở đầu bằng thạch hôi, chì, muối; rồi phụ tử, ô đầu, thiên hùng và bán hạ.",
+  "bai": [
+   47,
+   48,
+   49,
+   50
+  ]
+ },
+ {
+  "so": 10,
+  "ten": "Hạ kinh: công hạ, trục thuỷ, trục đờm",
+  "y": "Đại hoàng, đình lịch tử, cát cánh, lê lô, cam toại, đại kích, bạch đầu ông, nguyên hoa, ba đậu, táo giáp.",
+  "bai": [
+   50,
+   51,
+   52,
+   53,
+   54,
+   55
+  ]
+ },
+ {
+  "so": 11,
+  "ten": "Phụ lục: những vị thầy bổ sung",
+  "y": "Xà thoái, địa long, đào nhân, hạnh nhân, hồng hoa, ngải diệp, tử tô, nhũ hương, uất kim, tam thất, táo tâm thổ.",
+  "bai": [
+   55,
+   56,
+   57,
+   58,
+   59
+  ]
+ },
+ {
+  "so": 12,
+  "ten": "Lời kết",
+  "y": "Hết phần dược vị; hẹn giảng thuốc lợi thuỷ ở Kim quỹ, lời thầy về thuốc đại nhiệt, khối u và giữ tâm thư thái.",
+  "bai": [
+   59,
+   60
+  ]
+ }
+]

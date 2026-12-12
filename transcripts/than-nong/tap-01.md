@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 1
 
+Phần 1: Nhập môn: dược tính, năm vị, bào chế
+
+Mở đầu: vì sao phải học dược tính, tên thuốc, dạng thuốc, liều lượng thời Hán và pháo chế.
+
 Video: https://www.youtube.com/watch?v=pdGHazawsg0
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vì sao giảng Thần Nông Bản Thảo Kinh
 
 [`00:00`](https://www.youtube.com/watch?v=pdGHazawsg0&t=0s) Hôm nay là buổi học đầu tiên của chúng ta giới thiệu về bộ Thần Nông Bản Thảo Kinh. Bộ Thần Nông Bản Thảo Kinh này đọc phần lời tựa có thể thấy đây không phải tác phẩm của một cá nhân mà là công trình tích lũy qua một thời kỳ lịch sử. Chúng ta tạm thời quy ước là vào thời hoàng đế.
 
@@ -25,6 +31,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:26`](https://www.youtube.com/watch?v=pdGHazawsg0&t=146s) Về dược tính trong bản thảo, vì Thái Lô Dược Lục đã mất, chúng ta dùng Thần Nông Bản Thảo Kinh. Tuy nhiên trong đó có những ghi chép rất thiên lệch nên chúng tôi đã lược bỏ. Vậy tại sao chúng ta lại không giới thiệu?
 
+## Chọn lọc vị thuốc, không ôm đồm
+
 [`02:38`](https://www.youtube.com/watch?v=pdGHazawsg0&t=158s) Cuốn Bản Thảo Cương Mục. Bản Thảo Cương Mục ghi chép tới 1880 vị thuốc nhưng Lý Thời Trân thu thập quá đà, ông ấy còn đưa cả bụi trên đầu giường góa phụ vào.
 
 [`02:48`](https://www.youtube.com/watch?v=pdGHazawsg0&t=168s) Bụi trên đầu giường của góa phụ phải là loại tích tụ suốt 3 năm không lau dọn thì mới có tác dụng. Dối nước rửa bát phải vo rửa qua 3 lần.
@@ -44,6 +52,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`04:19`](https://www.youtube.com/watch?v=pdGHazawsg0&t=259s) Chúng tôi cố gắng khôi phục lại bản thảo nguyên bản, không thêm bớt lung tung, không nhồi nhét quá nhiều thứ vào, có như vậy mọi người mới không hiểu sai về dược tính.
 
 [`04:32`](https://www.youtube.com/watch?v=pdGHazawsg0&t=272s) Không bị ngộ nhận, đây chính là mục đích chính của khóa học Thần Nông Bản Thảo Kinh này, giúp quý vị thấu hiểu phương ý của Kinh Phương cũng như nguồn gốc của liều lượng. Ngoài ra, về các vị thuốc này đối với thầy thuốc chúng ta, dược liệu trong Thần Nông Bản Thảo Kinh chính là vũ khí mà tôi cung cấp cho quý vị.
+
+## Vị thuốc là vũ khí, bài thuốc là chiến thuật
 
 [`04:56`](https://www.youtube.com/watch?v=pdGHazawsg0&t=296s) Súng, dao, kiếm đó là vũ khí, nhưng sử dụng thế nào và vận dụng ra sao? Việc vận dụng vũ khí chính là biến nó thành phương thang. Khi một bài thuốc ra đời, ta dùng nó thế nào? Cho nên phương thang giống như chiến thuật, chiến lược đánh thắng kẻ thù. Khi ra trận, quý vị sẽ điều binh bố trận ra sao?
 
@@ -70,6 +80,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`07:45`](https://www.youtube.com/watch?v=pdGHazawsg0&t=465s) Phải đạt tới giai đoạn xuất thần nhập hóa, tự nhiên như thiên thành, đó là cảnh giới cao nhất của chúng ta. Dược vị và dược tính phải nắm thật rõ thì mới không kê sai thuốc. Hơn nữa Kinh Phương của chúng ta khi dùng đúng bệnh chỉ một liều xuống là chuyển biến hiệu nghiệm ngay.
 
 [`08:01`](https://www.youtube.com/watch?v=pdGHazawsg0&t=481s) Đó là điều cơ bản nhất mà tôi hy vọng huấn luyện quý vị đạt được. Trong Thương Hàn và Kim Quỹ như tôi vừa nói có nhiều vị thuốc không xuất hiện trong Thần Nông Bản Thảo Kinh, tôi đã bổ sung đầy đủ vào phần sau.
+
+## Tên thuốc phải rõ ràng
 
 [`08:15`](https://www.youtube.com/watch?v=pdGHazawsg0&t=495s) Phương pháp bổ sung là dựa theo nhận định về dược tính của các đại gia kinh phương qua các thời đại đưa vào sách để quý vị thấy được góc nhìn của kinh phương gia đối với vị thuốc đó. Ngoài ra, các vị thuốc này khi áp dụng vào thực tế lâm sàng sẽ gặp rất nhiều vấn đề, chẳng hạn như vấn đề về tên gọi.
 
@@ -119,6 +131,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:32`](https://www.youtube.com/watch?v=pdGHazawsg0&t=872s) Cho nên sinh mạng con người và sự bình đẳng phải được coi trọng. Ở Mỹ là như vậy, còn ở Đài Loan vị thế Tây Y cao hơn Đông Y, điều đó hoàn toàn sai lầm. Ngoài ra các dạng thuốc hoàn, tán, cao, đan của Đông Y đều nhằm mục đích tạo sự tiện lợi cho người bệnh sử dụng.
 
+## Thang, tán, hoàn, cao, đan
+
 [`14:49`](https://www.youtube.com/watch?v=pdGHazawsg0&t=889s) Tại sao chúng ta lại dùng dạng viên hoàn? Vì thuốc hoàn lấy đặc tính dược hoãn lực chuyên, tức là tác dụng chậm rãi, nhưng lực tác động cực kỳ chuyên nhất.
 
 [`15:05`](https://www.youtube.com/watch?v=pdGHazawsg0&t=905s) Thuốc hoàn thường được bào chế với mật ong hoặc luyện qua nước. Sở dĩ làm dạng viên hoàn là vì lấy tính ngấm chậm nhưng tập trung lực vào một điểm. Còn thuốc thang, quý vị xem chữ thang.
@@ -149,6 +163,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:34`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1114s) Hai người dân đóng vai trò người tiêu dùng, còn người đưa ra quyết định chuyên môn là các bác sĩ chúng tôi. Ở Đài Loan thì tôi không rõ, nếu luật lệ đông y hiện nay do mấy kẻ mang danh đông y tự đặt ra thì đúng là hại quốc hại dân.
 
+## Liều lượng thời Hán
+
 [`18:52`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1132s) Đã không chữa cho người ta còn trói tay trói chân thầy thuốc, đúng là hại người. Về tên thuốc mọi người cũng cần chú ý, tiếp theo là liều lượng. Trong Thương Hàn và Kim Quỹ, quý vị sẽ gặp rất nhiều đơn vị đo lường thời Hán dùng cân lượng đấu thăng làm đơn vị đó là hệ thống đo lường thời Hán.
 
 [`19:35`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1175s) Liều lượng thời Hán nếu lấy đơn vị đo lường thời Hán áp dụng vào thời hiện đại thì nguy to. Quý vị thấy họ nấu một nồi quế chi thang to tướng cho 100 người uống.
@@ -177,6 +193,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:40`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1360s) Chi tiết từng vị thuốc kê đơn ra sao, liều lượng thế nào? Ở các bài sau tôi sẽ đưa ra một tiêu chuẩn cho quý vị.
 
+## Dùng sống hay pháo chế
+
 [`22:53`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1373s) Đó là tiêu chuẩn quy đổi liều lượng kinh phương mà chúng tôi đã đúc kết. Về thuốc hoàn khi có dược liệu khô trong tay. Nhiều y gia kinh phương cho rằng dùng trực tiếp dược liệu sống sẽ cho hiệu quả tốt nhất vì giữ nguyên được nguyên tính.
 
 [`23:17`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1397s) Chế biến pháo chế xong thì lực thuốc bị giảm đi. Nhưng thực tế mức độ giảm lực sau pháo chế ra sao, sau này trên lâm sàng quý vị điều trị cho bệnh nhân sẽ tự kiểm chứng được qua kinh nghiệm tôi truyền lại. Có vị thuốc bắt buộc phải pháo chế, có vị lại phải dùng sống như vị phụ tử chẳng hạn.
@@ -192,6 +210,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`24:58`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1498s) Họ không biết rằng ngũ vị của thuốc đã thay đổi. Vài bữa nữa tôi sẽ giải thích kỹ hơn lý do tại sao lại có sự khác biệt đó. Có người bảo sao thuốc chồng tôi uống mặn chát mà thuốc tôi uống lại ngọt lịm thế này.
 
 [`25:13`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1513s) Thuốc người vợ thì ngọt chịu không nổi, thuốc người chồng lại mặn không chịu được. Dù trong đơn có một số vị thuốc giống nhau nhưng vị thì pháo chế, vị thì dùng sống, tất cả xuất phát từ kết quả biện chứng trên lâm sàng. Khi nắm chắc dược liệu trong tay như nắm giữ viên đạn, sử dụng viên đạn đó ra sao phụ thuộc vào trình độ chẩn đoán của quý vị.
+
+## Quân thần tá sứ; phương lẻ và phương chẵn
 
 [`25:38`](https://www.youtube.com/watch?v=pdGHazawsg0&t=1538s) Tiếp theo chúng ta xem trong bộ Hoàng Đế Nội Kinh. Thiên bài học này có tên là Thiên Trí Chân Yếu Đại Luận. Trong đó ghi quân nhất thần nhất hoặc quân nhị thần nhất là số lẻ cơ.
 
