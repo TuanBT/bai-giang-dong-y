@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 31
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt; Phần 6: Trung kinh: khoáng vật
+
+Hết Thượng kinh: khiếm thực, mè, ma tử nhân, đông quỳ, cuống dưa, hạt bí đao, khổ thái; mở Trung kinh với hùng hoàng.
+
 Video: https://www.youtube.com/watch?v=uemXQc4Rq7Q
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Khiếm thực (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=0s) Loại hạt nhỏ nhai dần này tác động trực tiếp vào tỳ và can, nhờ vị ngọt, tính nhạt. Đây là vị thuốc thực phẩm hàng đầu giúp thắng thấp. Có thể dùng bổ sung hàng ngày trong bữa ăn, khi không có bệnh vẫn dùng được.
 
@@ -13,6 +19,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`00:33`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=33s) Giúp khai vị, ích khí và kiện tỳ. Vị thuốc này vừa thu liễm thấp khí, vừa tăng cường vận hóa của tỳ. Trong Đông Y, muốn tỳ tạng mạnh mẽ ta phải nhờ các vị thuốc ngọt nhạt để thắng thấp. Những dược liệu vị ngọt tính nhạt chính là nhóm thuốc thanh đạm thắng thấp điển hình.
 
+## Vị thứ 136: hồ ma tử (hạt mè)
+
 [`00:52`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=52s) Khi kê đơn liều dùng hai tiền hay ba tiền đều rất an toàn. Vị thuốc này hoàn toàn không có độc tính, có thể dùng làm thực phẩm hàng ngày. Đó chính là vị Khiếm Thực còn gọi là Kê Đầu Thực. Vị thứ 136 tiếp theo là vị Hồ Ma tương tự vị thứ 87 đã học.
 
 [`01:12`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=72s) Ở vị thứ 87 văn bản đề cập đến phần mầm cây của nó. Còn ở đây là Hồ Ma Tử tức hạt mè. Vì sao lại trùng lặp như vậy?
@@ -20,6 +28,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:23`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=83s) Theo tôi một loại là bản địa. Tức hạt của cây mè dùng ép dầu, còn loại kia nhập khẩu từ nước ngoài. Loại nhập từ bên ngoài gọi là Hồ Ma.
 
 [`01:37`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=97s) Cả hai thực chất có bản chất và công dụng tương tự nhau, các vị có thể tham khảo. Xem lại vị thứ 87, bản chất dược tính hoàn toàn tương đồng.
+
+## Vị thứ 137: ma bối (ma tử nhân)
 
 [`01:49`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=109s) Như tôi đã nói, phần Thượng Kinh nguyên bản chỉ có 120 vị. Đến thời Tôn Tư Mão ghi bổ sung số lượng đã hơn 140 vị. Vị thứ 137 là ma bối, tức hạt cây gai dầu.
 
@@ -67,6 +77,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:13`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=433s) Đây đúng là sự thiếu hiểu biết trầm trọng. Thế mà vẫn nghĩ cơ thể mình hoàn toàn bình thường. Khi lâm sàng nghe bệnh nhân nói bình thường, các vị phải hỏi rõ thế nào là bình thường.
 
+## Vị thứ 138: đông quỳ tử
+
 [`07:33`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=453s) Mỗi ngày một lần mới là bình thường chứ không phải một tuần một lần. Điểm này thầy thuốc phải đặc biệt chú ý. Vị thứ 138 Đông Quỳ Tử.
 
 [`07:51`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=471s) Đông Quỳ Tử có tính chất tương tự vị Độc Hoạt ở vị thứ 88. Tức là vị Độc Hoạt có hai tên gọi khác nhau vì một loại ở phương Nam, một loại ở phương Bắc.
@@ -99,7 +111,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`10:58`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=658s) Dễ ăn vào gây tiêu chảy ngay, nắm vững bí quyết này để vận dụng trị liệu. Đừng dạy cho người ngoài khi họ chưa hiểu sâu.
 
+## Vị thứ 139: hiền thực
+
 [`11:08`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=668s) Đó là vị Đông Quỳ. Vị thứ 139. Gọi là Hiền Thực. Y học hiện đại rất ít dùng vị Hiền Thực này. Các vị có thể tham khảo vị thứ 140 Dưa Đế.
+
+## Vị thứ 140: qua đế (cuống dưa)
 
 [`11:33`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=693s) Dưa Đế lại dùng rất phổ biến, tức cuống dưa lê, dưa hấu. Trái dưa càng ngọt thì phần cuống dưa lại càng đắng. Nếu không tin các vị cứ nếm thử sẽ biết. Ta chỉ lấy phần cuống dưa nhỏ đó, các phần khác không dùng. Dưa Đế là vị thuốc gây nôn hàng đầu trong Đông y.
 
@@ -133,6 +149,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:57`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=897s) Đúng một thìa gạt ngang là vừa đủ một tiền. Nếu kê tới hai tiền rất nguy hiểm, sẽ làm bệnh nhân nôn kiệt sức.
 
+## Vị thứ 141: bạch qua tử (hạt bí đao)
+
 [`15:07`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=907s) Thể trạng cực kỳ vạm vỡ mới xem xét dùng hai tiền. Thầy thuốc phải nhớ, muốn cho nôn được thì phải biết cách cầm nôn. Vị thứ 141 bạch qua tử.
 
 [`15:22`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=922s) Bạch qua tử ở đây chính là hạt bí đao. Hạt bí đao còn gọi là qua nhân. Trong Kim Kim Phương của Tống Từ Mão có ghi chép rất nhiều.
@@ -151,6 +169,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:07`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1027s) Dùng hai đến ba tiền rất an toàn. Vị ngọt hàn nên chuyên trị ho do phế nhiệt hay viêm phổi. Trường hợp viêm phổi cấp, bổ sung Đông Qua Nhân vào rất hiệu nghiệm.
 
+## Vị thứ 142: khổ thái
+
 [`17:21`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1041s) Ho ra đờm mủ, miệng khô hay ho ra máu đều nên dùng. Vị thứ 142. Vị cuối cùng của Thượng Kinh. Nhiều vị thắc mắc sao bảo Thượng Kinh có 120 vị mà giảng tới vị 142.
 
 [`17:39`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1059s) Vị cuối cùng này là Khổ Thái. Vị Khổ Thái này có vị đắng tính hàn, vị đắng có khả năng làm vững tạng phủ.
@@ -164,6 +184,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`18:44`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1124s) Có thể giã nát khổ thái đắp mắt, trị bệnh mắt hoặc đắp mặt làm đẹp da. Ứng dụng trong nhãn khoa và bị dùng rất tốt.
 
 [`18:55`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1135s) Nhiều vị thuốc thiên nhiên có thể bào chế thành thuốc nhỏ mắt hiệu quả. Rất an toàn và lành tính. Khổ thái cũng là vị thuốc thường xuyên sử dụng.
+
+## Điểm lại Thượng kinh
 
 [`19:13`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1153s) Loại rau đắng này mọc hoang khắp nơi. Chúng ta đã tìm hiểu xong phần thượng kinh của thần nông bản thảo, điểm lại mục lục hệ thống ở đầu sách từ vị thứ một.
 
@@ -195,11 +217,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:56`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1376s) Các viện dưỡng sinh hiện nay chưa áp dụng đúng tinh túy thượng kinh. Bây giờ chúng ta chuyển sang nghiên cứu phần trung kinh.
 
+## Mở đầu Trung kinh
+
 [`23:06`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1386s) Mời các vị nhìn vào dòng thứ hai, trung kinh gồm 120 vị thuốc làm bề tôi. 120 vị này chuyên dược tính, gồm loại độc cần cân nhắc kỹ lưỡng khi phối ngũ.
 
 [`23:17`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1397s) Muốn trừ bệnh tật, bồi bổ suy hư phải dựa vào các vị ở trung kinh. Để thực sự chữa bệnh nghiêm trọng bắt buộc dùng đến trung kinh. Thượng kinh dùng dưỡng sinh kéo dài tuổi thọ, còn trị bệnh phải dùng trung kinh.
 
 [`23:35`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1415s) Nắm chắc 120 vị ở trung kinh là yêu cầu cốt lõi của người làm y. Sách đã chỉ rõ điều này nhưng trước đây ít ai phân định rõ ràng.
+
+## Vị thứ 143: hùng hoàng
 
 [`23:47`](https://www.youtube.com/watch?v=uemXQc4Rq7Q&t=1427s) Nay tôi nhấn mạnh, muốn trừ bệnh trị suy hư nhất định phải cậy trông vào trung kinh. Vị thứ 143, vị đầu tiên của trung kinh Hùng Hoàng.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 9
 
+Phần 2: Thượng kinh: thuốc đá
+
+Phân biệt thực, hàn, nhiệt qua chứng táo bón; thái ất dư lương, bạch thạch anh, tử thạch anh và thạch chi.
+
 Video: https://www.youtube.com/watch?v=UQqVnDrtyGE
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vị mặn đậm và mặn nhẹ
 
 [`00:00`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=0s) Không giống như vị mặn đậm. Thuốc mặn đậm dùng để công kiên, đánh vào các khối tích tụ cứng như u bướu, xơ hóa hay ung thư. Ta dùng thuốc vị mặn đậm để công phá các tích tụ đó. Thuốc vị mặn nhẹ lại hoàn toàn khác với thuốc mặn đậm.
 
@@ -15,6 +21,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`00:58`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=58s) Đừng nghe nói ăn muối tốt rồi mua nhầm muối tinh luyện, loại đó không giống muối tự nhiên. Quý vị đã hiểu ý tôi chưa? Đó là về vị mặn, còn về kiêng kị thì trong dùng thuốc có những điều cấm kị sau.
 
+## Thuốc khoáng: nặng thì trấn xuống
+
 [`01:13`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=73s) Tất cả các vị thuốc xét về thể chất của dược liệu, những vị thuốc có thể chất nặng mang tính trầm nặng. Như các vị thuộc nhóm kim thạch, khoáng vật có thể chất rất nặng. Nhờ tính trầm nặng ấy mà chúng giúp trấn tĩnh, xua tan lo âu, phiền mỏi và sợ hãi.
 
 [`01:34`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=94s) Ta dùng thuốc thể chất nặng như Mẫu Lệ, sau này tôi sẽ giảng kỹ hơn. Các vị khoáng vật đều có công năng trấn tĩnh, giáng khí và củng cố bản nguyên.
@@ -24,6 +32,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`02:03`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=123s) Có người hỏi, thưa thầy, bát cương trong đông y như âm dương, biểu lý, hư thực rất khó hiểu. Chẳng khó hiểu chút nào, tôi sẽ lấy ví dụ từ từ khi giảng xong bản thảo kinh.
 
 [`02:15`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=135s) Nền tảng thương hàn và kim quỹ của quý vị đã cực kỳ vững chắc. Sách ghi người bị thực nhiệt thì cấm dùng. Quý vị phải hiểu thực nhiệt là gì thì mới biết khi nào không nên dùng thuốc.
+
+## Thực, hàn, nhiệt qua chứng táo bón
 
 [`02:30`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=150s) Thực hiểu đơn giản chính là có vật bế tắc ở bên trong. Chẳng hạn như phân bị tích ngưng lại bên trong. Có tích tụ hữu hình thì gọi là thực. Khái niệm thực lại phân ra ở biểu và ở lý.
 
@@ -79,6 +89,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:30`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=570s) Táo bón đơn giản chữa không xong mà lại bảo chữa được ung thư đại tràng. Thật không thể tin nổi, không khác gì chuyện hài. Chưa biết đi đã đòi chạy, phải có nhận thức cơ bản chứ.
 
+## Vị thứ 13: thái ất dư lương
+
 [`09:47`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=587s) Về kiêng kỵ, người có chứng thực nhiệt cấm dùng, người thể hư phải gia giảm liều lượng. Bây giờ ta đến vị thuốc thứ 13 Thái Ất Dư Lương.
 
 [`10:00`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=600s) Vị thuốc này có công dụng và cách dùng tương đồng với Dư Lương Thạch. Gọi Dư Lương hay Dư Lương Thạch đều như nhau, cả hai tên đều là một.
@@ -98,6 +110,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:49`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=709s) Đập vỡ hòn đá ra, bên trong có lớp bột màu cà phê chính là Dư Lương Thạch. Tất cả đều dùng được. Các phương thuốc luyện kim đan của Bảo Pháp Tử tôi đều tổng hợp đưa vào đây.
 
 [`12:05`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=725s) Xem các đạo sĩ ngày xưa luyện đan, họ dùng rất nhiều thuốc kim thạch khoáng vật. Bảo Pháp Tử rất thích dùng khoáng vật vì ông ấy muốn luyện đan thành tiên.
+
+## Vị thứ 14: bạch thạch anh
 
 [`12:18`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=738s) Vị thuốc thứ 14 trong Thần Nông Bản Thảo Kinh là Bạch Thạch Anh. Theo nguyên lý ngũ sắc nhập ngũ tạng, sắc trắng đi vào phế.
 
@@ -155,6 +169,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:48`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1128s) Trương Trọng Cảnh cũng phối ngũ vị này trong các bài thuốc. Dù sao đây là thuốc chứ không phải thức ăn hàng ngày, có bệnh thì dùng.
 
+## Vị thứ 15: tử thạch anh
+
 [`19:00`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1140s) Khi cơ thể bình hòa rồi thì không nhất thiết phải uống thường xuyên. Tiếp theo là vị thuốc thứ 15 Tử Thạch Anh. Cùng là thạch anh nhưng sắc tím thì gọi là Tử Thạch Anh.
 
 [`19:18`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1158s) Văn bản Thần Nông Bản Thảo Kinh ghi về Tử Thạch Anh. Vị ngọt, tính ấm, trị tâm phúc thống, giáng tà khí nghịch, bổ hư tổn, trị phụ nữ phong hàn tích ở tử cung gây tuyệt tự 15 không con. Uống lâu nhẹ mình, tăng tuổi thọ, nhóm này uống lâu dài đều an toàn, có người hỏi.
@@ -191,6 +207,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:03`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1383s) Còn nữa. Từ Linh Thai nói Tử Thạch Anh giúp bổ huyết giáng khí, liều lượng dùng đã ghi rõ trong sách. Tôi không nhắc lại nữa, kiêng kỵ của Tử Thạch Anh và Bạch Thạch Anh cũng tương tự như nhau để có quy tắc kiêng kỵ. Trường hợp hiếm muộn do âm hư hỏa vượng, thể chất không tàng nạp được tinh khí thì cấm dùng.
 
+## Dương hư và âm hư
+
 [`23:29`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1409s) Giữa âm hư và dương hư. Ta phân tích đơn giản thế này, sau này học Thương Hàn Kim Quỹ sẽ giảng sâu hơn. Ở đây tôi khái quát sơ qua. Tôi gợi mở cho quý vị một chút.
 
 [`23:44`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1424s) Làm sao phân biệt giữa dương hư và âm hư? Làm sao để người mới học Đông y cũng nhận biết được ngay? Người bị dương hư sẽ hiện ra các âm chứng. Còn người bị âm hư lại hiện ra các dương chứng.
@@ -207,6 +225,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`25:19`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1519s) Nắm vững khái niệm cơ bản này rồi, sau này khi lập phương trị bệnh tôi sẽ phân tích chi tiết hơn. Đảm bảo quý vị không bao giờ bị nhầm lẫn.
 
+## Bào chế thạch anh
+
 [`25:31`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1531s) Cách bào chế bạch thạch anh và tử thạch anh, dược liệu dòng đá khoáng đều phải nung đỏ trước. Rồi thừa lúc đang đỏ rực dội giấm thanh vào, giấm dội vào đá rực hồng.
 
 [`25:43`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1543s) Bốc hơi xèo xèo trên đá nung, sau đó vớt ra phơi khô, tại sao lại dùng giấm? Vì giấm có vị chua, ta muốn tận dụng tính chất thu liễm của vị chua. Vừa có tính trọng trấn lại vừa có tính thu liễm thì tuyệt vời vô cùng. Ví dụ như chứng di tinh ở người trẻ tuổi.
@@ -216,6 +236,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:21`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1581s) Nhiều vị thuốc bồi bổ khoáng chất rất mạnh, uống vào sinh nhiều dương tinh, nếu không thu liễm thì tinh khí sẽ thoát ra ngoài. Uống vào không thu giữ thì đầu này vào đầu kia ra, khác nào truyền dịch.
 
 [`26:33`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1593s) Tái sách chai truyền dịch đi tiểu, kiểu xong xách chai ra, lát sau lại đi tiểu tiếp. Chẳng khác nào không muốn cho bệnh nhân xuất viện.
+
+## Vị thứ 16: thạch chi (xích thạch chi)
 
 [`26:45`](https://www.youtube.com/watch?v=UQqVnDrtyGE&t=1605s) Vị thuốc thứ 16 Thạch Chi. Khoáng vật đá dạng chất béo khoáng gọi là Thạch Chi. Thạch Chi phân thành năm màu xanh, đỏ, vàng, trắng, đen tương ứng ngũ hành. Nhưng trên lâm sàng thực tế hay dùng nhất chính là xích thạch tử, loại màu đỏ lấy ở lòng sông là tốt nhất.
 

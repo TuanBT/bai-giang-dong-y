@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 36
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Ma hoàng (tiếp); thông thảo, thược dược (trị giãn tĩnh mạch), cù mạch, huyền sâm, tần giao.
+
 Video: https://www.youtube.com/watch?v=BLcrUVz7bJ4
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ma hoàng (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=0s) Ma hoàng, nếu dùng nhầm cho người đang xuất huyết thì lực xuất huyết sẽ càng mạnh hơn. Vị của ma hoàng vô cùng cay nồng, vừa cay lại vừa đắng.
 
@@ -31,6 +37,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:35`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=215s) Ma hoàng có khả năng tuyên phế, mở rộng phế khí. Thời cơ sử dụng chính là các thực chứng của phế, chính là thực chứng ở phế tạng.
 
+## Vị thứ 164: thông thảo
+
 [`03:47`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=227s) Vị thuốc thứ 164 Thông Thảo. Thông thảo còn có tên gọi khác là Bạch Thông Thảo. Loại thuốc này ở ngay đây. Khi cầm lên nhìn, trông nó xốp nhẹ hệt như miếng xốp nhựa hay miếng xốp rửa bát. Nó rất nhẹ nên khi kê đơn Thông Thảo hay Bạch Thông Thảo dù kê năm phần hoặc một tiền đã là cả một đồng lớn, nếu kê một lạng thì chủ tiệm sẽ ra nguyên cả bao tải to.
 
 [`04:30`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=270s) Một bao rất to đừng kê một lạng hay năm tiền, chỉ cần năm phân là đủ rồi. Năm phân đã rất nhiều vì thể chất cực nhẹ, tung lên không trung rơi xuống rất chậm.
@@ -56,6 +64,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`06:48`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=408s) Để khơi thông tuyến sữa, chúng ta phải kê các vị thuốc thông nhũ khí. Những vị thuốc đi vào hệ thống tam tiêu hay bạch huyết đều dùng thông tuyến sữa được.
 
 [`07:01`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=421s) Như Hoàng Cầm, Lưu Huỳnh hay Bạch Thông Thảo đều dùng được. Tùy mức độ mà chọn vị thuốc cho phù hợp, sau này sang phần phụ khoa tôi sẽ giảng kỹ cách phối ngũ điều chỉnh các vị thuốc này. Đến khi giảm Kim Quỹ y lược, tất cả kiến thức sẽ hội tụ lại hoàn chỉnh.
+
+## Vị thứ 165: thược dược (bạch thược, xích thược)
 
 [`07:21`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=441s) Tiếp theo là vị thứ 165 Thực Dược. Nói về Thực Dược, nếu tối nay các vị mua một bông hoa Thực Dược về tặng vợ, cô ấy sẽ rất vui. Hoa Thực Dược được mệnh danh là vương nữ của các loài hoa.
 
@@ -147,9 +157,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:10`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1150s) Đến phần Kinh Phương, tôi sẽ giảng rõ khi nào ra bạch thược, khi nào giảm và khi nào bỏ bạch thược. Trường hợp không dùng thì bỏ hẳn bạch thược. Một số người chưa nắm rõ điều này theo các ghi chép cổ.
 
+## Vị thứ 166 (tên chưa nghe rõ)
+
 [`19:26`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1166s) Vị thuốc tiếp theo được sử dụng rất phổ biến trong thương khoa. Thương khoa bao gồm nội thương, xuất huyết nội tạng, vết thương do dao đâm đều dùng được.
 
 [`19:39`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1179s) Bởi khi bị chấn thương hay viêm nhiễm, cơ thể thường phát sốt. Sốt khi rét khi nóng, vị thuốc này chuyên trị chứng hàn nhiệt do chấn thương, cảm mạo thông thường không dùng đến nó. Chỉ khi hàn nhiệt do chấn thương thương khoa mới cần đến vị thuốc này.
+
+## Vị thứ 167: cù mạch
 
 [`19:55`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1195s) Liều lượng từ một tiền đến ba tiền tùy thuộc vào thể trạng của người bệnh. Đến vị thuốc thứ 167. Vị thuốc này gọi là Củ Mạch.
 
@@ -181,6 +195,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:13`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1453s) Còn Cù mạch thì vừa lợi thủy lại vừa phá ứ huyết. Công năng này khác biệt so với Trư linh, Phục linh hay Trạch tả.
 
+## Vị thứ 168: huyền sâm
+
 [`24:27`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1467s) Đến đây chắc các vị đã nắm rõ lúc nên dùng củ mạch. Vị thuốc thứ 168 Huyền Sâm. Huyền Sâm còn gọi là Hắc Sâm vì Huyền có nghĩa là đen.
 
 [`24:45`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1485s) Vị 168 Huyền Sâm. Các vị xem hình dáng Huyền Sâm như thế này. Có màu đen đặc trưng nên mới gọi là Huyền Sâm. Vị thuốc này có vị đắng tính hàn, vị đắng thì có tác dụng tả và kiên cố, tính hàn thì dùng cho nhiệt chứng. Đúng như vậy.
@@ -208,6 +224,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:34`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1654s) Vị thuốc này trong bản thảo cương mục ghi là tư âm giáng hỏa do trường phái ôn bệnh thiên về tư âm. Kinh phương của chúng ta không nhìn theo cách đó.
 
 [`27:49`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1669s) Liều dùng từ ba tiền, bốn tiền đến một hai lạng đều được. Phụ lục kiêng kỵ ghi rõ người hư hàn thì cấm dùng vị thuốc này chuyên trị thực nhiệt, ứng dụng của Huyền Sâm rất phong phú.
+
+## Vị thứ 169: tần giao
 
 [`28:14`](https://www.youtube.com/watch?v=BLcrUVz7bJ4&t=1694s) Vị thuốc thứ 169 Tần Giao. Trương Trọng Cảnh trong Kinh Phương cũng rất hay dùng Tần Giao trong ứng dụng thực tế. Tần Giao được dùng nhiều nhất cho các chứng đau như đau lưng, đau eo, đau nhức cơ bắp và khớp xương toàn thân. Tất cả các chứng đau đó đều dùng được.
 

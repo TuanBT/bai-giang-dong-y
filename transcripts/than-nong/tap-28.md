@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 28
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt
+
+Lục giác giao, a giao, gà trống và phân gà trắng, mỡ chim trời, thạch mật (đường phèn); thầy bàn về đường tinh luyện.
+
 Video: https://www.youtube.com/watch?v=48MR1LaO2fM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vị thứ 117: lục giác giao (bạch giao)
 
 [`00:00`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=0s) Tôi bỗng nhiên sực nhớ ra. Vị thứ 117. Loại mạch dao này chính là lục giác dao mà chúng ta đang dùng hiện nay.
 
@@ -51,6 +57,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:57`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=357s) Nên ta mới dùng cho bệnh nhân hư hàn bị liệt dương, dùng Lộc Nhung vào sẽ hưng phấn trở lại. Cho nên tất cả các bệnh thuộc mạch độc đều có thể dùng Lục Giác Dao.
 
+## Vị thứ 118: a giao
+
 [`06:13`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=373s) Vị thứ 118 người ta nấu ra lửa. A Giao được chế biến từ da lừa. Người ta nấu ra lửa với nguồn nước lấy từ giếng A tỉnh. Ngày xưa ở Sơn Đông có cái giếng gọi là giếng A tỉnh. Tên gốc của giếng là như vậy. Nấu ra lửa bằng nước giếng A tỉnh nên mới gọi là A Giao.
 
 [`06:45`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=405s) Loại keo này sau khi cô đặc sẽ có màu đen tuyền, được đổ thành từng miếng đen bóng, đóng gói cẩn thận. Khi dùng thật sự phải đập nát, tán thành bột mịn, tuyệt đối không được sắc chung. A Giao không đem nấu trực tiếp.
@@ -81,6 +89,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`10:13`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=613s) Nhưng Hoàng Liên A Giao Thang này là đại phương chuyên trị mất ngủ do tâm huyết hư, hư phiền khó ngủ. Như vậy với các vị thuốc bổ khi sử dụng cho liều lượng cao một chút cũng không gây ra sự cố nghiêm trọng nào. Tuy nhiên đừng cho quá nhiều, cho nhiều quá A Giao làm nước thuốc kéo sánh lại.
 
+## Vị thứ 119: đơn hùng kê (gà trống)
+
 [`10:40`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=640s) Cho tới hai ba tiền thì chén thuốc dính đặc không uống nổi. Như thế chẳng khác nào đi bán keo A Giao quá liều rồi, không cần thiết phải thái quá như vậy. Vị tiếp theo, vị thứ 119 là Đơn Hùng Kê, gà trống lông đỏ. Ngày xưa người Trung Hoa rất thú vị, gà trống thì gọi là gà trống nhưng lại thích gọi là Đơn Hùng Kê.
 
 [`10:58`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=658s) Tức là phải chọn con gà có mào đỏ như máu, lại hay đứng ở cửa phía đông, quý vị xem. Gà thả vườn chạy khắp nơi nhưng con gà hay gáy lúc hừng đông ở phía đông chính là con tốt nhất.
@@ -102,6 +112,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:51`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=771s) Khi nào giảm tới các bài phương tễ liên quan, tôi sẽ giải thích rõ hơn. Phía sau có đề cập tới bạch hồng kê, ô hồng kê, hắc hồng kê, ô gà và hắc gà khác nhau thế nào. Ô hay hắc đều là màu đen cả.
 
 [`13:10`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=790s) Có lẽ hắc là đen bóng, còn ô là đen tuyền sẫm màu hơn, nhưng nhìn chung công dụng chữa bệnh thì tương tự nhau. Giở sang trang 94, chúng ta có một vị thuốc vô cùng quan trọng, hoàng hồng kê, ô cốt kê, đều có thể dùng được. Gà mái cũng vậy.
+
+## Kê thỉ bạch (phân gà trắng)
 
 [`13:23`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=803s) Phụ nữ thì mua gà mái hầm, nam giới thì chọn gà trống. Nằm ở giữa danh mục là vị kê sử bạch. Phần gà phần màu trắng. Kê sử bạch được ghi chép đầu tiên trong hoàng sơ gan chuyên trị chứng cổ trướng thư gan cổ trướng. Chỉ cần dùng một vị kê sử bạch là được.
 
@@ -135,6 +147,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:36`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=996s) Còn chữa được mụn nhọt ở vú, trị bệnh loa lịch, hạch lao cổ, phạm vi ứng dụng của nó cực kỳ rộng rãi. Kê xử bạch là vị thuốc vô cùng tuyệt vời, ngày xưa nhà thuốc nào cũng có, ta viết đơn là bán, bây giờ vừa khó mua được thuốc chuẩn, thầy thuốc lại vừa không biết dùng, rất khó mua, vậy nên tốt nhất là tự mình đi thu gom.
 
+## Cấp cứu người treo cổ bằng gà trống
+
 [`16:51`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1011s) Bài thuốc này xuất xứ từ cuốn Hoàng Đế Nội Kinh, vị kê xử bạch. Sau này có thời gian đọc lại Nội Kinh quý vị sẽ thấy. Đây là một phương thuốc cấp cứu khẩn cấp mà tôi đúc kết được qua các ca lâm sàng rất hay.
 
 [`17:04`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1024s) Ngày xưa nước ta đôi khi có người treo cổ tự tử. Khi phát hiện người treo cổ hoặc bị thắt cổ đến ngạt thở do tác nhân ngoại lực gây ra chứ không phải do ung thư vú, ung thư vòm họng hay ung thư lưỡi.
@@ -153,6 +167,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:33`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1113s) Tôi hi vọng quý vị, nhất là các thầy thuốc Đông y mở phòng khám nên tranh thủ thu gom sẵn một ít. Kê sử bạch, lưu ý không lấy phần phân màu vàng, chỉ lấy phần phân màu trắng, phần màu vàng không có tác dụng và rất hôi. Phần màu trắng không hề có mùi hôi, hãy tìm loại gà hay ăn hạt đá nhỏ, đá vôi là tốt nhất.
 
+## Vị thứ 120: nhạn phương (mỡ chim trời)
+
 [`18:51`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1131s) Vị thứ 120. Vị thuốc này có tên là Yến Phương, tức là mỡ vịt trời. Vịt trời thì ở sân sau nhà tôi có rất nhiều, mùa đông mỗi năm vịt trời từ phương Bắc bay về sân sau tôi. Tôi sống ở bang Florida mà, sân sau nhà tôi có cả đàn vịt trời tụ tập.
 
 [`19:05`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1145s) Người ở Florida đi săn vịt trời rất nhiều. Họ làm bẫy làm còi thổi dụ vịt, săn vịt trời lấy thịt. Thợ săn bắn vịt trời lấy phần mỡ của nó, mỡ vịt trời chính là vị thuốc này chuyên điều trị chứng co quắp cơ trúng phong gây liệt nửa người, cơ bắp co rút.
@@ -169,9 +185,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:42`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1242s) Toàn bộ phần thân đều là cơ thịt bắp dính sát, mỡ nằm chủ yếu xen kẽ giữa các nội tạng và ngay dưới lớp da cổ. Có lẽ lớp mỡ đó giúp chúng chống chọi lại cái lạnh giá khi bay cao. Lớp mỡ đó rất mỏng, có màu vàng nhạt. Tôi đang xem xét liệu có thể thu gom một ít mang về không.
 
+## Vị thứ 121: thạch mật (đường phèn)
+
 [`20:59`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1259s) Còn quý vị ở Đài Bắc kê đơn thuốc thì đừng viết mỡ vịt trời hai lượng, tiệm thuốc không có đâu. Viết thế là vô dụng. Vị thứ 121 thạch mật, thạch mật chúng ta sẽ để dành.
 
 [`21:11`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1271s) Buổi sau tiếp tục giới thiệu. Thạch mật chính là đường phèn, trong đó phân ra nhiều loại đường khác nhau. Bài học hôm nay dừng tại đây. Hôm nay chúng ta tiếp tục bài giảng.
+
+## Xem mẫu: long cốt, a giao, mẫu lệ
 
 [`21:22`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1282s) Trước khi đi vào phần tiếp theo, xin mời quý vị chuyền tay nhau xem mẫu long cốt này. Đây là một loại hóa thạch, còn đây là bạch giao, chính là thứ chúng ta gọi là lộc giác giao, còn đây là a giao. A giao được nấu từ da lừa, mùi vị khá tanh nồng, nhìn được màu đen, cứng ngắc, trông có vẻ rất ngon nhưng đập nát ra nếm thử sẽ thấy rất tanh, không tanh thì không phải a giao thật.
 
@@ -184,6 +204,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`22:28`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1348s) Giới khoa học nước Úc đã công bố nghiên cứu cho thấy, việc bổ sung viên canxi nhân tạo càng làm xương dễ gãy mục hơn. Các tập đoàn dược phẩm tìm mọi cách che giấu nhưng làm sao che nổi. Người ta là cả một quốc gia, làm sao bịt miệng được. Anh có thể bịt miệng người dân nhỏ bé chứ sao bịt miệng cả một chính phủ.
 
 [`22:42`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1362s) Tiếp theo đây là quy bản yếm rùa và quy bản tăng phiêu tiêu. Chúng ta bắt đầu giảng. Đối vị thứ 121 trở đi.
+
+## Thạch mật và đường mía
 
 [`23:02`](https://www.youtube.com/watch?v=48MR1LaO2fM&t=1382s) Trong Đông y có nhiều vị dùng đơn lẻ rất hay, chẳng hạn như ở đây vị thạch mật chính là đường phèn. Đường phèn kết tinh thành những tảng trắng tinh khiết bán trên thị trường.
 

@@ -1,11 +1,19 @@
 # Thần Nông Bản Thảo Kinh, tập 51
 
+Phần 10: Hạ kinh: công hạ, trục thuỷ, trục đờm
+
+Đại hoàng (liều, cách sắc, hàn cực sinh nhiệt); đình lịch tử; cát cánh và dĩ thông vi bổ; thanh hao; tuyền phúc hoa; mở đầu lê lô.
+
 Video: https://www.youtube.com/watch?v=cbAwNoVlx9M
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Đại hoàng với mang tiêu và cam thảo
+
 [`00:00`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=0s) Quý vị có thể ra thêm bán hạ thông thường khi cơ thể chưa. Dùng Đại Hoàng, Mang Tiêu kết hợp với Cam Thảo, cảm giác buồn nôn sẽ lập tức biến mất, vì bài thuốc giúp xả bỏ thức ăn tích trệ, khả năng tiêu thực trừ tích cực kỳ mạnh mẽ.
+
+## Bản kinh về đại hoàng
 
 [`00:14`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=14s) Về tính vị, Đại Hoàng vị đắng, tính đại hàn không độc, chủ trị hạ ứ huyết, trị chứng huyết tý hàn nhiệt. Do đó, với các chứng trưng hà tích tụ lâu ngày trong cơ thể, chúng ta đều có thể ứng dụng thuốc chuyên trị chứng túc thực, túc tiện trệ lưu.
 
@@ -25,6 +33,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`02:24`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=144s) Nhìn rất giống thịt bò khô, đây là Cẩm Văn Đại Hoàng với những đường vân vô cùng đẹp mắt. Còn về liều lượng khi kê đơn ứng dụng.
 
+## Liều và cách sắc đại hoàng
+
 [`02:33`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=153s) Chẳng hạn khi chúng ta kê bài thuốc sắc có Đại Hoàng hai tiền, không phải bệnh nhân uống một lần hết cả hai tiền. Nếu quý vị cho sáu chén nước sắc lấy hai chén thì mỗi chén thuốc chia ra chỉ chứa một tiền. Nếu kê Đại Hoàng ba tiền có người liền bảo thầy kê ba tiền là điên rồi, uống vào sẽ đi tả dữ dội.
 
 [`02:49`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=169s) Nhưng nhìn lại cách sắc, chín chén sắc lấy ba chén chia ra mỗi chén vẫn chỉ có một tiền. Vì sao lại làm như vậy? Thay vì sắc ba chén lấy một chén rồi bỏ bã sắc lại ba lần, ta cho sắc một lượt chín chén lấy ba chén có phải vừa nhanh chóng lại vừa không rườm rà, dược chất phân bổ đồng đều.
@@ -33,9 +43,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:24`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=204s) Lượng phân tích tụ bị xả ra trông đen bẩn như bùn não vét, tắc nghẽn bên trong cực kỳ nghiêm trọng. Khi đã thấu hiểu dược tính và xác định rõ bệnh nhân mang thực chứng, quý vị tiến hành khám sờ vùng bụng.
 
+## Ấn thiên khu, quan nguyên tìm nội thực
+
 [`03:36`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=216s) Quý vị đều đã học qua châm cứu. Khi thăm khám cho bệnh nhân quý vị dùng tay ấn sờ vào khu vực huyệt Thiên Khu và Quan Nguyên. Thiên Khu là mộ huyệt của đại trường, Quan Nguyên là mộ huyệt của tiểu trường. Nếu ấn vào bệnh nhân đau nhói chứng tỏ bên trong chắc chắn có nội thực trệ.
 
 [`04:02`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=242s) Khi đã biết rõ trong bụng có nội thực, ta quan sát tiếp màu sắc nước tiểu của bệnh nhân. Nước tiểu màu vàng đậm chứng tỏ có nhiệt thực tích tụ bên trong. Lúc này đã chẩn đoán chính xác thực chứng để lập phương. Đại Hoàng đã kê đúng bệnh mà đại tiện vẫn không ra được, tình thế lúc này vô cùng nguy hiểm.
+
+## Ung thư giai đoạn cuối: phải thông ruột
 
 [`04:22`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=262s) Thông thường bệnh nhân ung thư giai đoạn cuối đều gặp tình trạng này. Người thường dùng hai ba tiền đã vội chạy vào nhà vệ sinh. Còn người mắc ung thư thì phải tới năm sáu tiền mới đi tiêu được. Vậy có nên dùng tiếp không? Dĩ nhiên là phải dùng. Quý vị không thể vì dùng đến sáu tiền mới ra được mà dừng lại.
 
@@ -45,9 +59,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:01`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=301s) Nói nghe rất đơn giản nhưng thực hành vô cùng khó khăn, giữ thông suốt từ họng đến tận hậu môn trực tràng. Vì vậy khi trực tiếp điều trị, quý vị sẽ thấy muôn vàn khó khăn.
 
+## Đại hoàng và hoàng liên khác nhau
+
 [`05:13`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=313s) Theo đường dung xuyên, Đại Hoàng sở hữu cả khí lẫn vị đều vô cùng đậm đặc. Nhờ đó vị thuốc này có khả năng thoái hỏa, công hạ. Sức mạnh tả hạ công phạt vô cùng dũng mãnh.
 
 [`05:28`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=328s) Đại Hoàng và Hoàng Liên có dược tính trái ngược nhau. Đại Hoàng thuộc dạng tẩu nhi bất thủ, vận hành thần tốc không dừng lại. Trong khi Hoàng Liên lại thuộc dạng thủ nhi bất tẩu, cho nên Đại Hoàng là vị thuốc trị hỏa theo hướng công phạt. Hoàng Liên cũng trị hỏa nhưng thiên về thanh nhiệt giải độc.
+
+## Hàn cực sinh nhiệt, nhiệt cực sinh hàn
 
 [`05:46`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=346s) Cần nhớ rằng hàn cực sinh nhiệt. Nhiệt cực sinh hàn. Khi lâm sàng gặp bệnh nhân biểu hiện toàn là chứng thuần nhiệt. Ta cho dùng các vị thuốc đại hàn như thạch cao nhưng bệnh nhân càng uống thuốc hàn lương lại càng thấy nóng hơn.
 
@@ -63,6 +81,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:36`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=456s) Theo lẽ thường ai cũng dùng thạch cao nhưng quý vị lại kê sinh phụ tử, chẳng phải làm người ta kinh hãi sao? Nhưng khi bệnh nhân uống sinh phụ tử với liều lượng chuẩn xác vào, rốt cuộc vẫn phải tuân thủ đúng chuẩn nguyên lý cốt lõi trong sách Hoàng Đế Nội Kinh.
 
+## Chủ trị đại hoàng; dùng sống hay chế
+
 [`07:50`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=470s) Cần xem xét dược chứng cẩn thận. Đại Hoàng chủ trị thông lợi, giải độc. Bất kỳ chất cặn bã nào đình trệ quá lâu trong cơ thể đều sẽ hóa thành độc tố. Tất cả đều chuyển thành độc tố.
 
 [`08:05`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=485s) Vì vậy Đại Hoàng trị được chứng hung mãn, phúc mãn, tiện bí, phát hoàng hay ứ huyết. Tất cả các trường hợp này đều có thể ứng dụng. Về phương pháp bào chế.
@@ -72,6 +92,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:30`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=510s) Thuốc đi lên thượng tiêu, trực tiếp thanh trừ vị quản và làm thanh thản đầu mắt. Tuy nhiên thông thường tôi không dùng loại này. Tôi chưa bao giờ dùng tử Đại Hoàng bởi thuốc thanh thượng tiêu đầu mắt chúng ta có vô số vị, không việc gì phải tẩm rượu Đại Hoàng.
 
 [`08:43`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=523s) Thuốc loại đó rất nhiều cho nên với Đại Hoàng tôi chỉ dùng trực tiếp sinh dược là đã đạt hiệu quả tốt. Nếu quý vị sử dụng Đại Hoàng dưới dạng thuốc bột tán cũng tương tự.
+
+## Vị 271: đình lịch tử
 
 [`08:54`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=534s) Chỉ cần tán trực tiếp thành bột mịn là dùng được ngay. Tiếp theo chúng ta nghiên cứu vị thứ 271 Đình Lịch Tử. Vị Đình Lịch Tử này. Mỗi khi giảng đến các vị thuốc hay dùng trong Kim Phương, tôi sẽ chủ động nói chậm lại để giải thích thật chi tiết. Những vị hiếm khi dùng tới tôi sẽ lướt qua.
 
@@ -99,6 +121,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:19`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=739s) Đúng vậy. Theo đường rung xuyên, Định Lịch Tử chứa nhiều dầu trong như đương quy, bách tử nhân, ma tử nhân, toan táo nhân, hạnh nhân, các vị chứa dầu đều có khả năng nhuận hoạt, cộng thêm vị cay nồng của Định Lịch Tử.
 
+## Liều đình lịch tử; phối đại táo
+
 [`12:34`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=754s) Nên tính lực của nó nằm ở khoảng giữa ba đậu và đại hoàng, cũng thuộc nhóm mãnh dược. Liều lượng thông thường kê đơn Định Lịch Tử dùng từ ba tiền đến bốn tiền.
 
 [`12:46`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=766s) Tuy nhiên chúng ta không bao giờ dùng đơn độc Định Lịch Tử. Khi dùng Định Lịch Tử luôn phải phối ngũ cùng đại táo. Vì sao? Bởi vì lực trục thủy của Định Lịch Tử cực kỳ dũng mãnh, dễ làm tổn thương vị khí.
@@ -106,6 +130,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:57`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=777s) Làm suy giảm tân dịch của vị, do đó ta cho thêm tầm mười quả đại táo. Nhằm mục đích hòa trung bảo vệ vị khí.
 
 [`13:08`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=788s) Trong sách Dược Cương có ghi, thuốc trị các chứng thủy bệnh. Kiêm trị phế ung, kết hung, làm thông lợi thủy đạo thông thường.
+
+## Dịch ở phế: các bài tả phế
 
 [`13:18`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=798s) Khi trong phế có dịch tích tụ, bệnh nhân hoàn toàn không thể nằm phẳng trên giường. Không thể nằm ngửa được. Khi rơi vào trạng thái không thể nằm yên này, trong Kim Phương chia ra rất nhiều bài thuốc xử lý khác nhau.
 
@@ -115,11 +141,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:05`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=845s) Trương Trọng Cảnh nhận định bệnh cơ rất sâu sắc, lúc nào thì trọng dụng Định Lịch Tử, lúc nào lại phối hợp Cam Toại Bán Hạ, lúc nào không dùng Bán Hạ mà chọn Thập Táo Thang với Cam Toại Nguyên Hoa, Đại Kích. Tại sao lại bỏ bán hạ? Thật là vi diệu.
 
+## Kiêng kỵ đình lịch tử
+
 [`14:22`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=862s) Về cấm kỵ, nếu bụng trướng đầy do tỳ hư khống chế ngự được thủy hoặc tiểu tiện không thông do bàng quang thiếu khí hóa thì tuyệt đối không được dùng Đình Lịch Đại Táo Tả Phế Thang. Chứng tỳ hư khống chế ngự được thủy này chính là phù trướng bụng ở bệnh nhân ung thư gan hay xơ gan cổ trướng nên không dùng Đình Lịch Tử.
 
 [`14:38`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=878s) Còn nếu bàng quang hư suy thiếu khí hóa khiến nước không thoát ra được, chúng ta phải trọng dụng Pháo Phụ Tử. Các tình trạng bệnh lý này đều không có chỉ định dùng Đình Lịch Tử. Do đó cổ trướng do ung thư gan thông thường không dùng vị này. Thuốc chỉ chuyên trị các trường hợp đọng dịch ở phế.
 
 [`14:55`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=895s) Hạt Đình Lịch Tử rất nhỏ như những hạt cát mịn khi sắc thuốc. Quý vị có thể cho hạt vào một túi vải cotton buộc lại rồi mới cho vào nồi sắc. Hoặc không bọc túi vải cũng được. Có điều khi sôi hạt sẽ nổi trôi khắp nơi. Khi rót thuốc ra chỉ cần lọc qua dây là xong.
+
+## Vị 272: cát cánh
 
 [`15:11`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=911s) Lúc rót nước thuốc ra dùng cái dây lọc bỏ bã hạt đi là được. Tiếp theo là vị Cát Cánh. Đây đều là các vị thuốc thiết yếu khi chúng ta điều trị ung thư phổi và các bệnh lý nặng ở phế.
 
@@ -133,6 +163,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:42`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1002s) Vị Cát Cánh này cực kỳ thần hiệu, ngoài bài xả mủ đờm nó còn có khả năng trục ứ huyết tiêu biểu như bài Cát Cánh Cam Thảo Thang. Khi uống Cát Cánh vào, bệnh nhân có thể khạc ra máu, giúp tống hết lượng huyết ứ trong phế ra ngoài. Lượng ứ huyết này tụ đọng trong phế tuyệt đối không được để lại do ho kéo dài làm rách các phế quản nhỏ gây chảy máu đọng lại.
 
+## Dĩ thông vi bổ
+
 [`16:59`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1019s) Lúc này quý vị nhất định phải bài xả hết lượng huyết ứ đó ra. Tất cả các bài thuốc bổ của chúng ta ngoại trừ áp dụng cho các chứng thuần hư. Chứng thuần hư như khí hư, huyết hư bồi bổ vào là đáp ứng ngay, nhưng nếu bệnh nhân mang chứng hư do có vật tích tắc bế nén thì nguyên tắc của chúng ta lại là dĩ thông vi bổ.
 
 [`17:16`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1036s) Dĩ thông vi bổ đúng không nào? Lấy khai thông làm bồi bổ. Giả sử bệnh nhân này đang bị táo bón nặng kèm theo triệu chứng huyết hư, ăn uống không có cảm giác ngon miệng, thể trạng cực kỳ suy nhược. Nếu quý vị dồn thuốc bổ vào, uống xong người vẫn suy kiệt không chút tác dụng.
@@ -143,6 +175,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:09`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1089s) Trong các bệnh lý ở phế nghiêm trọng khi bên trong đã hoại tử hóa mủ, các tổ chức phế tạng đã tổn thương hoại tử, Cát Cánh có khả năng đào thải toàn bộ các tổ chức hoại tử đó ra ngoài, lực tác động của Cát Cánh mạnh mẽ tới mức đó. Uy lực cực kỳ dũng mãnh.
 
+## Bản kinh cát cánh; liều một lạng
+
 [`18:22`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1102s) Mời quý vị xem nguyên văn bản thảo kinh, vị cay, tính ấm, có độc nhỏ, chủ trị đau ngực, sườn nhói như dao đâm. Đau vùng ngực sườn nhói như dao đâm chứng tỏ bên trong đã hình thành khối ứ huyết hoặc tổn thương phế ung hóa mủ về tính vị Cát cánh có vị đắng.
 
 [`18:39`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1119s) Vị cay đắng có thể tả, vị cay có thể tán, tính ấm do đó khi phế bị hàn chúng ta rất nên trọng dụng Cát cánh. Thông thường người ta chỉ dùng Cát cánh một hai tiền, riêng tôi khi gặp các ca trọng bệnh nguy cấp tuyệt đối không bao giờ dùng liều một hai tiền rón rén đó.
@@ -150,6 +184,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`18:56`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1136s) Tôi giáng thẳng tay một lạng, liều một hai tiền đối với tôi chỉ như súc miệng đánh răng, phải đánh thẳng một lạng. Quý vị thấy có táo bạo không một lạng? Xem tiếp nào. Phần chủ trị ghi rõ Cát cánh là vị thuốc chủ lực để tuyên phế trừ đờm công năng.
 
 [`19:12`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1152s) Trị khí uất trệ tích bế ở phế, trị chứng phế ung, phế tạng hóa mủ, nhờ tác dụng dĩ thông vi bổ. Thuốc làm thông lợi ngũ tạng, xem biệt lục ghi bổ huyết khí, chân quyền ghi trị hạ lợi, phá huyết, tiêu tích tụ. Đại minh ghi giáng hạ nhất thiết khí, tất cả các trường hợp phế ung cần bài xả ứ huyết, trút bỏ đờm mủ đều.
+
+## Nội lậu và cách phối ngũ cát cánh
 
 [`19:32`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1172s) Sử dụng Cát cánh, ngoài ra thuốc còn chữa chứng nội lậu, thế nào gọi là nội lậu? Chính là tình trạng xuất huyết rỉ rả bên trong cơ thể. Hiện tượng này rất thú vị, bệnh nhân thường miêu tả lạ quá thầy ơi, trong người tôi như có vòi nước rỉ rả từng giọt một.
 
@@ -165,15 +201,21 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:55`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1255s) Bình Lịch Tử, còn nếu có mủ hoại tử thì bắt buộc dùng Cát Cánh. Như vậy đó. Một khi đã chẩn đoán chính xác dược sĩ đối chứng thì ra tay phải quyết đoán nặng liều, bởi vì mầm bệnh không đứng yên chờ đợi chúng ta. Ra tay phải nặng liều, quý vị đừng sợ.
 
+## Vị 273: linh đương tử
+
 [`21:13`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1273s) Cát Cánh chỉ có độc tính nhỏ, các vị đại độc chúng ta còn dám dùng nữa là. Độc nhỏ thì có nhằm nhò gì, không gây chết người được. Tiếp theo là vị thứ 273 Linh Đương Tử. Vị này gọi là Linh Đương Tử, lấy phần rễ của cây để làm thuốc.
 
 [`21:31`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1291s) Vị thuốc này ngày nay chúng ta cũng rất ít khi ứng dụng. Quý vị xem hình dáng của Cát Cánh. Phiến thuốc Cát Cánh chương trọng cảnh trọng dụng Cát Cánh rất thường xuyên. Tiếp theo.
+
+## Thanh hao (số vị nghe không rõ)
 
 [`22:16`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1336s) Vị Thanh Hao ở các tiệm thuốc hiện nay. Tương tự như Thanh Hao, mời quý vị cùng xem qua. Xem lướt qua một chút. Đây là vị thuốc chủ lực của chúng ta khi chữa trị các bệnh ngoài da, chứng dưới sàn. Ngoài ra thuốc còn thanh giải hỏa uất ở hệ can đả.
 
 [`22:45`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1365s) Quý vị dùng thanh hao từ hai tiền đến ba tiền, liều lượng tùy nghi gia giảm. Hàng ngày vị này có thể hãm nước uống như trà, vị thuốc có vị hơi đắng nhẹ rất dễ uống.
 
 [`22:58`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1378s) Rất dễ sử dụng. Tóm lại thanh hao là chuyên dược thanh hư nhiệt, chuyên trị các chứng hư nhiệt nội chứng. Rất rõ ràng.
+
+## Hư nhiệt, thực nhiệt ở can đởm; sỏi mật
 
 [`23:13`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1393s) Nếu như hỏa uất ở can đả thuộc về thực nhiệt như sỏi mật hay viêm nhiễm đường mật, đó là thực nhiệt, còn khi không có thực chứng mà người vẫn phát nhiệt thì gọi là hư nhiệt. Hư tức là không có tích tụ thực thể nhưng bên trong vẫn cảm thấy hỏa nhiệt.
 
@@ -193,6 +235,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`25:14`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1514s) Đường dung xuyên phân tích thanh hao màu xanh vị đắng, công dụng chủ yếu của nó là trừ phong nhiệt và phong khí. Hễ nói đến phong chính là đề cập tới tạng can. Các chứng phong nhiệt thông thường đều rất dễ chữa trị, không phải là chứng bệnh quá phức tạp.
 
+## Vị 275: tuyền phúc hoa
+
 [`25:33`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1533s) Tiếp theo, vị thứ 275 Tuyển Phúc Hoa. Vị Tuyển Phúc Hoa này phúc trong cổ thư viết dạng. chữ phúc trong cổ tự viết giản thể, nay ta dùng chữ phúc có bộ thảo.
 
 [`26:02`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1562s) Tuyển Phúc Hoa thường được chúng ta phối ngũ cùng vị thuốc đã học trước đó. Sắc sắc đại giả thạch, hai vị này chuyên được dùng song đôi với nhau.
@@ -200,6 +244,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:14`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1574s) Vị Tuyển Phúc Hoa này mời quý vị xem hình dáng thực tế của bông Tuyển Phúc Hoa. Hình dáng loài hoa này như thế này đây. Về công năng chủ yếu, thuốc có khả năng giáng khí, khi vị khí thượng nghịch bốc lên gây nấc cục ở hơi. Khí ở ngược lên, Tuyền Phúc Hoa giúp giáng khí trút đờm, kiện vị và hành thủy.
 
 [`26:43`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1603s) Cho nên khi cần kiện vị, trường hợp vị khí suy yếu, tôi sử dụng Tuyền Phúc Hoa rất thường xuyên để giáng nghịch hành thủy.
+
+## Tuyền phúc hoa với đại giả thạch
 
 [`26:52`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1612s) Ngoài hành thủy, thuốc còn chữa chứng trào ngược ở chua. Phải dùng từ chế trong chế ngự axit. Khi hành nghề ở nước ngoài tôi áp dụng bài này chữa trị cho vô số bệnh nhân. Bệnh nhân dư thừa axit dạ dày nặng, dùng cặp Tuyền Phúc Hoa và Đại Giả Thạch đánh vào một thang là khỏi ngay, không một ca nào không lành.
 
@@ -210,6 +256,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:35`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1655s) Nếu quý vị ra tiệm thuốc kê Kim Phế Thảo ba tiền hay Tuyền Phúc Hoa ba tiền thì bốc ra cũng cùng một loại mà thôi.
 
 [`27:42`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1662s) Có điều một số nhà thuốc chỉ biết tên Tuyền Phúc Hoa chứ không biết Kim Phế Thảo, nên ghi Kim Phế Thảo họ lại bảo không có. Tình huống đó rất hay xảy ra do người thầy trước dạy chưa đến nơi đến chốn. Sư phụ của họ chưa chỉ bảo thấu đáo.
+
+## Bản kinh tuyền phúc hoa
 
 [`27:58`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1678s) Tiếp tục bài giảng. Quý vị xem phần tính vị, vị mặn, tính ấm không độc, Tuyền Phúc Hoa dùng để trừ đờm. Chủ trị chữa chứng phế vị khí hư, chữ hư ở đây cần hiểu theo đúng nghĩa biện chứng hư thực.
 
@@ -224,6 +272,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`29:09`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1749s) Cảm giác buồn nôn dữ dội, ta gia thêm Ngô Thủ Du, Can Khương. Tuyền Phục Hoa có tác dụng giáng khí, tiêu đờm cực kỳ ưu việt.
 
 [`29:23`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1763s) Liều lượng kê đơn thông thường dùng hai tiền đến ba tiền là đủ nhiều vì thuốc thuộc loài hoa, thể chất rất nhẹ. Như tôi vừa chia sẻ, hễ gặp bệnh nhân dư thừa axit dạ dày nặng là quý vị cứ tự tin kê Tuyền Phục Hoa.
+
+## Vị 276: lê lô
 
 [`29:37`](https://www.youtube.com/watch?v=cbAwNoVlx9M&t=1777s) Trong ứng dụng lâm sàng, vị thuốc này được trọng dụng vô cùng rộng rãi. Tiếp theo là vị thứ hai trong 76 Lệ Lô. Ngày xưa vị Lệ Lô này vốn chuyên được ứng dụng làm thuốc gây nôn.
 

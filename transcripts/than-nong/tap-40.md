@@ -1,11 +1,19 @@
 # Thần Nông Bản Thảo Kinh, tập 40
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Phù bình, vương qua (thổ qua căn), địa du, hải tảo (kèm bài giảm cân và ca bệnh), trạch lan.
+
 Video: https://www.youtube.com/watch?v=bEgRNV2Iiaw
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Bạch vi (tiếp): trích huyết tả nhiệt
+
 [`00:00`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=0s) Ví dụ như trích huyết ở Bách Hội, Thập Tuyên hay châm huyệt Dũng Tuyền. Đều là các phương pháp trích huyết tả nhiệt, nhân trung cũng là vị trí trích huyết.
+
+## Vị thứ 189: phù bình (bèo cám)
 
 [`00:18`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=18s) Bạch Vĩ. Xin lỗi quý vị, Bạch Vĩ là vị số 188, tôi xin đính chính một chút. Vị này mới là vị số 189.
 
@@ -43,6 +51,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:58`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=298s) Quý vị xem chứng thủy khí sưng đỏ ngứa ngáy toàn thân có bài thuốc phối ngũ sẵn để tham khảo. Hãy tham khảo bài thuốc này.
 
+## Vị thứ 190: vương qua (thổ qua căn)
+
 [`05:11`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=311s) Tiếp theo là vị thuốc số 190. Đó chính là Vương Qua. Nếu quý vị viết trong đơn thuốc là Vương Qua tiệm thuốc thường không có bán đâu nhưng nếu viết Thổ Qua thì có. Vị này ít người dùng nên các tiệm thuốc khó mua.
 
 [`05:25`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=325s) Vị thuốc này khá hiếm. Ngày xưa gọi là Thổ Qua Căn, Trương Trọng Cảnh khi dùng đều gọi là Thổ Qua, vị Thổ Qua này.
@@ -76,6 +86,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:59`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=539s) Hay các khối u trong cơ thể đều có thể phối ngũ sử dụng về kiêng kỵ vì thổ qua căn có thể gây nôn và đi ngoài tiêu chảy nên không thể dùng quá liều. Kinh nguyệt thông lại là phải dừng ngay.
 
 [`09:12`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=552s) Liều lượng thông thường chỉ từ một đến hai tiền. Hiện nay vị này phải nhập từ Sơn Đông mới có, chứ mua ngoài thị trường rất khó tìm thổ qua căn.
+
+## Vị thứ 191: địa du
 
 [`09:37`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=577s) Mời quý vị xem vị tiếp theo. Vị số 191. Vị địa du. Thuốc địa du. Quý vị xem vị số 100 Thời điểm sử dụng quan trọng nhất của vị địa du chính là dùng để chỉ huyết cầm máu và thu liễm.
 
@@ -115,6 +127,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:26`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=866s) Khi kê đơn quý vị lưu ý quan điểm của Đường Tông Hải về đầu rễ và đuôi rễ. Nhưng đừng viết vào đơn thuốc là địa du đầu, tiệm thuốc không biết bốc đâu, cứ viết địa du là được rồi.
 
+## Vị thứ 192: hải tảo
+
 [`14:42`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=882s) Mời quý vị xem vị số 192. Từ ngàn năm trước, người Trung Hoa đã biết ứng dụng hải tảo. Vị số 192. Hải tảo.
 
 [`15:00`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=900s) Tất nhiên y học hiện đại đều biết hải tảo chứa nhiều dưỡng chất, đặc biệt dồi dào i-ốt giúp trị bệnh bướu cổ. Ngày xưa người vùng duyên hải hay ăn rong biển nên không sao, còn người dân vùng Tây Nam như Vân Nam, Quý Châu do xa biển không được ăn hải tảo nên bị bướu cổ rất nhiều hồi tôi còn nhỏ.
@@ -152,6 +166,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:06`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1146s) Họ thấy rất có lý và bắt đầu ăn hải tảo ngay, cho nên giải thích với người Mỹ ngoài kia không nên phương pháp truyền ăn hải tảo nhé.
 
 [`19:14`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1154s) Trong phòng khám của tôi luôn có ba thứ, đường mạch nha, nho khô và hải tảo. Tôi đã bật mí bí quyết cho quý vị rồi đấy. Những thứ này duy trì năng lượng cho tôi suốt cả ngày. Hôm nay dừng ở đây, hẹn gặp lại quý vị lần sau. Bài trước chúng ta đã giảng đến vị địa du số 191.
+
+## Nhắc lại địa du và hải tảo
 
 [`19:27`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1167s) Địa du chủ yếu dùng để chỉ huyết cầm máu. Thường dùng nhất trong các trường hợp chỉ xuất huyết hoặc thổ huyết. Trường hợp thổ huyết dữ dội, nguyên nhân bên trong có thể do xơ gan.
 
@@ -195,6 +211,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`25:00`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1500s) Dùng thuật ngữ Tây y thì nó giúp điều hòa nội tiết rất tốt, còn theo Đông y vì nó làm mềm khối cứng, tiêu trừ tích tụ dư thừa trong cơ thể nên người thường ăn hải tảo chắc chắn sẽ thon gọn. Tôi kể cho quý vị nghe ca bệnh thực tế dùng bài Hán Đường số 90.
 
+## Tiêu tích hoàn và ca đánh mạt chược
+
 [`25:12`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1512s) Bài Hán Đường số 90 là tiêu tích hoàn. Có bà cụ rất thích đánh mạt chược. Bà ngồi đánh liên tục 3 ngày 3 đêm không nghỉ đến mức hai mắt lồi cả ra ngoài mới sợ hãi dừng lại. Toàn thân bà bị sưng chướng tích nước nghiêm trọng do ngồi một chỗ không vận động.
 
 [`25:23`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1523s) Khi dùng bài số 90 vì biểu hiện rất giống chứng cường giáp, mắt sưng lồi ra. Sau khi uống thuốc, vóc dáng của bà trở lại thon thả như xưa, giảm liền hơn 7 kg, tương đương mười mấy pound, toàn bộ cơ thể thon gọn lại.
@@ -208,6 +226,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:39`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1599s) Mới đây báo chí đưa tin về nghiên cứu phương pháp nhịn ăn diệt tế bào ung thư ở đại lục. Họ muốn làm cho tế bào ung thư bị chết đói. Thực ra khi dùng thực dưỡng, bản thân hải tảo nuôi dưỡng tế bào khỏe mạnh, còn tế bào ung thư thì không thể hấp thụ được.
 
 [`26:57`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1617s) Nói một cách đơn giản là như vậy, ứng dụng trên lâm sàng quý vị sẽ tự mình kiểm chứng. Cho nên ai muốn giảm cân không cần ăn kiêng vất vả, chỉ cần ăn hải tảo là sẽ thon gọn vì vị mặn làm mềm khối cứng, tiêu trừ tích tụ trong cơ thể.
+
+## Vị thứ 193: trạch lan
 
 [`27:13`](https://www.youtube.com/watch?v=bEgRNV2Iiaw&t=1633s) Tiếp theo là vị số 193 Trạch Lan. Quý vị có thể ứng dụng Trạch Lan trong nhiều trường hợp, nhưng dùng nhiều nhất là trong phụ khoa. Vị Trạch Lan này.
 

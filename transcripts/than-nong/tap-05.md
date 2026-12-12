@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 5
 
+Phần 1: Nhập môn: dược tính, năm vị, bào chế
+
+Chọn khí vị theo từng thứ tà khí, tương sinh tương khắc giữa các vị và năm điều kiêng.
+
 Video: https://www.youtube.com/watch?v=XjBHfKPOdVE
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ôn bệnh trong Thương Hàn Luận
 
 [`00:00`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=0s) Nơi Trương Trọng Cảnh sinh sống là vùng giá lạnh, ông chưa từng xuống phương Nam, trong khi khí hậu phương Nam lại ấm áp, ẩm nhiệt. Cho nên phương thuốc của ông bị coi là không phù hợp. Từ đó người ta cho rằng Thương Hàn Luận không có bài thuốc trị bệnh ôn.
 
@@ -16,6 +22,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:09`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=69s) Họ không nhận ra ngay trong Thương Hàn Luận đã có sẵn phương thuốc trị ôn bệnh. Tiêu biểu là bài Cát Căn Thang, có câu Đông thương ứ hàn, xuân tất bệnh ôn. Nghĩa là mùa đông chạ nhảy vui chơi ngoài trời.
 
 [`01:26`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=86s) Mồ hôi vã ra nhưng chưa phát bệnh ngay, mãi đến mùa xuân năm sau bệnh mới phát tát. Đó chính là chứng Cát Căn Thang, bài thuốc trị ôn bệnh mà họ không hề hay biết.
+
+## Gặp phong và nhiệt
 
 [`01:39`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=99s) Khi phong tà xâm nhập nội tạng, cách dùng thuốc trừ phong của nam phái và bắc phái kinh phương chúng tôi hoàn toàn khác biệt. Khi phong tà quấy phá bên trong, họ lấy vị tân lương làm chủ đạo.
 
@@ -39,6 +47,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:52`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=232s) Đến đây quý vị đã hiểu đặc tính của vị chua chính là thu liễm. Lại nói về vị đắng có tác dụng phát tán. Bệnh uất bên trong nếu cần phát tán ra ngoài ta dùng vị đắng.
 
+## Trừ thấp
+
 [`04:06`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=246s) Nếu gặp bệnh nhân mang chứng thấp tà, độ ẩm trong cơ thể quá cao, muốn trục thấp ra ngoài thì vị đắng có khả năng làm táo tỳ thấp. Thuốc vị đắng còn mang tính ấm nóng.
 
 [`04:19`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=259s) Khi bàn về dược tính Đông y ngoài ngũ vị chua, đắng, ngọt, cay, mặn ta còn xét đến tứ khí hàn, nhiệt, ôn, lương. Các đặc tính hàn, nhiệt, ôn, lương chính là đại diện cho khí của vị thuốc.
@@ -52,6 +62,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`05:10`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=310s) Thuốc tính nhiệt mới đánh tan được hàn tà, do đó mới nói dùng vị khổ nhiệt để chữa trị, ta thêm vị chua và vị đạm. Tại sao lại cần vị chua? Vị chua giúp thu liễm, khi đưa vị chua vào nó sẽ gom thấp tà lại một chỗ. Nếu chỉ dùng đơn độc vị đắng để làm táo thấp tà sẽ phân tán.
 
 [`05:29`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=329s) Dùng thuốc tính nhiệt làm thấp tà tan ra, rồi dùng vị chua gom thấp tà từ tứ chi về lại thân mình. Rồi mới dùng vị đạm để thẩm thấp, bài tiết qua đường tiểu tiện.
+
+## Hoả khác nhiệt
 
 [`05:42`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=342s) Đây chính là phương pháp chữa thấp tà độc đáo của chúng ta. Nguyên tắc lựa chọn vị thuốc điều trị thấp tà là như vậy. Nếu bên trong hỏa tà quá thích ta dùng vị mặn tính mát. Vậy hỏa và nhiệt khác nhau thế nào?
 
@@ -83,6 +95,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:04`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=544s) Khi gặp đối thủ tình trường quý vị đừng chữa cho họ. Lát nữa tôi sẽ dạy cách đối phó tình địch. Quay lại vấn đề chính.
 
+## Táo, hàn và vị đạm
+
 [`09:17`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=557s) Đó là hỏa tà cần vị chua để thu liễm. Nếu là tào tà cơ thể khô khốc ta dùng vị đắng tính ấm để nhuận táo kết hợp vị ngọt và cay.
 
 [`09:31`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=571s) Dùng vị đắng để hạ khí trệ bài tiết độc tố ra ngoài, thuốc vị đắng giúp nhuận táo và thanh tà. Sau đó dùng vị ngọt nuôi dưỡng tân dịch ta phối thêm vị cay vì vị cay có tính phát tán.
@@ -102,6 +116,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`11:11`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=671s) Cứ để tụi trẻ thuộc lòng từ nhỏ, đừng bắt chúng đọc những thứ như luận ngữ hay Mạnh Tử. Không có giá trị thực tiễn bằng, hãy bảo chúng đọc kinh văn y học.
 
 [`11:22`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=682s) Tiếp đến là Thần Nông Bản Thảo Kinh, Thương Hàn Luận và Kim Quỹ Y Yếu. Từ tiểu học thuộc nằm lòng các bộ kinh điển này, sau này gợi ý cho chúng đọc thêm tiểu thuyết võ hiệp. Là y thuật sẽ thăng hoa tuyệt vời, tụi nhỏ sẽ trở nên rất giỏi giang.
+
+## Tương sinh và màu thuốc
 
 [`11:39`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=699s) Thế nên quý vị không thuộc được cũng đừng lo lắng. Về quy luật ngũ hành tương sinh, quý vị hãy quan sát. Nội kinh viết hư tắc bổ kỳ mẫu, thực tắc tả kỳ tử. Lại nói từ năng lạnh mẫu hư, mẫu năng lạnh tử hư.
 
@@ -124,6 +140,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`14:00`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=840s) Thuốc Đông y không bao giờ chỉ có một công dụng đơn độc, rất linh hoạt, đó mới là khoa học chân chính. Không phải ngồi phòng thí nghiệm chế thuốc mà người chế ra viên thuốc đó cả đời chưa từng bắt mạch hay chạm vào bệnh nhân.
 
 [`14:16`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=856s) Loại thuốc như thế mà đưa vào sử dụng sao? Đó là quy luật ngũ hành tương sinh dựa vào năm màu xanh, đỏ, vàng, trắng, đen làm chuẩn. Cho nên khi dùng thuốc quý vị phải cân nhắc các yếu tố này.
+
+## Tương khắc: ăn quá một vị thì hại
 
 [`14:34`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=874s) Về ngũ hành tương khắc, đây là phần cực kỳ quan trọng ứng dụng liên tục trong điều trị. Và dặn dò bệnh nhân sinh hoạt ví dụ như vị chua. Vị chua đi vào can mà can lại chủ quan hệ.
 
@@ -175,6 +193,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:55`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=1255s) Tiểu tiện bế tắc ta dùng vị mặn nhẹ vì vị mặn giúp lợi tiểu. Muối ở đây phải là muối biển tự nhiên, không phải muối tinh chế.
 
+## Năm điều kiêng
+
 [`21:07`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=1267s) Muối tinh chế gây tích nước cổ chướng, muối biển tự nhiên giúp bài tiết nước. Điều thứ 11, ngũ bệnh sở cầm năm loại bệnh có điều kiêng kỵ riêng.
 
 [`21:20`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=1280s) Vị chua vào cân, can chủ cân, Hoàng đế nội kinh và châm cứu kinh đã giảng giải. Nên người có bệnh cân cơ tuyệt đối kiêng chua, người hay co giật, co thắt gân cơ.
@@ -190,6 +210,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`22:46`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=1366s) Phải kiêng đồ cay nóng, phải chủ khí, khí gặp vị cay sẽ bị tán loạn. Làm cơ thể ngày càng suy nhược, giống như người co giật kiêng ăn chua.
 
 [`23:00`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=1380s) Vị mặn đi vào huyết, người có bệnh về huyết phải hạn chế ăn mặn. Vị huyết gặp vị mặn sẽ bị ngưng trệ gây khát nước. Chi tiết nhỏ này trong y văn chứa đựng nhiều hàm ý sâu sắc.
+
+## Thầy bàn về thuốc chống đông và đường
 
 [`23:16`](https://www.youtube.com/watch?v=XjBHfKPOdVE&t=1396s) Quý vị hãy suy ngẫm ở Mỹ. Bác sĩ tim mạch khuyên uống aspirin để phòng đột quỵ nhưng bác sĩ thần kinh bảo không được uống. Vì aspirin dễ gây xuất huyết não uống phòng tim.
 

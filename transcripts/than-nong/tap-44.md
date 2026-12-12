@@ -1,11 +1,19 @@
 # Thần Nông Bản Thảo Kinh, tập 44
 
+Phần 8: Trung kinh: chi tử, hậu phác, sừng và côn trùng
+
+Vệ mộc (tiếp); hợp hoan bì, lộc nhung, ngưu giác, linh dương giác, tê giác, thích vị bì, lộ phong phòng; lời thầy về vắc xin và dinh dưỡng tinh chế.
+
 Video: https://www.youtube.com/watch?v=bYR5R20SnEo
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
 
+## Vệ mộc (tiếp)
+
 [`00:00`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=0s) Nếu phụ nữ bị đau kinh do hàn chứng chứ không phải nhiệt chứng thì khi nhiệt đau ta mới dùng Vệ Mão. Tuy nhiên đa số trường hợp đều là hàn đau nên ngoài các vị hoạt huyết hóa ứ ta cần ra thêm những vị thuốc tán hàn. Như vậy hiệu quả mới tốt, chẳng hạn như ra thêm Chế Phụ Tử hoặc nếu cần thì dùng Sinh Phụ Tử.
+
+## Vị thứ 221: hợp hoan bì
 
 [`00:18`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=18s) Cả hai loại đều có thể linh hoạt sử dụng. Quý vị hãy quan sát kỹ. Đây chính là vị Hợp Hoan. Hình dáng của nó như thế này, đây chính là Hợp Hoan Bì.
 
@@ -19,7 +27,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:41`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=101s) Chính vị ngọt này mang lại tác dụng tư bổ cho cơ thể. Nhìn chung vị thuốc bổ này không có nhiều kiêng kỵ. Tiếp theo đây là những vị thuốc gốc từ động vật.
 
+## Vị thứ 222: bạch mã cảnh (không còn bán)
+
 [`02:02`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=122s) Vị số 222 thì không cần bàn nữa, như Bạch Mã Cảnh ngày nay làm gì có bán. Vị này chỉ tham khảo cho biết, hiện tại rất khó tìm mua.
+
+## Vị thứ 223: lộc nhung
 
 [`02:22`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=142s) Đây là phiến Lộc Nhung, quý vị xem hình dáng Lộc Nhung như thế này. Vị số 223 này là Lộc Nhung giống như vị Lộc Giác Giao số 117 ta đã học. Đoạn này nói về Lộc Nhung, tính vị của nó cũng tương tự như vậy.
 
@@ -53,6 +65,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:44`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=404s) Vậy gặp tình trạng này thì phải xử lý thế nào? Muốn phục hồi đốc mạch, ta phải nghĩ ngay đến Bán Long, chính là Lộc Nhung hoặc Bán Long Hoàn.
 
+## Lộc thai
+
 [`06:52`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=412s) Tiếp theo là Lộc Thai, vị thuốc này ghi ở phần sau. Lộc Thai thực sự là một vị thuốc cực kỳ bồi bổ. Nó chính là bào thai hươu còn nằm trong bụng mẹ chưa sinh ra.
 
 [`07:05`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=425s) Khi mổ hươu mẹ lấy bào thai ra, đó chính là Lộc Thai. Vị thuốc này ích tinh ích tủy, bổ tử cung, giúp tăng cường sinh sản và tráng dương cực mạnh. Dược lực của nó rất mạnh mẽ, có điều việc thu hái lại thiếu tính nhân đạo.
@@ -60,6 +74,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`07:22`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=442s) Vì không nhân đạo nên bản thân tôi chưa từng kê và cũng chưa bao giờ dùng qua. Nghĩ đến thôi đã không muốn nuốt rồi, làm sao mà ăn cho nổi. Giống như có người ăn trứng vịt lộn, quả trứng còn chưa nở hết, nghĩ đến là tôi đã thấy phát nôn.
 
 [`07:36`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=456s) Đâu cần phải dùng đến thổ qua căn để kích nôn làm gì. Chỉ cần nghĩ tới thôi là đã muốn nôn ra ngay rồi, thật kinh khủng.
+
+## Vị thứ 224: ngưu giác, ngưu tuỷ, ngưu hoàng
 
 [`07:47`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=467s) Tiếp theo, xin mời quý vị xem vị số 24. Đây là Ngưu Giác, tức sừng trâu. Phần này chúng ta đã đề cập trước đây. Ngưu Hoàng, Ngưu Giác cùng với Ngưu Tủy và Ngưu Đảm đều nằm ở nhóm này.
 
@@ -71,9 +87,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:42`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=522s) Nếu có người nói thưa thầy tôi ăn chay thì đành chịu thôi, quý vị có thể thay thế bằng các loại đậu. Còn với những ai không ăn chay hoặc ít ăn thịt, dùng nước hầm xương bò là tuyệt vời nhất. Nước hầm tủy bò cực kỳ bổ dưỡng.
 
+## Vị thứ 225–226: cổ dương giác, âm căn chó cái
+
 [`09:02`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=542s) Tiếp đến là vị thuốc số 225 chữ. Này đọc là Cổ, đọc là Cổ Dương Giác. Cổ Dương Giác chính là sừng của con dê đen.
 
 [`09:37`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=577s) Chữ Cổ ở đây mang nghĩa là màu đen. Tức sừng dê đen quý vị chỉ cần tham khảo cho biết là được. Vị số 226 là Âm Căn của chó cái, ai muốn dùng thì dùng chứ tôi chưa từng kê. Và cũng không bao giờ dùng vị này. Đây là ghi chép từ thời Thần Nông Bản Thảo.
+
+## Vị thứ 227: linh dương giác
 
 [`10:04`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=604s) Đến vị số 227 thì tôi ứng dụng rất nhiều, đó chính là Linh Dương Giác. Linh dương giác. Nếu vào các tiệm đông y, quý vị thường thấy sừng linh dương được trưng bày bên ngoài, hình dáng xoắn ốc phình to ở gốc rồi nhỏ dần về phía đỉnh. Hiện nay sừng linh dương phần lớn nhập từ châu Phi.
 
@@ -100,6 +120,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`13:21`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=801s) Tuy nhiên phần luận giải đằng sau của ông lại rất hay, đó là đặc tính của linh dương chuyên trị. Các chứng co rút, co giật gân cơ, sừng linh dương là nơi tụ hội tinh khí chuyên xoa dịu gân cơ.
 
 [`13:33`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=813s) Vì vậy khi gặp bệnh nhân co giật dữ dội, quý vị phải nhớ đến linh dương giác. Như tôi đã nhấn mạnh, bản thân tôi khi điều trị u não luôn ra thêm linh dương giác để ngăn ngừa chứng co giật.
+
+## Vị thứ 228: tê giác
 
 [`13:52`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=832s) Tiếp theo, xin mời quý vị xem vị số 288. Vị số 288 tê giác tức sừng tê giác. Vị thuốc này hiện nay đã bị cấm sử dụng trên toàn cầu để bảo vệ động vật hoang dã. Nhưng trong tủ thuốc ở phòng khám của tôi vẫn còn một ít tê giác, tại sao vậy?
 
@@ -133,9 +155,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:07`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1087s) Ngày trước người ta dùng Tây giác để giải độc trấn thần, một số đạo sĩ tu tiên. Thời xưa khi vẽ bùa niệm, chú còn dùng chén làm từ sừng Tây giác để đựng nước bùa.
 
+## Vị thứ 229–230: yến thử thỉ, thiên thử thỉ
+
 [`18:19`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1099s) Ứng dụng của nó thời xưa rất rộng rãi. Nhưng ngày nay chúng ta không còn dùng nữa. Tiếp theo là vị số 229 và 230 tức Yến Thử Thỉ và Thiên Thử Thỉ, phân chi miến và phân dơi.
 
 [`18:40`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1120s) Những vị này ngày nay rất ít khi dùng. Quý vị đọc tham khảo cho biết, chứ giờ ra tiệm thuốc kê hai lượng Phấn Yến cũng chẳng ai có.
+
+## Vị thứ 231: thích vị bì (da nhím)
 
 [`18:52`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1132s) Vị số 231 chính là Thích Vị Bì tức da con nhím. Thích Vị Bì chính là bộ da lông nhím, con nhím xù lông lên.
 
@@ -159,11 +185,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`21:24`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1284s) Tuyệt đối không ăn sống, ăn sống vào là đường ruột sẽ gặp chuyện ngay. Bài học hôm nay dừng ở đây, ngày mai chúng ta tiếp tục. Xin cảm ơn quý vị.
 
+## Thích vị bì phải bào chế
+
 [`21:37`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1297s) Lần trước tôi đã giới thiệu về thích vị bì, da động vật bắt buộc phải qua chế biến mới được dùng. Không được dùng sống vì sẽ nuốt phải nhiều tạp chất vi trùng vào bụng. Phải sao nung khô rồi tán bột. Thích vị bì là vị thuốc chủ lực trị trĩ và sán khí thoát vị.
 
 [`21:55`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1315s) Dược tính thấu xuyên của thích vị bì cực mạnh, nhất định phải qua bào chế. Tuyệt đối không dùng sống kẻo rước hàng đống ký sinh trùng vào người.
 
 [`22:06`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1326s) Ăn tạp chất sống vào không biết ký sinh trùng sẽ chui giúp đến đâu. Cho nên kiêng kỵ tối quan trọng là tuyệt đối không dùng sống.
+
+## Vị thứ 232: lộ phong phòng (tổ ong)
 
 [`22:22`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1342s) Càng về sau chúng ta càng đi sâu vào các thuốc cổ truyền của trường Trọng Cảnh. Vị số 232 là Lộ Phong Phòng. Lộ Phong Phòng tức là tổ của loài ong vò vẽ.
 
@@ -202,6 +232,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:53`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1613s) Hiểu rõ nguyên lý tích này rồi thì quý vị sẽ thấy nếu mỗi tháng ta đảm bảo người phụ nữ từ khi bắt đầu có kinh nguyệt tuổi 14 nay do dinh dưỡng quá thừa mứa nên 9 10 tuổi đã hành kinh. Ở Mỹ nhiều trẻ nhỏ 9 10 tuổi đã có kinh nguyệt.
 
 [`27:11`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1631s) Ăn uống quá nhiều chất tăng trưởng hoàn toàn không tốt chút nào cho tới lúc mãn kinh. Trong suốt giai đoạn đó ta luôn đảm bảo vùng ngực và tuyến vú không có bất kỳ nguồn sữa thừa nào. Ứ đọng lại thì đó chính là phương pháp phòng ngừa ung thư vú tuyệt vời nhất.
+
+## Dinh dưỡng tinh chế và dinh dưỡng tự nhiên
 
 [`27:26`](https://www.youtube.com/watch?v=bYR5R20SnEo&t=1646s) Việc điều hòa dinh dưỡng có vai trò vô cùng quan trọng. Tất cả các vị đông y dù là kinh phương hay các bài thuốc dân gian ưu điểm tuyệt vời của thảo dược tự nhiên là không chứa 100% dinh dưỡng thuần túy mà luôn cân bằng 50% dinh dưỡng và 50% công năng bài tiết.
 

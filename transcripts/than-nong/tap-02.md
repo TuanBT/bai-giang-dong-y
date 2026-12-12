@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 2
 
+Phần 1: Nhập môn: dược tính, năm vị, bào chế
+
+Kinh phương cần dược tính chính xác; ngũ vị, ngũ sắc quy vào ngũ tạng và tính thu liễm của vị chua.
+
 Video: https://www.youtube.com/watch?v=qv766UAIEvo
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Kinh phương đòi hỏi hiểu đúng từng vị
 
 [`00:00`](https://www.youtube.com/watch?v=qv766UAIEvo&t=0s) Trị chứng hạ lợi, hồi dương cứu nghịch hạ lợi. Uống thuốc vào để cứu sống người bệnh, lực thông mạch rất mạnh, ra thêm một vị thuốc để thành phương ngẫu. Nhưng nguyên tắc kỳ chi bất hứa tắc ngẫu, tức là gia giảm vị thuốc, đó chính là phép gia giảm trong Đông y.
 
@@ -47,6 +53,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:07`](https://www.youtube.com/watch?v=qv766UAIEvo&t=307s) Tức là kê ra là chuẩn xác, không cần chỉnh sửa gì nữa, đó chính là Kinh Phương. Vậy nên sau này nền tảng này phải dựa vào Thần Nông Bản Thảo Kinh hiện tại để xây dựng nên.
 
+## Ba công dụng của thuốc
+
 [`05:21`](https://www.youtube.com/watch?v=qv766UAIEvo&t=321s) Chúng ta nghiên cứu các vị thuốc trong Thần Nông Bản Thảo Kinh. Tuy chia thành thượng, trung, hạ phẩm nhưng công dụng tựu trung có ba loại.
 
 [`05:34`](https://www.youtube.com/watch?v=qv766UAIEvo&t=334s) Một là dưỡng sinh. Hai là ngăn chặn sự phát triển của bệnh tật. Ba là trừ tà trục ứ. Đông y thời xưa dùng nhiều ẩn dụ do bối cảnh lịch sử thời Hán.
@@ -64,6 +72,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`07:16`](https://www.youtube.com/watch?v=qv766UAIEvo&t=436s) Mới nghĩ ra những thiêu bánh ca hay thôi bối đồ hoặc phao tin nơi này nơi nọ xuất hiện điềm lành để mị dân.
 
 [`07:28`](https://www.youtube.com/watch?v=qv766UAIEvo&t=448s) Làm cho mọi người tin rằng đây là sứ mệnh trời ban, không còn gì tranh cãi. Thượng cổ có rất nhiều bối cảnh lịch sử như thế.
+
+## Thầy bàn về ngành dược
 
 [`07:39`](https://www.youtube.com/watch?v=qv766UAIEvo&t=459s) Những chi tiết này chúng ta không cần quá chi ly chấp nhặt. Tiếp theo, thuốc Đông y của chúng ta. Những năm gần đây bị nước ngoài lấy đi rất nhiều. Trước Thế chiến thứ hai, Đại Hoàng của Trung Quốc được xuất khẩu sang nước ngoài để họ bào chế thành viên Đại Hoàng.
 
@@ -87,6 +97,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`10:36`](https://www.youtube.com/watch?v=qv766UAIEvo&t=636s) Nếu thật sự vì lợi ích của con cháu mai sau, dù có phải hi sinh tôi cũng chấp nhận vì đó là điều tốt đẹp. Sau này có truy cứu động cơ, tôi sẽ nói là vì thế hệ tương lai. Lịch sử bị phụ thuộc này thật là đáng thương.
 
+## Không có thuốc vẫn còn cách khác
+
 [`10:55`](https://www.youtube.com/watch?v=qv766UAIEvo&t=655s) Cho nên sau khi học xong, các vị nhất định phải phát dương quang đại đồng y. Đó là điều thứ nhất. Ngoài ra, khi giảng về dược tính, bao gồm cả thực phẩm, tôi sẽ dần dần giới thiệu. Đôi khi tất cả những vật dụng xung quanh đều có thể làm không nhất thiết phải là dược liệu chuẩn quy, thuốc có thể lấy ngay tầm tay.
 
 [`11:20`](https://www.youtube.com/watch?v=qv766UAIEvo&t=680s) Giống như châm cứu vậy, các vị đã học châm cứu rồi. Nếu các vị tích lũy được nhiều kiến thức, khi không có sẵn thuốc như bài Quế Chi Thang mục đích là giải cơ phát hãn, làm sao để mồ hôi trong cơ bắp thoát ra, ta có thể dùng xoa bóp, bấm huyệt, xông hơi, bằng mọi cách đạt được mục tiêu là được nếu không có thuốc.
@@ -106,6 +118,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`13:06`](https://www.youtube.com/watch?v=qv766UAIEvo&t=786s) Định ra huyệt vị ngay lập tức. Đó là cách luyện tập cho các vị đạt đến trình độ cao nhất. Khi ở trình độ cao nhất rồi, đọc các y thư khác sẽ tự biết gạn đục khơi trong đúng như tôi vừa nói.
 
 [`13:19`](https://www.youtube.com/watch?v=qv766UAIEvo&t=799s) Phương thang này có hiệu quả hay không nhìn qua là biết ngay, không cần phải nghiên cứu rườm rà. Hỏi qua tình trạng bệnh nhân, nhìn bài thuốc là biết có linh nghiệm hay không.
+
+## Tên bệnh cổ trong Bản Kinh
 
 [`13:32`](https://www.youtube.com/watch?v=qv766UAIEvo&t=812s) Đạt tới trình độ đó đấy. Trước đây khi giới thiệu Thần Nông Bản Thảo Kinh có nhiều thuật ngữ. Ghi vị thuốc này chữa được bệnh này triệu chứng nọ.
 
@@ -131,6 +145,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:23`](https://www.youtube.com/watch?v=qv766UAIEvo&t=983s) Mỗi người buộc phải nắm được một khái niệm cơ bản. Khái niệm này không khó cũng không phức tạp, rất đơn giản. Khái niệm cơ bản này không chỉ dùng để đánh giá dược tính, phân biệt thuốc thật thuốc giả, mà còn áp dụng được cho cả ăn uống hàng ngày.
 
+## Ngũ vị quy vào ngũ tạng
+
 [`16:48`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1008s) Về tổng yếu dược tính, các vị xem cuốn Bản Thảo Bị Yếu của Uông Ngang. Nhà Thanh có đề cập, đây là nguyên tắc chung thần nông bản thảo và bản thảo bị yếu đều áp dụng. Đây là quy tắc cơ bản chọn dùng thuốc của đông y.
 
 [`17:06`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1026s) Điều chúng ta quen thuộc nhất là ngũ tạng can, tâm, tỳ, phế, thận. Can thuộc vị chua, tâm thuộc vị đắng, tỳ thuộc vị ngọt, thận thuộc vị mặn. Vị chua vào can, vị đắng vào tâm, vị ngọt vào tỳ, vị cay vào phế, vị mặn vào thận. Trước đây khi giảng Hoàng Đế Nội Kinh ta đã nói rồi.
@@ -146,6 +162,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:01`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1141s) Cho nên Đông y rất đúng đắn, tất cả những gì có vị chua tự nhiên đều vào can. Nhưng lưu ý, điều ta đang nói là vị chua tự nhiên từ hàng ngàn năm qua chứ vị chua nhân tạo ngày nay. Không được tính vào, các vị hiểu ý tôi chứ? Giấm nhân tạo, vị chua tổng hợp.
 
 [`19:20`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1160s) Không được tính vào vì thời xưa không có, mọi thứ có vị chua tự nhiên đều vào can. Còn nếu thực phẩm ôi thiu phát chua, đó là chua do biến chất, chua ôi thiu thì tuyệt đối không được dùng.
+
+## Thuốc có độc
 
 [`19:35`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1175s) Thời xưa Đông y làm sao biết thứ gì ăn được, thứ gì có độc hay không? Rất đơn giản. Người xưa rất thông minh, đem tất cả rau củ quả mua ngoài chợ thả vào trong nước, thứ nào nổi trên mặt nước là không có độc.
 
@@ -168,6 +186,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`22:22`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1342s) Cam thảo vị ngọt làm hoãn, muốn vào tạng phải có vị đắng, nước này đem cam thảo sao với mật mỡ sao sém nướng qua nhiệt độ sẽ vào vị đắng. Đồ ngọt đem nướng cháy sẽ vào vị đắng.
 
 [`22:34`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1354s) Sẽ lập tức đi vào tầm, thế nên quan trọng là cách các vị chế biến chỉ với một vị thuốc. Cùng một vị thuốc tùy cách ứng dụng linh hoạt mà thôi.
+
+## Ngũ sắc quy vào ngũ tạng
 
 [`22:46`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1366s) Còn định nghĩa về ngũ sắc thì sao? Ra chợ nhìn lướt qua hàng rau, tên gọi các loại rau. Có tới hàng chục loại.
 
@@ -198,6 +218,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:20`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1580s) Còn tây y là biến đơn giản thành phức tạp. Phức tạp hóa một hồi, thứ đơn giản nhất vẫn không ra nổi. Thế nên Tây y tuyệt đối không phải đối thủ của đông y. Tây y có điểm nào đáng học hỏi không? Tất nhiên là có.
 
 [`26:42`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1602s) Cấp cứu nguy hiểm dùng Tây y hoặc khi dự đoán bao giờ bệnh nhân tử vong thì Tây y dự đoán rất chuẩn vì họ căn cứ trên chỉ số sinh học đã chết, bảo sống được 50 ngày, sống quá 50 ngày là họ giật mình. Dự đoán cái chết rất chuẩn, đó là ngũ sắc và ngũ vị.
+
+## Vị chua thu liễm
 
 [`27:01`](https://www.youtube.com/watch?v=qv766UAIEvo&t=1621s) Tiếp theo là cách sử dụng ngũ vị, điều này cực kỳ quan trọng. Sử dụng và chọn lựa ngũ vị như thế nào? Chọn dùng làm sao? Công dụng của ngũ vị.
 

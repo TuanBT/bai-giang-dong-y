@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 56
 
+Phần 11: Phụ lục: những vị thầy bổ sung
+
+Cuối phần bản kinh; phụ lục thầy bổ sung: xà thoái, địa long, ngô công, thuỷ điệt, ban miêu, bối tử, thiền thoái, bạch ngư; đào nhân và thiếu máu do ứ.
+
 Video: https://www.youtube.com/watch?v=Li_DoObWGr0
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Cuối đồng diệp; tử bạch bì
 
 [`00:00`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=0s) Để tóc mượt và mọc tóc, ta thường không dùng tử dịch mà dùng bạch dịch. Hiệu quả còn tốt hơn tử dịch vì tử dịch khiến tóc mọc ra rất mảnh như sợi chỉ.
 
@@ -17,15 +23,21 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:24`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=84s) Tuy nhiên ta ít khi dùng tới, chủ yếu để giải nhiệt chứ phạm vi ứng dụng không rộng. Những bệnh lý về mắt ghi ở đây chúng ta thường hay dùng tần bì hơn chứ không dùng đến vị tử bạch bì này.
 
+## Những vị cuối bản kinh hầu như không dùng
+
 [`01:43`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=103s) Càng về sau, các vị thuốc liệt kê ở đây trên thực tế lâm sàng gần như không còn ai dùng nữa. Như vị thạch nam, hoàng hoàng thử lý dược thực căn.
 
 [`01:58`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=118s) Loan hoa, man tiêu hoàn không được sử dụng. Bao gồm cả đồ noãn mỹ vụ. Nhóm các vị thuốc này. Đến trang 335 đến vị mã đào. Trang 334 như hà mô thử phụ cơ giáp những vị này.
 
 [`02:23`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=143s) Thông thường chúng ta cũng không dùng tới, tuy nhiên từ trang 336 trở đi có một số vị ta vẫn ứng dụng trong thần nông bản thảo kinh.
 
+## Phụ lục: những vị thầy bổ sung từ Thương hàn tạp bệnh luận
+
 [`02:35`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=155s) Kéo dài cho đến quý vị xem. Trang 32 hãy chú ý nhìn đến trang 32. Đến trang 357 vị bồ tí là vị cuối cùng của thần nông bản thảo kinh phần sau. Do tôi bổ sung thêm vào, tức là những vị không có trong bản kinh gốc tôi đưa vào phụ lục.
 
 [`02:59`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=179s) Tôi giải thích rõ những vị có trong thương hàn tạp bệnh luận để bổ sung phía sau. Giúp quý vị nghiên cứu kinh phương một cách trọn vẹn và đầy đủ hơn.
+
+## Xà thoái (xác rắn lột)
 
 [`03:13`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=193s) Quý vị xem vị xà thoái này chính là xác da rắn lột ra. Vị xà thoái này thể chất cực kỳ nhẹ, gió thổi nhẹ là cuốn bay đi mất.
 
@@ -53,6 +65,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:23`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=383s) Nhưng quý vị vẫn có thể dùng sài thoái bằng cách phối ngũ thêm các vị sơ can như sài hồ, xuyên khung, bạch thược, uất kim vào trong bài thuốc.
 
+## Địa long (giun đất)
+
 [`06:40`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=400s) Chỗ này ở trang 337, tôi thường kê sài thoái năm phân phối hợp với tàm thoái năm phân luôn đi thành một cặp song hành. Trang 337 vị bạch cảnh khưu dẫn tức con giun đất.
 
 [`07:06`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=426s) Loại giun đất này phải chọn loại có vòng cổ màu trắng. Tên dân gian thường gọi là địa long. Địa long chính là con giun đất.
@@ -73,6 +87,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:23`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=563s) Phần lớn sẽ uống sau bữa ăn. Còn nếu muốn thuốc đi xuống dưới ruột, đại tràng, khớp gối hay bàn chân thì uống trước bữa ăn.
 
+## Ngô công (rết)
+
 [`09:32`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=572s) Hầu hết nguyên tắc là như vậy. Thuốc giải biểu phát hãn cũng uống trước bữa ăn. Chỗ này ở trang 338. Vị thuốc tiếp theo chúng ta cũng ít dùng, ngày nay hầu như không ai dùng đến nữa, đó là Ngô Công con rết.
 
 [`09:58`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=598s) Quý vị xem hình dáng con rết này to như thế này đây. Ngô Công phơi khô rồi không sao cả, chính là con rết này. Ngô công được xếp vào thần nông Bản Thảo Kinh.
@@ -84,6 +100,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`10:56`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=656s) Chứng điên giản ta có thể dùng, thậm chí dùng để trục thai chết lưu. Nó có khả năng khống chế độc rắn, độc trùng rất tốt.
 
 [`11:05`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=665s) Nhật hoa tử ghi trị chứng trưng tích khối u cứng. Liều lượng thông thường dùng một tiền đến hai tiền là đủ, không dùng nhiều.
+
+## Thuỷ điệt (đỉa) và manh trùng
 
 [`11:15`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=675s) Những vị đang nói đều là dược liệu nhóm trùng loại, độc tính rất mạnh. Trang 340 Thủy trĩ con đỉa. Vị thủy trĩ này trong kinh phương thành y trưng trọng cảnh hay phối hợp dùng chung với manh trùng, ruồi trâu.
 
@@ -103,6 +121,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:10`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=850s) Biện lục ghi trục thai chất lưu hạ thai. Trùng thực ghi trị chấn thương do té ngã, đặc biệt là chấn thương vùng tinh hoàn, hạ bộ. Quý vị xem phần chống chỉ định.
 
+## Nuốt phải đỉa: cách xưa và nay
+
 [`14:27`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=867s) Nếu chẳng may nuốt phải đỉa sống. Đỉa vô cùng nguy hiểm, đỉa có thể chui lên tạng can. Cách giải độc đỉa thế nào? Sách ghi dùng nước bùn trộn hùng hoàng.
 
 [`14:47`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=887s) Hoặc lấy thịt long nhãn. Bọc với dầu vừng cho uống. Tại sao làm vậy? Vì thời xưa đông y giải độc bằng âm dương thủy.
@@ -112,6 +132,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:13`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=913s) Dù hơi bẩn nhưng là âm dương thủy giúp giải độc, uống vào gây nôn mửa tống độc ra ngoài. Cho uống nước bùn bẩn là để kích thích niêm mạc dạ dày gây nôn giải độc.
 
 [`15:22`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=922s) Còn ngày nay, trường hợp vô tình nuốt đỉa. Tuy ít nhưng vẫn xảy ra, như trẻ em bơi ở khe suối bị đỉa chui vào người. Phương pháp xử lý đỉa chui vào người chính là như vậy.
+
+## Ban miêu (sâu độc)
 
 [`15:37`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=937s) Tiếp theo. Trang 341. Vị thuốc này gọi là ban miêu sâu độc. Ở đây tôi không có mẫu, đã bổ sung địa long còn ban miêu thì không có. Ban miêu hình dáng giống như con bọ cánh cứng, thân khá to ban miêu.
 
@@ -125,6 +147,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:18`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1038s) Hãy xem phần lưu ý cần trọng khi dùng ban miêu. Ngày nay ở hiệu thuốc Bắc vẫn có thể mua được ban miêu. Nhưng ít ai dùng. Đa số thầy thuốc Đông y không dám kê vì lực quá mạnh, bệnh nhân uống vào rất khó chịu.
 
+## Bối tử và các vị côn trùng ít dùng
+
 [`17:37`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1057s) Trang 342 vị bối tử. Bối tử là loại vỏ sò biển sinh sống ngoài bờ biển, mép vỏ có răng cưa. Loại vỏ sò này khác với nghêu sò thông thường.
 
 [`18:00`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1080s) Nó có hình dáng hai mảnh úp lại với nhau thế này. Đó là bối tử, còn mẫu lệ vỏ hào thì miệng tròn phẳng.
@@ -134,6 +158,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`18:33`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1113s) Tán kết, thanh nhiệt, tiêu sưng, lợi thủy đạo. Thông thường chúng ta dùng các vỏ giáp xác biển chủ yếu để trị u hạch bạch huyết, khối u cứng nổi ở đường bạch huyết.
 
 [`18:53`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1133s) Ngoài ra vị này còn được mài làm thuốc nhỏ mắt để xóa màng mộng, trang 343, 344, 345. Phỉ liêm, con gián lâu cô, dế nhũi, mã lục cuốn chiếu, địa đảm, thử phụ.
+
+## Thiền thoái (xác ve) và thuốc nhỏ mắt
 
 [`19:09`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1149s) Những vị thuốc chủng loại này trên lâm sàng rất ít khi dùng đến. Gần như không có thầy thuốc nào sử dụng. Tuy nhiên quý vị xem vị thiên thoái xác ve ở trang 344 thì lại dùng rất phổ biến. Thiên thoái chính là xác ve sầu mà tôi đã đề cập ở phần tản thoái.
 
@@ -147,11 +173,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`21:31`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1291s) Uống vào cũng có tác dụng tương tự. Xem tiền thoái và xà thoái ở trang 206. Ngoài trị mộng mắt còn trị chứng câm ở trẻ em, sưng đau âm nang.
 
+## Bạch ngư
+
 [`21:45`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1305s) Tiền thoái hay xà thoái đều dùng rất tốt. Hôm nay chúng ta dừng đến đây. Vị bạch ngư sương này có nhiều tranh cãi.
 
 [`22:06`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1326s) Thực chất đó là loài cá trắng sống ở hồ nước ngọt. Loài cá trắng này thịt nhiều nhớt, ăn không ngon nên ngư dân đánh bắt được thường vứt bỏ. Nó thuộc họ cá chép trắng. Quý vị biết đấy, muốn lợi thủy tiêu thũng, ta thường dùng cá chép đen nấu với xích tiểu đậu, còn cá chép trắng chính vị bạch ngư này cũng có tác dụng lợi thủy, hành khí hạ thủy.
 
 [`22:33`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1353s) Nhưng vì vị không ngon nên hay bị bỏ đi. Tuy nhiên ta biết dùng cá chép đen sẽ tốt hơn cá chép trắng nhiều.
+
+## Đào nhân
 
 [`22:46`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1366s) Trang 352. Vị đào nhân, nhân hạt đào. Đào nhân đúng như tên gọi chính là nhân nằm bên trong hạt quả đào. Đào nhân được ứng dụng cực kỳ rộng rãi trong Đông y, chuyên về hoạt huyết hóa ứ, trị chứng huyết ứ.
 
@@ -166,6 +196,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`24:53`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1493s) Đào nhân không tẩy sổ mạnh như đại hoàng nhưng có tính nhuận tràng thông tiện. Nhờ vừa hoạt huyết hóa ứ vừa nhuận tràng nên trong bệnh lý về gan như xơ gan, ung thư gan ta đều dùng đào nhân.
 
 [`25:10`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1510s) Gan vốn tàng huyết, bệnh tim hay bệnh gan ta đều ra đào nhân vào. Bản chất của xơ gan hay khối u chính là huyết ứ, điều trị phải tập trung hoạt huyết hóa ứ.
+
+## Bệnh lâu ắt có ứ; công kiên
 
 [`25:22`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1522s) Danh y Đường Dung Xuyên viết cuốn Huyết Chứng Luận đúc kết bệnh lâu ngày ắt có ứ. Khi bệnh lâu ngày đã có ứ huyết.
 
@@ -184,6 +216,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:01`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1621s) Để hoạt huyết hóa ứ, trị ho có đờm hiệu quả, danh y Lư Nguyên Tố chỉ ra. Đào nhân trị huyết kết, huyết mật, huyết táo, tức chứng táo kết do âm huyết hư trệ gây ra. Phân dò huyết ứ.
 
 [`27:19`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1639s) Lấy ra có màu đen, khi xả nước bồn cầu sẽ thấy vệt máu đỏ. Thấy rõ màu của máu. Sách Mộng Tiên ghi đào nhân diệt ký sinh trùng.
+
+## Đào nhân dưỡng da; thiếu máu do ứ huyết
 
 [`27:38`](https://www.youtube.com/watch?v=Li_DoObWGr0&t=1658s) Mỗi tối nhai một hạt đào nhân rồi thoa mật máu tay lên mặt giúp dưỡng da. Nhưng vẫn rất thích làm đẹp. Dùng đào nhân thoa mặt giúp dưỡng ẩm. Phục hồi da cháy nắng rất tốt. Danh y Đường Dung Xuyên nói, hoa đào sắc đỏ nhân đắng, hưởng thụ địa hoa khí.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 41
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt; Phần 8: Trung kinh: chi tử, hậu phác, sừng và côn trùng
+
+Trạch lan (tiếp); phòng kỷ và đơn giảm cân mẫu; khoản đông hoa, mẫu đơn bì, các vị hiếm, kinh giới, tang bạch bì, trúc diệp.
+
 Video: https://www.youtube.com/watch?v=goc3-e6Oy50
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Trạch lan (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=0s) Dân gian có câu, thức ăn ngon là đồ ăn lúc bình thường, còn thức ăn khó ăn là dùng khi bị bệnh. Đây là hải tảo, đây là trạch lan, các vị có thể truyền tay nhau xem thử.
 
@@ -18,6 +24,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:09`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=69s) Sách Đại Minh ghi vị này trị phụ nữ hư lao gầy yếu hoặc người có sắc mặt vàng võ. Sắc mặt vàng đều dùng được, thông thường người bệnh bị tích thủy hoặc mắc chứng hoàng đản.
 
 [`01:22`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=82s) Khi hoàng đản kèm tích thủy ta đều dùng được trạch lan. Từ Linh Thai cũng nói vị này trị phù thũng. Rất nhiều danh y khẳng định trạch lan tiêu nước rất tốt khi gặp chứng phù thũng.
+
+## Vị thứ 194: phòng kỷ
 
 [`01:34`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=94s) Trạch lan chính là một vị thuốc lợi niệu rất hiệu quả. Vị thuốc phòng kỷ. Vị số 194 là phòng kỷ. Vị kỷ trong kinh phương của chúng ta. Thị trường có Hán phòng kỷ, Mộc phòng kỷ và Quảng phòng kỷ, chúng ta sử dụng Mộc phòng kỷ.
 
@@ -51,6 +59,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:52`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=352s) Dùng tả một phát là giảm cân ngay, người béo phì do tam tiêu tích mỡ thừa tôi dùng Phòng Kỷ để thanh lọc mỡ thừa ra ngoài.
 
+## Đơn thuốc giảm cân mẫu
+
 [`06:03`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=363s) Bây giờ tôi thử kê một đơn thuốc mẫu nhé. Giả sử có bệnh nhân đến nói thưa thầy tôi béo quá, ăn rất khỏe, mỗi bữa ăn mấy bát cơm mà vừa ăn xong đã đói ngay.
 
 [`06:21`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=381s) Cho uống bài thuốc này vào là không thèm ăn nữa, cũng chẳng thấy đói. Trước thấy cơm là ăn mấy bát liền, uống xong là hết thèm, rất dễ giảm cân.
@@ -79,6 +89,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`09:15`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=555s) Đây là ví dụ tôi kê thử cho quý vị xem. Cho nên Phục Tỳ là vị thuốc lợi thủy quan trọng mà chúng ta hay sử dụng trên lâm sàng.
 
+## Vị thứ 195: khoản đông hoa
+
 [`09:36`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=576s) Cả nam lẫn nữ đều dùng được, phụ nữ bị tích thủy ta có thể dùng Trạch Lan. Vị số 195 Khoản Đông Hoa viết Khoản Đông Hoa hay Đông Hoa tiệm thuốc đều hiểu.
 
 [`09:57`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=597s) Đông Hoa thể trọng rất nhẹ, quý vị xem. Vị này dùng chỉ Khai Hóa Đàm rất quan trọng. Khi Khi chỉ dùng hai chỉ vì thể trọng nhẹ.
@@ -98,6 +110,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:28`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=748s) Tử thạch giáng phế khí nên khi suyễn ho, đoản khí hoặc bệnh thận đều dùng tử thạch được. Về thảo mộc thì đông hoa rất hiệu nghiệm khi kê đơn trường trọng cảnh.
 
 [`12:44`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=764s) Hãy kết hợp đông hoa với tử uyển. Vị đông hoa xuất hiện rất nhiều trong kinh phương. Vị này giúp giáng phế khí, vừa chỉ khái vừa định suyễn.
+
+## Vị thứ 196: mẫu đơn bì
 
 [`13:01`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=781s) Khoản đông hoa cực kỳ tốt. Vị 195 Vị số 196 là mẫu đơn bì. Các loại hoa thể trọng nhẹ dùng một, hai chỉ, bệnh nặng dùng ba chỉ, thường hai chỉ là đủ, mẫu đơn bì viết đơn bì cũng được.
 
@@ -139,9 +153,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:01`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1141s) Vì vị cay có tính phát tán. Ăn nhiều tỏi, ớt thì máu sẽ tiếp tục chảy. Đó là Mẫu đơn bì, một vị thuốc rất thông dụng.
 
+## Vị thứ 197–200: hiếm dùng
+
 [`19:21`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1161s) Tôi dùng vị này rất thường xuyên trên lâm sàng. Các vị số 197, 198, 199, 2. Những vị này hiện nay rất ít dùng và hiếm thấy.
 
 [`19:51`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1191s) Như vị Kê túc thảo mọc núi cao rất khó tìm, Bản thảo kinh có ghi chép. Nhưng ở tiệm thuốc không có, ta vẫn giữ trong để tham khảo.
+
+## Vị thứ 201: thử dương tuyền
 
 [`20:11`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1211s) Vị số 201 là Thử dương tuyền, còn gọi là Dương tuyền. Vị này tương đối phổ biến trị ghẻ lở, bệnh ngoài da. Cháy rận, dương tuyền.
 
@@ -149,11 +167,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:51`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1251s) Vị này đa phần dùng ngoài da. Hiếm khi uống, chủ yếu là ngoại dụng. Quý vị có thể tham khảo thêm các sách dược liệu có hình màu.
 
+## Vị thứ 202: tức sàng
+
 [`21:07`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1267s) Xem hình ảnh màu rất chuẩn xác. Giúp quý vị dễ nhận biết hơn. Vị số 202 Tức Sàng, tên xưa là Tức Sàng. Nay gọi là Hương Tô.
 
 [`21:31`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1291s) Vị này trị đau lưng, đau vai rất tốt, nhất là cúi ngửa khó khăn. Dùng thuốc thang thì dùng Hương Tô. Vị mặn tính hàn, đối với chứng nhiệt cấp tính.
 
 [`21:49`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1309s) Hiệu quả rất tốt, Tức Sàng giúp tán ứ huyết, hoạt huyết. Giảm đau chấn thống. Trị mụn nhọt độc, chấn thương đánh đập. Bầm tím nhọt độc đều dùng được.
+
+## Vị thứ 203: giả tô (kinh giới)
 
 [`22:16`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1336s) Vị số 203. Bản thảo kinh gọi Giả Tô Mộc. Ngày nay gọi là Kinh giới. Kinh giới. Vị này vị cay tính ấm thuộc nhóm tân ấm phát biểu là vị thuốc giải cảm phát hãn.
 
@@ -167,7 +189,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:37`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1477s) Sách ghi trị phụ nữ huyết phong và các loại ghẻ lở. Lưu ý kinh giới là thuốc phát biểu nếu người bệnh bị tự hãn đạo hãn thì chớ dùng thêm thuốc phát biểu.
 
+## Vị thứ 204: liên kiều xưa (hoãn giảng)
+
 [`24:55`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1495s) Tránh làm họ ra mồ hôi quá nhiều. Tiếp theo. Vị số 204 Khương Căn Dễ Kê Liên Kiều. Dễ Liên Kiều ngày nay ít dùng, phần sau ta sẽ giảm vị Liên Kiều.
+
+## Vị thứ 205: tang bạch bì
 
 [`25:17`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1517s) Ta tạm giữ nguyên ở đây. Vị số 205 là Tang Bạch Bì. Tang Bạch Bì là vỏ rễ cây dâu. Khi kê đơn viết Tang Bạch Bì.
 
@@ -182,6 +208,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:21`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1641s) Sách Biệt Lục ghi trị bụng chướng đầy, cổ chướng tích thủy đều dùng được. Phế khí chướng đầy cũng dùng vị này. Ta xắt vỏ rễ cây dâu làm thuốc.
 
 [`27:44`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1664s) Đó là tang bạch bì. Đây là vị tang bạch bì. Lá thuốc tang bạch bì trông như thế này. Khi kê đơn dùng hai đến ba chỉ.
+
+## Vị thứ 206: trúc diệp
 
 [`28:22`](https://www.youtube.com/watch?v=goc3-e6Oy50&t=1702s) Vị số 206 là trúc diệp lá tre. Trúc diệp dùng trong kinh phương. Trúc diệp là lá tre rửa sạch phơi khô là dùng được.
 

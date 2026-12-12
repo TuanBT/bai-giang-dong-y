@@ -1,0 +1,5056 @@
+[
+ {
+  "nhom": "Vị thuốc",
+  "muc": [
+   {
+    "ten": "Đan sa (chu sa)",
+    "mau": [
+     "đan sa",
+     "chu sa"
+    ],
+    "dinh_nghia": "Vị ngọt, hơi hàn; an thần, định hồn phách. Là khoáng chứa thuỷ ngân: không đun lửa, liều cực nhỏ. {6:1374}{6:1573}{6:1664}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Vân mẫu",
+    "mau": [
+     "vân mẫu"
+    ],
+    "dinh_nghia": "Đá vị ngọt, tính bình; vào phế, bổ trung khí, sáng mắt. Phải nung đỏ rồi tán, không dùng nhiều. {7:539}{7:726}{7:767}"
+   },
+   {
+    "ten": "Ngọc (ngọc tuyền)",
+    "mau": [
+     "ngọc tuyền",
+     "phác ngọc"
+    ],
+    "dinh_nghia": "Vị ngọt, tính bình; sức nặng trấn xuống, an hồn phách, mềm gân khoẻ xương. Chỉ dùng ngọc thô đã nung tán. {7:957}{7:1001}{7:1109}"
+   },
+   {
+    "ten": "Thạch trung nhũ",
+    "mau": [
+     "thạch trung nhũ",
+     "nhũ đá"
+    ],
+    "dinh_nghia": "Nhũ đá trong hang, vị ngọt, tính bình; bổ tinh, sáng mắt, thông sữa. Phải nung, không dùng lâu. {7:1184}{7:1206}{7:1343}"
+   },
+   {
+    "ten": "Phàn thạch (phèn)",
+    "mau": [
+     "phàn thạch",
+     "minh phàn",
+     "khô phàn",
+     "phèn chua"
+    ],
+    "dinh_nghia": "Vị chua, tính hàn; thu sáp, giải độc, cầm máu, trừ thấp, hoá đờm. Phèn phi gọi là khô phàn. Người thể hàn không dùng. {7:1384}{7:1437}{7:1449}"
+   },
+   {
+    "ten": "Thạch đảm (đảm phàn)",
+    "mau": [
+     "thạch đảm",
+     "đảm phàn"
+    ],
+    "dinh_nghia": "Tinh thể xanh lam ở mỏ đồng, vị chua, tính hàn; gây nôn, bôi ngoài vết loét. Là muối đồng, uống vào rất độc. {8:1043}{8:1142}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Không thanh, tăng thanh",
+    "mau": [
+     "vị không thanh",
+     "tăng thanh"
+    ],
+    "dinh_nghia": "Đá xanh ở mỏ đồng; không thanh rỗng chứa nước, tăng thanh thì không. Xưa dùng chữa bệnh mắt, nay rất hiếm. {8:1183}{8:1247}{8:1337}"
+   },
+   {
+    "ten": "Thái ất dư lương",
+    "mau": [
+     "thái ất dư lương",
+     "dư lương thạch"
+    ],
+    "dinh_nghia": "Cùng loại với vũ dư lương, công dụng tương tự: thu sáp, củng cố hạ tiêu. Người thực nhiệt không dùng. {9:587}{9:600}"
+   },
+   {
+    "ten": "Bạch thạch anh",
+    "mau": [
+     "bạch thạch anh"
+    ],
+    "dinh_nghia": "Vị ngọt, hơi ấm, không độc; vào phế, nhuận phế khô, trị hơi thở ngắn, tiêu khát, trấn tâm, làm vững đại tràng. {9:738}{9:752}{9:1085}"
+   },
+   {
+    "ten": "Tử thạch anh",
+    "mau": [
+     "tử thạch anh"
+    ],
+    "dinh_nghia": "Thạch anh tím, vị ngọt, tính ấm; trấn an tâm thần, làm ấm tử cung, dùng khi khó có con do hư hàn. {9:1140}{9:1158}{9:1240}"
+   },
+   {
+    "ten": "Bạch thanh",
+    "mau": [
+     "bạch thanh"
+    ],
+    "dinh_nghia": "Khoáng ở mỏ đồng, vị ngọt, tính bình; sáng mắt, thông chín khiếu. Nay gần như không còn dùng. {10:216}{10:236}"
+   },
+   {
+    "ten": "Biển thanh",
+    "mau": [
+     "biển thanh"
+    ],
+    "dinh_nghia": "Khoáng cùng nhóm ở mỏ đồng, xưa chế thành thuốc chữa đau mắt, mờ mắt. {10:257}{10:281}"
+   },
+   {
+    "ten": "Cúc hoa",
+    "mau": [
+     "cúc hoa"
+    ],
+    "dinh_nghia": "Vị đắng, tính bình, không độc; thanh phong nhiệt, bình can, sáng mắt, trị đau đầu chóng mặt; lá tươi đắp mụn nhọt. {10:946}{10:1112}{10:1229}"
+   },
+   {
+    "ten": "Nhân sâm",
+    "mau": [
+     "nhân sâm",
+     "hồng sâm"
+    ],
+    "dinh_nghia": "Vị ngọt, hơi hàn; đại bổ nguyên khí, bổ ngũ tạng, an thần. Chỉ dùng cho hư chứng; ho, phế nhiệt thì kiêng. {10:1254}{10:1349}{11:55}"
+   },
+   {
+    "ten": "Thiên môn đông",
+    "mau": [
+     "thiên môn đông",
+     "thiên môn"
+    ],
+    "dinh_nghia": "Vị đắng, tính bình; thanh phế nhiệt, nhuận khô, trừ đờm, dưỡng da. Người không có nhiệt không dùng. {11:139}{11:194}{11:287}"
+   },
+   {
+    "ten": "Địa hoàng (sinh địa, thục địa)",
+    "mau": [
+     "địa hoàng",
+     "sinh địa",
+     "thục địa"
+    ],
+    "dinh_nghia": "Vị ngọt, tính hàn; tư âm, dưỡng huyết, mát máu. Thục địa là địa hoàng chưng phơi, tính ấm, bổ thận. {11:1367}{11:1424}{11:1473}"
+   },
+   {
+    "ten": "Thương truật",
+    "mau": [
+     "thương truật"
+    ],
+    "dinh_nghia": "Cùng nhóm trừ thấp với bạch truật nhưng phát tán mạnh hơn, đi lên đầu mặt; dùng cho chảy mũi, viêm xoang. {12:830}{12:846}{10:897}"
+   },
+   {
+    "ten": "Thỏ ty tử",
+    "mau": [
+     "thỏ ty tử",
+     "thỏ tinh tử"
+    ],
+    "dinh_nghia": "Hạt, vị cay; bổ thận ích tinh, mạnh gân xương, trị tiểu nhỏ giọt, đau lưng. Người cương dễ, táo bón không dùng. {12:1082}{12:1129}{12:1194}"
+   },
+   {
+    "ten": "Ngưu tất",
+    "mau": [
+     "ngưu tất"
+    ],
+    "dinh_nghia": "Vị đắng, chua, tính bình; hoạt huyết hoá ứ, trị đau lưng gối, thần kinh toạ, chấn thương. Phụ nữ có thai cấm dùng. {12:1307}{12:1351}{12:1690}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ngọc trúc",
+    "mau": [
+     "ngọc trúc"
+    ],
+    "dinh_nghia": "Vị ngọt, tính bình, không độc; trị đau nhức cơ do phong, nhuận chỗ khô, dưỡng da; có thể nấu ăn. {13:748}{13:896}{13:914}"
+   },
+   {
+    "ten": "Phòng quỳ",
+    "mau": [
+     "phòng quỳ"
+    ],
+    "dinh_nghia": "Vị thuốc trong bản kinh nay gần như không ai dùng hay nhận ra. {13:1139}{13:1160}"
+   },
+   {
+    "ten": "Sa tiền tử",
+    "mau": [
+     "sa tiền"
+    ],
+    "dinh_nghia": "Hạt cây mã đề, vị ngọt, tính hàn, không độc; lợi tiểu, thanh thấp nhiệt, sáng mắt. Người hư hàn không dùng. {14:1094}{14:1324}{14:1377}"
+   },
+   {
+    "ten": "Mộc hương",
+    "mau": [
+     "mộc hương"
+    ],
+    "dinh_nghia": "Vị cay đắng, tính ấm, thơm, không độc; hành khí mạnh, khai vị, trị đầy trệ, đau bụng, nôn do hàn. {14:1469}{14:1571}{14:1692}"
+   },
+   {
+    "ten": "Hoài sơn (sơn dược)",
+    "mau": [
+     "hoài sơn",
+     "sơn dược",
+     "thự dự"
+    ],
+    "dinh_nghia": "Củ vị ngọt, tính ôn; bổ hư gầy, kiện tỳ, ích phế, cố tinh; vừa ăn vừa làm thuốc. Củ tươi đắp mụn nhọt. {15:663}{15:768}{15:784}"
+   },
+   {
+    "ten": "Ý dĩ",
+    "mau": [
+     "ý dĩ"
+    ],
+    "dinh_nghia": "Hạt vị ngọt nhạt, hơi hàn, không độc; trừ thấp, lợi tiểu, tiêu phù, trị phong thấp, co rút do nhiệt. {15:1045}{15:1126}{15:1147}"
+   },
+   {
+    "ten": "Trạch tả",
+    "mau": [
+     "trạch tả"
+    ],
+    "dinh_nghia": "Vị ngọt hơi mặn, tính hàn; chủ lợi nước, tiêu phù, trị tiểu khó, chóng mặt do tích nước. Người âm hư dùng không lợi. {15:1489}{15:1662}{16:33}"
+   },
+   {
+    "ten": "Long đởm thảo",
+    "mau": [
+     "long đởm thảo",
+     "long đởm",
+     "long đờm"
+    ],
+    "dinh_nghia": "Rất đắng, đại hàn, không độc; tả hoả can đởm, trừ thấp nhiệt, trị mắt đỏ, viêm đường tiểu. Tỳ vị hư hàn cấm dùng. {16:1092}{16:1302}{16:1404}"
+   },
+   {
+    "ten": "Thạch hộc",
+    "mau": [
+     "thạch hộc",
+     "thạch học"
+    ],
+    "dinh_nghia": "Vị ngọt, tính bình, không độc; dưỡng âm, bổ tỳ vị, thanh hư nhiệt, hợp người suy nhược. Dùng lâu dễ lạnh bụng. {17:692}{17:802}{17:874}"
+   },
+   {
+    "ten": "Ba kích thiên",
+    "mau": [
+     "ba kích"
+    ],
+    "dinh_nghia": "Vị cay ngọt, tính ấm; bổ thận tráng dương, ích tinh, mạnh gân xương, trừ phong. Người hư hoả không dùng. {17:996}{17:1127}{17:1337}"
+   },
+   {
+    "ten": "Bạch anh",
+    "mau": [
+     "bạch anh"
+    ],
+    "dinh_nghia": "Dùng cả cây, vị ngọt, tính lạnh; trị tiêu khát, trẻ sốt nổi mẩn. Nay ít dùng. {17:1501}{17:1518}{17:1548}"
+   },
+   {
+    "ten": "Bạch hao",
+    "mau": [
+     "bạch hao",
+     "bạch hào"
+    ],
+    "dinh_nghia": "Vị ngọt, tính bình; bổ khí lực, mọc tóc, đen tóc. Ít dùng trong đơn. {17:1558}{17:1598}"
+   },
+   {
+    "ten": "Thiên ma (xích tiễn)",
+    "mau": [
+     "thiên ma",
+     "xích tiễn"
+    ],
+    "dinh_nghia": "Củ vị cay, tính ấm; trừ phong, trấn kinh, trị co giật, đau đầu, hoa mắt, chóng mặt. {17:1629}{17:1699}{17:1725}"
+   },
+   {
+    "ten": "Am lư tử",
+    "mau": [
+     "am lư"
+    ],
+    "dinh_nghia": "Vị đắng; hoạt huyết hoá ứ, trị chấn thương do té ngã, va đập; uống, bôi hoặc ngâm rượu. {18:167}{18:185}{18:204}"
+   },
+   {
+    "ten": "Tích mịch tử",
+    "mau": [
+     "tích mịch",
+     "tây mật tử"
+    ],
+    "dinh_nghia": "Vị trong bản kinh rất ít dùng; thầy chưa từng dùng, chỉ đọc để biết. {18:326}"
+   },
+   {
+    "ten": "Thi thực",
+    "mau": [
+     "thi thực"
+    ],
+    "dinh_nghia": "Hạt cỏ thi, loại cây xưa dùng làm thẻ bói; không độc, kinh ghi giúp sáng trí. {18:356}{18:459}{18:484}"
+   },
+   {
+    "ten": "Linh chi",
+    "mau": [
+     "linh chi"
+    ],
+    "dinh_nghia": "Sáu màu, không độc; bổ khí, bổ ngũ tạng, dưỡng sinh phòng bệnh. Theo thầy không đủ sức trị bệnh nặng. {18:512}{18:530}{18:601}"
+   },
+   {
+    "ten": "Quyển bách",
+    "mau": [
+     "quyển bách"
+    ],
+    "dinh_nghia": "Vị cay, tính ấm; dùng sống phá huyết thông kinh, sao chín cầm máu; làm ấm tử cung. Có thai không dùng sống. {18:641}{18:757}{18:836}"
+   },
+   {
+    "ten": "Thanh đại (lam thực)",
+    "mau": [
+     "thanh đại",
+     "lam thực",
+     "lam thất"
+    ],
+    "dinh_nghia": "Bột xanh từ lá cây lam, vị mặn, tính lạnh; giải nhiệt độc, bôi mụn nhọt. Uống rất ít, không sắc. {18:863}{18:1012}{18:1045}"
+   },
+   {
+    "ten": "Mi vu (mầm xuyên khung)",
+    "mau": [
+     "mi vu",
+     "vi mục"
+    ],
+    "dinh_nghia": "Mầm cây xuyên khung, ít dùng; xưa làm kem dưỡng da. {19:254}{19:270}"
+   },
+   {
+    "ten": "Lạc thạch đằng",
+    "mau": [
+     "lạc thạch"
+    ],
+    "dinh_nghia": "Dây leo bám đá, vị đắng, hơi hàn; trị phong nhiệt, co quắp gân khớp, mụn nhọt, sưng họng. {19:1038}{19:1096}{19:1124}"
+   },
+   {
+    "ten": "Tật lê tử",
+    "mau": [
+     "tật lê"
+    ],
+    "dinh_nghia": "Vị đắng, tính ấm; bạch tật lê là vị chính chữa mắt; còn trị phong ngứa, tắc sữa. {19:1281}{19:1347}{19:1371}"
+   },
+   {
+    "ten": "Nhục thung dung",
+    "mau": [
+     "nhục thung dung",
+     "nhục thông dung",
+     "nhục tùng dung"
+    ],
+    "dinh_nghia": "Vị ngọt, chua, mặn, tính ấm; bổ thận, ích tinh, nhuận tràng, làm mềm khối cứng. Nam nữ đều dùng. {20:567}{20:665}{20:699}"
+   },
+   {
+    "ten": "Bồ hoàng",
+    "mau": [
+     "bồ hoàng"
+    ],
+    "dinh_nghia": "Phấn hoa cỏ nến, vị ngọt, tính bình; dùng sống hoạt huyết, sao đen cầm máu; đắp ngoài vết thương. {20:1584}{20:1605}{20:1626}"
+   },
+   {
+    "ten": "Hương bồ",
+    "mau": [
+     "hương bồ"
+    ],
+    "dinh_nghia": "Giống bồ hoàng, hoạt huyết, thanh nhiệt; nay ít dùng. {20:1700}{20:1723}"
+   },
+   {
+    "ten": "Lậu lô",
+    "mau": [
+     "lậu lô"
+    ],
+    "dinh_nghia": "Vị đắng mặn, tính hàn; trị sưng nóng đỏ đau, nhọt vú, tắc sữa. Có thai và nhọt trũng lõm thì kiêng. {21:425}{21:465}{21:569}"
+   },
+   {
+    "ten": "Doanh thực (hạt tường vi)",
+    "mau": [
+     "doanh thực",
+     "tường vi"
+    ],
+    "dinh_nghia": "Hạt vị chua, tính ôn; thu liễm, tiêu mủ, khép vết loét, chủ yếu dùng ngoài. {21:637}{21:669}{21:727}"
+   },
+   {
+    "ten": "Thiên danh tinh",
+    "mau": [
+     "thiên danh tinh"
+    ],
+    "dinh_nghia": "Vị ngọt hơi đắng, không độc; hoạt huyết hoá ứ, trị khối cứng ở bụng do ứ huyết. Chỉ làm vị phụ. {21:792}{21:822}{21:915}"
+   },
+   {
+    "ten": "Thiến thảo",
+    "mau": [
+     "thiến thảo",
+     "thiên thảo"
+    ],
+    "dinh_nghia": "Vị chua mặn, tính hàn, không độc; thu liễm cầm máu mà vẫn phá ứ; hợp người ra máu kéo dài. {21:1389}{21:1436}{21:1497}"
+   },
+   {
+    "ten": "Phi liêm",
+    "mau": [
+     "phi liêm",
+     "phù liêm"
+    ],
+    "dinh_nghia": "Cỏ mọc hoang, chủ yếu bôi ngoài khi ong đốt, côn trùng cắn, bệnh ngoài da. {21:1661}{21:1678}"
+   },
+   {
+    "ten": "Ngũ vị tử",
+    "mau": [
+     "ngũ vị tử"
+    ],
+    "dinh_nghia": "Quả có đủ năm vị, nổi nhất là chua, tính ấm; liễm phế, bổ thận, trị ho lâu, hen suyễn. Ho nhiệt thì thận trọng. {21:1730}{21:1754}{22:37}"
+   },
+   {
+    "ten": "Tuyên phúc hoa (huyền hoa)",
+    "mau": [
+     "tuyên phúc",
+     "huyền hoa",
+     "toàn phúc"
+    ],
+    "dinh_nghia": "Hoa vị ngọt, tính ấm; giáng khí nghịch, trị nấc, ợ chua; hay phối đại giả thạch. {22:301}{22:347}{22:518}"
+   },
+   {
+    "ten": "Lan thảo",
+    "mau": [
+     "lan thảo"
+    ],
+    "dinh_nghia": "Lá vị cay, tính bình; lợi tiểu, tiêu viêm, giải uất, sinh tân; thầy dùng cho tiêu khát. {22:550}{22:563}{22:594}"
+   },
+   {
+    "ten": "Xà sàng tử",
+    "mau": [
+     "xà sàng"
+    ],
+    "dinh_nghia": "Vị đắng, tính bình; sao tán bột bôi ngoài để cắt ngứa vùng kín, chàm ở bẹn bìu; liệt dương. {22:761}{22:841}{22:906}"
+   },
+   {
+    "ten": "Địa phu tử",
+    "mau": [
+     "địa phu tử"
+    ],
+    "dinh_nghia": "Hạt cây chổi, vị đắng, tính hàn; trị tiểu buốt, tiểu rắt, sưng bìu. Người già tiểu đêm do hàn thì kiêng. {22:1072}{22:1103}{22:1174}"
+   },
+   {
+    "ten": "Cảnh thiên",
+    "mau": [
+     "cảnh thiên"
+    ],
+    "dinh_nghia": "Lá vị đắng ngọt; chủ yếu giã đắp ngoài khi ong đốt, bọ cạp cắn, bỏng, mụn nhọt. {22:1215}{22:1258}{22:1422}"
+   },
+   {
+    "ten": "Nhân trần",
+    "mau": [
+     "nhân trần"
+    ],
+    "dinh_nghia": "Vị đắng, tính hơi hàn; thoái hoàng đản, trừ thấp nhiệt, trị vàng da do gan mật. {22:1422}{22:1440}{22:1465}"
+   },
+   {
+    "ten": "Đỗ nhược (đỗ hành)",
+    "mau": [
+     "đỗ nhược",
+     "đỗ hành"
+    ],
+    "dinh_nghia": "Vị trong bản kinh nay ít người dùng; xưa trị nghẹn họng, sưng giáp. {22:1662}{22:1683}"
+   },
+   {
+    "ten": "Sa sâm",
+    "mau": [
+     "sa sâm"
+    ],
+    "dinh_nghia": "Củ trắng, vị ngọt hơi đắng, hơi hàn, không độc; bổ phế khí, thanh phế nhiệt. Dùng nhiều sau khi bệnh khỏi để bổ. {22:1696}{22:1722}{23:114}"
+   },
+   {
+    "ten": "Bạch thố hoắc",
+    "mau": [
+     "bạch thố hoắc",
+     "bạch thỏ hoắc"
+    ],
+    "dinh_nghia": "Vị thuốc giải độc xưa, nay đã thất truyền, không ai nhận ra. {23:140}{23:176}"
+   },
+   {
+    "ten": "Từ trường khanh",
+    "mau": [
+     "từ trường khanh"
+    ],
+    "dinh_nghia": "Tên lấy theo một danh y; xưa dùng khi nói nhảm, kinh sợ, nghi ngộ độc hoặc bệnh truyền nhiễm. {23:194}{23:219}{23:260}"
+   },
+   {
+    "ten": "Thạch long sô (long tu thảo)",
+    "mau": [
+     "thạch long",
+     "long tu thảo"
+    ],
+    "dinh_nghia": "Thanh nhiệt ở tâm, lợi tiểu, trị tiểu ra máu; thuộc nhóm hàn lương, giống hoàng bá. {23:290}{23:310}{23:322}"
+   },
+   {
+    "ten": "Hy thiêm (lộc hàm thảo)",
+    "mau": [
+     "hy thiêm",
+     "lộc hàm thảo"
+    ],
+    "dinh_nghia": "Tính hàn; trị bụng chướng, tràn dịch, phong thấp. Phụ nữ có thai hoặc muốn có thai phải kiêng. {23:340}{23:381}{23:406}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Vân thực",
+    "mau": [
+     "vân thạch",
+     "vân thực"
+    ],
+    "dinh_nghia": "Vị cay hơi đắng; theo thầy trị sốt rét, kiết lỵ, tiêu chảy, giun sán. {23:421}{23:516}{23:582}"
+   },
+   {
+    "ten": "Vương bất lưu hành",
+    "mau": [
+     "vương bất lưu hành"
+    ],
+    "dinh_nghia": "Thuốc hoạt huyết rất mạnh; trị đau do ứ, đẩy dị vật, thông sữa, thúc sinh. Có thai tuyệt đối kiêng. {23:582}{23:621}{23:664}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thanh nhương (hồ ma, hạt vừng)",
+    "mau": [
+     "hồ ma",
+     "thanh nhương",
+     "thanh lang",
+     "vừng"
+    ],
+    "dinh_nghia": "Hạt vừng, không độc; nhuận ngũ tạng, nhuận tràng, bổ tuỷ; rang ăn hằng ngày được. {23:937}{23:984}{23:1009}"
+   },
+   {
+    "ten": "Quế chi",
+    "mau": [
+     "quế chi",
+     "mẫu quế"
+    ],
+    "dinh_nghia": "Cành cây quế, vị ngọt cay, tính dương; giải cơ, thông mạch, hạ khí xông ngược. Đang chảy máu nhiều thì giảm hoặc bỏ. {23:1333}{23:1442}{24:148}"
+   },
+   {
+    "ten": "Tùng tử và các vị từ cây thông",
+    "mau": [
+     "tùng tử",
+     "tùng chi",
+     "tùng tiết",
+     "tùng hoa"
+    ],
+    "dinh_nghia": "Hạt, nhựa, hoa, mắt gỗ thông; vị đắng, tính ấm; trừ phong hàn thấp, đau khớp, sát trùng. Táo nhiệt thì kiêng. {24:1257}{24:1323}{24:1472}"
+   },
+   {
+    "ten": "Hòe thực",
+    "mau": [
+     "hòe thực",
+     "hoa hòe",
+     "hòe hoa"
+    ],
+    "dinh_nghia": "Quả cây hòe, vị đắng, tính bình; lương huyết, tiêu viêm; nấu cao bôi hoặc đặt hậu môn trị trĩ; sắc uống cho thấp nhiệt. {25:0}{25:162}{25:250}"
+   },
+   {
+    "ten": "Kỷ tử",
+    "mau": [
+     "kỷ tử",
+     "địa cốt bì"
+    ],
+    "dinh_nghia": "Quả an toàn, hãm trà; dưỡng phế, sáng mắt, bổ thận; rễ là địa cốt bì. Có thể tăng tác dụng warfarin. {25:291}{25:331}{25:504}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bách tử nhân (bách thực)",
+    "mau": [
+     "bách tử nhân",
+     "bách thực",
+     "trắc bách"
+    ],
+    "dinh_nghia": "Hạt cây bách, có dầu, nhuận tràng, dưỡng tâm, nhuận can; sao cho thơm; người tỳ hư tiêu chảy kiêng. Lá nhánh ngang là trắc bách diệp. {25:559}{25:592}{25:773}"
+   },
+   {
+    "ten": "Du bạch bì",
+    "mau": [
+     "du bì",
+     "du bạch bì"
+    ],
+    "dinh_nghia": "Vỏ trắng cây du, ngọt, bình, trơn; lợi thuỷ đạo, trị phù ngoài da; hợp phục linh. {25:1321}{25:1360}{25:1384}"
+   },
+   {
+    "ten": "Toan táo nhân",
+    "mau": [
+     "toan táo nhân"
+    ],
+    "dinh_nghia": "Hạt táo chua, vị chua thu liễm; dưỡng can, trị hư phiền mất ngủ. Có thực nhiệt thì không dùng. Liều một đến bốn tiền. {25:1459}{25:1497}{25:1545}"
+   },
+   {
+    "ten": "Cam tất",
+    "mau": [
+     "cam tất",
+     "cát tất",
+     "can tất"
+    ],
+    "dinh_nghia": "Nhựa cây sơn khô, vị cay, tính ấm; phá huyết ứ rất mạnh, nối gân xương; phải nướng qua lửa. Gây dị ứng nặng, có thai kiêng. {25:1749}{26:0}{26:64}{26:94}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ngũ gia bì",
+    "mau": [
+     "ngũ gia bì"
+    ],
+    "dinh_nghia": "Vỏ rễ, tính ấm, không độc; trừ phong thấp, khoẻ gân cốt, ngâm rượu hoặc sắc; dùng cho chứng hàn. Dễ nhầm với hương gia bì độc tim. {26:209}{26:228}{26:274}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mạn kinh thực (mạn kinh tử)",
+    "mau": [
+     "mạn kinh"
+    ],
+    "dinh_nghia": "Vị cay đắng, hơi hàn; thu phong lương huyết, đi lên đầu, trị đau đầu, sáng mắt; thay được tùng tiết. {26:302}{26:327}{26:379}"
+   },
+   {
+    "ten": "Tân di (hoa)",
+    "mau": [
+     "tân di"
+    ],
+    "dinh_nghia": "Nụ hoa cay; thông mũi khiếu, chữa viêm xoang, dị ứng phấn hoa; hay phối xương bồ. Khi sắc bọc túi vải. {26:409}{26:424}{26:490}{26:1270}"
+   },
+   {
+    "ten": "Tang ký sinh",
+    "mau": [
+     "tang ký sinh",
+     "tăng ký sinh",
+     "tam ký sinh",
+     "tầm gửi"
+    ],
+    "dinh_nghia": "Tầm gửi cây dâu; vị đắng hơi chua, bình; bổ can thận, mạnh gân xương, an thai. Sỏi mật thì không dùng. {26:789}{26:817}{26:963}{26:1291}"
+   },
+   {
+    "ten": "Đỗ trọng",
+    "mau": [
+     "đỗ trọng"
+    ],
+    "dinh_nghia": "Vỏ cây có sợi tơ trắng đàn hồi; bổ can thận, mạnh gân cốt, trị đau lưng, đau thần kinh toạ, đau lưng sau sinh. {26:1309}{26:1360}{26:1420}"
+   },
+   {
+    "ten": "Nữ trinh tử",
+    "mau": [
+     "nữ trinh"
+    ],
+    "dinh_nghia": "Quả hạt hình quả thận, bình, vào tâm; an ngũ tạng, trừ nhiệt, ích tinh; hợp người lớn tuổi. {26:1532}{26:1559}"
+   },
+   {
+    "ten": "Mộc lan bì",
+    "mau": [
+     "mộc lan"
+    ],
+    "dinh_nghia": "Vỏ cây mộc lan, đắng, hàn; mát huyết, trị mụn nhọt, làm đẹp da. Người hư hàn, tiêu chảy kiêng. {26:1578}{26:1609}{26:1629}"
+   },
+   {
+    "ten": "Nhụy hạch",
+    "mau": [
+     "nhụy hạch"
+    ],
+    "dinh_nghia": "Nhân hạt, hơi ấm; dùng sống trị ngủ nhiều, sao chín trị mất ngủ; bổ can, trị bệnh mắt. Thực nhiệt thận trọng. {26:1641}{26:1665}{26:1694}"
+   },
+   {
+    "ten": "Quất bì (trần bì)",
+    "mau": [
+     "trần bì",
+     "quất bì",
+     "quất hồng"
+    ],
+    "dinh_nghia": "Vỏ quýt, cam phơi lâu; cay ấm, thơm; hành khí hoá đờm, giáng khí, kiện tỳ; trị nấc, khó tiêu. Loại Quảng Đông, Quảng Tây tốt nhất. {26:1718}{26:1734}{26:1752}{27:0}{27:122}"
+   },
+   {
+    "ten": "Thanh bì",
+    "mau": [
+     "thanh bì"
+    ],
+    "dinh_nghia": "Vỏ quýt xanh chưa chín, vào can, sơ can giải uất mạnh, vị chua đậm; khác trần bì đi vào tỳ vị. {27:100}{27:113}"
+   },
+   {
+    "ten": "Long cốt",
+    "mau": [
+     "long cốt"
+    ],
+    "dinh_nghia": "Hoá thạch động vật cổ, ngọt, bình, không độc; tiềm trấn phù dương, cố nạp chính khí; hay đi với mẫu lệ. {27:558}{27:588}{27:634}{27:652}"
+   },
+   {
+    "ten": "Hùng chỉ (mỡ gấu)",
+    "mau": [
+     "hùng chỉ",
+     "mỡ gấu"
+    ],
+    "dinh_nghia": "Mỡ gấu, nay bị cấm; xưa trị phong tý, kinh giản. Thầy không ủng hộ săn gấu. {27:1704}{27:1724}{27:1737}"
+   },
+   {
+    "ten": "Đơn hùng kê (gà trống)",
+    "mau": [
+     "đơn hùng kê",
+     "gà trống",
+     "mỡ gà"
+    ],
+    "dinh_nghia": "Gà trống mào đỏ; thịt bổ hư, ôn trung, cầm máu; hầm với đỗ trọng cho phụ nữ sau sinh. Mỡ gà trị điếc; lòng đỏ trứng trị mụn nhọt. {28:640}{28:686}{28:718}{28:729}"
+   },
+   {
+    "ten": "Nhạn phương (mỡ chim trời)",
+    "mau": [
+     "yến phương",
+     "nhạn phương",
+     "mỡ vịt trời"
+    ],
+    "dinh_nghia": "Mỡ chim trời di cư, thầy nói là vịt trời; trị co quắp, liệt nửa người. Ít, khó mua. {28:1131}{28:1145}{28:1197}"
+   },
+   {
+    "ten": "Thạch mật (đường phèn)",
+    "mau": [
+     "thạch mật",
+     "đường phèn"
+    ],
+    "dinh_nghia": "Đường phèn kết tinh, ngọt, bổ trung ích khí, nhuận tâm phế, giải rượu; thả vào thuốc và chè. {28:1259}{28:1382}{28:1397}{28:1428}"
+   },
+   {
+    "ten": "Huyết dư thán",
+    "mau": [
+     "huyết dư",
+     "phát vi",
+     "tóc"
+    ],
+    "dinh_nghia": "Tóc người, tên văn nhã vì tóc là phần dư của huyết; chiên mỡ heo thành than, theo thầy lợi tiểu, tiêu thuỷ thũng. Không ăn tóc sống. {27:337}{27:391}{27:464}{21:1592}"
+   },
+   {
+    "ten": "Mật lạp (sáp ong)",
+    "mau": [
+     "mật lạp",
+     "phòng lạp",
+     "sáp ong"
+    ],
+    "dinh_nghia": "Sáp ong; ngọt, chỉ lỵ, an thai, bổ hư giải độc. {29:573}{29:731}{29:750}"
+   },
+   {
+    "ten": "Mẫu lệ",
+    "mau": [
+     "mẫu lệ"
+    ],
+    "dinh_nghia": "Vỏ hàu, mặn, hơi hàn; làm mềm khối cứng, trị bướu cổ, cố sáp, cầm mồ hôi, trị di tinh. {27:717}{29:795}{29:822}{29:947}"
+   },
+   {
+    "ten": "Quy giáp (mai rùa)",
+    "mau": [
+     "quy giáp",
+     "quỳ giáp",
+     "quy bản",
+     "mai rùa",
+     "yếm rùa"
+    ],
+    "dinh_nghia": "Mai, yếm rùa; mặn, bình; tư âm, tiềm dương, phá khối cứng; sao qua lửa cho đỡ tanh. Nhiều loài rùa được bảo vệ. {29:1019}{29:1035}{29:1100}{29:1119}"
+   },
+   {
+    "ten": "Tang phiêu tiêu",
+    "mau": [
+     "tang phiêu tiêu"
+    ],
+    "dinh_nghia": "Tổ trứng bọ ngựa trên cây dâu; mặn, bình; cố thận, ích tinh, trị di tinh, đái dầm, tiểu không tự chủ. {29:1213}{29:1238}{29:1270}{29:1317}"
+   },
+   {
+    "ten": "Văn cáp",
+    "mau": [
+     "văn cáp"
+    ],
+    "dinh_nghia": "Vỏ ngao nguyên vẹn; mặn, bình; hoá đờm nhuyễn kiên, nhẹ hơn hải cáp; tán thật mịn. {29:1600}{29:1620}{29:1635}"
+   },
+   {
+    "ten": "Lý ngư đảm (mật cá chép)",
+    "mau": [
+     "lý ngư đảm",
+     "mật cá chép"
+    ],
+    "dinh_nghia": "Mật cá chép, đắng; thanh can đởm hoả, minh mục; xưa nhỏ mắt. Mật cá chép uống sống gây ngộ độc. {30:445}{30:481}{30:534}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ngẫu thực kính (hạt sen)",
+    "mau": [
+     "ngẫu thực",
+     "hạt sen",
+     "liên tử",
+     "tim sen"
+    ],
+    "dinh_nghia": "Hạt sen, ngọt đạm, bình; bổ trung ích khí, thấm thấp, thanh tâm cố tinh. Nấu nhiều gây táo bón; bỏ tim sen. {30:563}{30:608}{30:626}{30:1030}"
+   },
+   {
+    "ten": "Bồ đào (nho)",
+    "mau": [
+     "bồ đào",
+     "quả nho"
+    ],
+    "dinh_nghia": "Quả nho, ăn được cả vỏ và hạt; nho đen, tím bổ thận, dưỡng huyết, lợi tiểu; ăn nhiều gây bồn chồn. {30:1434}{30:1485}{30:1514}{30:1531}"
+   },
+   {
+    "ten": "Bồng lôi (phúc bồn tử)",
+    "mau": [
+     "phúc bồn tử",
+     "bồng lôi",
+     "phong lôi",
+     "phòng lội"
+    ],
+    "dinh_nghia": "Quả chua, bình; an ngũ tạng, ích tinh khí, thu liễm tiểu tiện; dùng thay thỏ ty tử. Có nhiệt viêm nhiễm kiêng. {30:1593}{30:1613}{30:1643}{30:1712}"
+   },
+   {
+    "ten": "Kê đầu thực (khiếm thực)",
+    "mau": [
+     "kê đầu thực",
+     "khiếm thực",
+     "kê đầu mễ"
+    ],
+    "dinh_nghia": "Hạt trắng nhỏ như hạt gạo, vị ngọt nhạt; thắng thấp, kiện tỳ, ích khí; hai ba tiền an toàn; trong tứ thần thang. {30:1724}{30:1766}{31:0}{31:33}{31:52}"
+   },
+   {
+    "ten": "Hồ ma tử (hạt mè)",
+    "mau": [
+     "hạt mè",
+     "hồ ma tử"
+    ],
+    "dinh_nghia": "Hạt mè; thầy cho là bản địa, trùng vị 87 (nhập ngoại), công dụng giống nhau; nhuận tràng, bổ tuỷ. {23:984}{31:52}{31:72}{31:83}"
+   },
+   {
+    "ten": "Ma tử nhân (ma bối)",
+    "mau": [
+     "ma tử nhân",
+     "ma bối",
+     "ma phấn",
+     "hạt gai dầu",
+     "hạt đại ma"
+    ],
+    "dinh_nghia": "Hạt gai dầu, nhiều dầu; vị cay, bình, hơi ngọt; nhuận tràng, thông tiểu; hợp người già, sau sinh. Tiêu chảy thì kiêng. {31:109}{31:125}{31:156}{31:181}"
+   },
+   {
+    "ten": "Đông quỳ tử",
+    "mau": [
+     "đông quỳ",
+     "đông quy tử",
+     "cự hoạt"
+    ],
+    "dinh_nghia": "Hạt vị thanh nhiệt, nhuận trơn, hạ khí; trợ sinh, thông sữa; lá nấu canh bổ tỳ, nhuận tràng. Vị 138 trùng vị 88. {23:1088}{23:1111}{23:1131}{31:453}{31:471}"
+   },
+   {
+    "ten": "Hiền thực",
+    "mau": [
+     "hiền thực"
+    ],
+    "dinh_nghia": "Vị trong bản kinh nay ít dùng, thầy chỉ nhắc để biết. {31:668}"
+   },
+   {
+    "ten": "Qua đế (cuống dưa)",
+    "mau": [
+     "qua đế",
+     "dưa đế"
+    ],
+    "dinh_nghia": "Cuống dưa lê, dưa hấu rất đắng; vị gây nôn hàng đầu; một tiền (một thìa nhỏ gạt ngang), hai tiền rất nguy hiểm. {31:693}{31:714}{31:883}{31:897}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bạch qua tử (đông qua nhân)",
+    "mau": [
+     "bạch qua tử",
+     "đông qua nhân",
+     "hạt bí đao"
+    ],
+    "dinh_nghia": "Hạt bí đao khô; ngọt, hàn; nhuận phế, tiêu đờm, trị ho phế nhiệt, ho ra đờm mủ; hai ba tiền. {31:907}{31:922}{31:999}{31:1027}"
+   },
+   {
+    "ten": "Khổ thái",
+    "mau": [
+     "khổ thái"
+    ],
+    "dinh_nghia": "Rau đắng mọc hoang; đắng, hàn; làm vững tạng phủ, mát huyết, sáng mắt; vị cuối Thượng kinh. {31:1041}{31:1059}{31:1109}{31:1153}"
+   },
+   {
+    "ten": "Thư hoàng",
+    "mau": [
+     "thư hoàng",
+     "tử hoàng",
+     "từ hoàng"
+    ],
+    "dinh_nghia": "Cùng nguồn với hùng hoàng nhưng chỉ dùng ngoài da để sát trùng, diệt chấy, trị mụn nhọt trên đầu; không sắc, không uống. {32:1133}{32:1158}{33:74}{33:127}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thuỷ ngân",
+    "mau": [
+     "thuỷ ngân",
+     "thủy ngân"
+    ],
+    "dinh_nghia": "Kim loại lỏng cực độc, rất hàn; chủ yếu dùng ngoài; xưa uống vài phân diệt ký sinh. Thầy hầu như không dùng. {33:285}{33:294}{33:363}{33:393}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Từ thạch",
+    "mau": [
+     "từ thạch",
+     "tử thạch",
+     "nam châm"
+    ],
+    "dinh_nghia": "Đá nam châm tự nhiên, nặng, hút sắt; vào phế thận, nạp khí về thận trị hen khó hít vào; trấn kinh; hai ba tiền, đập nát bọc vải. {33:1404}{33:1419}{33:1438}{33:1579}"
+   },
+   {
+    "ten": "Ngưng thuỷ thạch",
+    "mau": [
+     "ngưng thuỷ thạch",
+     "ngưng thủy thạch"
+    ],
+    "dinh_nghia": "Muối khoáng tự nhiên, cay, hàn, mặn; chỉ khát, tiêu thuỷ thũng; thầy dùng liều hai ba thìa, rất nguy hiểm. {33:1680}{33:1698}{33:1715}{33:1796}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dương khởi thạch",
+    "mau": [
+     "dương khởi thạch"
+    ],
+    "dinh_nghia": "Khoáng vật mặn, ấm; làm mềm khối cứng, tráng dương, bổ mệnh môn; thầy dùng một đến năm chỉ. Chứng có hoả, nhiệt thì kiêng. Có thể lẫn sợi amiăng. {34:43}{34:81}{34:160}{34:260}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thiết tinh (thiết lạc)",
+    "mau": [
+     "thiết lạc",
+     "thiết tinh",
+     "sinh thiết lạc"
+    ],
+    "dinh_nghia": "Vụn sắt khi thợ rèn; Nội Kinh dùng cho bệnh tâm thần, phát cuồng; bọc vải mỏng sắc một đến ba chỉ. {34:314}{34:327}{34:338}{34:449}"
+   },
+   {
+    "ten": "Cát căn",
+    "mau": [
+     "cát căn",
+     "sắn dây",
+     "cát hoa"
+    ],
+    "dinh_nghia": "Rễ sắn dây, sinh tân dịch dâng lên, giải cơ, trị gáy cứng, thuỷ đậu, sởi, tiêu khát; cương kính dùng năm sáu chỉ trong bài nền. {34:1042}{34:1082}{34:1129}{34:1396}{34:1473}"
+   },
+   {
+    "ten": "Cát cốc và cát phấn",
+    "mau": [
+     "cát cốc",
+     "cát phấn",
+     "bột sắn dây"
+    ],
+    "dinh_nghia": "Hạt sắn dây dùng sống giải rượu, có thể gây sảy thai; cát phấn sao thì dùng khi nhịn ăn. Không thay điều trị ung thư. {34:1535}{34:1557}{34:1644}{34:1654}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Qua lâu căn (thiên hoa phấn)",
+    "mau": [
+     "qua lâu căn",
+     "thiên hoa phấn"
+    ],
+    "dinh_nghia": "Rễ cây qua lâu, ngọt hơi hàn; sinh tân dịch ngay, trị tiêu khát, nhu kính, thông sữa; bốn đến năm chỉ. Có thai kiêng. {35:190}{35:229}{35:310}{35:428}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Qua lâu thực",
+    "mau": [
+     "qua lâu thực",
+     "qua lâu nhân",
+     "qua lâu bì"
+    ],
+    "dinh_nghia": "Quả cây qua lâu, nhuận phế hạ khí, trị hung tý (ngực tức bế); hạt là qua lâu nhân, vỏ là qua lâu bì; ba chỉ. {35:243}{35:273}{35:347}{35:513}"
+   },
+   {
+    "ten": "Khổ sâm",
+    "mau": [
+     "khổ sâm"
+    ],
+    "dinh_nghia": "Rất đắng, hàn; táo thấp thanh nhiệt, trị tiểu rắt, hoàng đản, chàm ngứa; sắc rửa ngoài. Hàn chứng kiêng; có thể hại gan. {35:548}{35:582}{35:614}{35:628}{35:703}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thông thảo",
+    "mau": [
+     "thông thảo",
+     "bạch thông thảo"
+    ],
+    "dinh_nghia": "Ruột xốp nhẹ, trắng; cay, bình, ngọt nhạt; lợi thuỷ, thông sữa, cai sữa, thanh phế nhiệt; năm phân đến một tiền. {36:227}{36:270}{36:303}{36:322}"
+   },
+   {
+    "ten": "Thược dược (bạch thược, xích thược)",
+    "mau": [
+     "thược dược",
+     "bạch thược",
+     "xích thược",
+     "thực dược",
+     "mạch thực"
+    ],
+    "dinh_nghia": "Rễ hoa thược dược; chua đắng, bình; vào huyết phân, thu liễm, giảm đau bụng, trị giãn tĩnh mạch ở liều lớn; ngực đầy tức thì bỏ. {36:441}{36:467}{36:525}{36:561}{36:652}"
+   },
+   {
+    "ten": "Cù mạch",
+    "mau": [
+     "cù mạch",
+     "củ mạch"
+    ],
+    "dinh_nghia": "Rễ và hạt; đắng, hàn; lợi niệu, thông tiểu, phá huyết, trục thai; chỉ dùng nhiệt lâm thực chứng. Có thai kiêng. {36:1195}{36:1230}{36:1268}{36:1303}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Huyền sâm",
+    "mau": [
+     "huyền sâm",
+     "hắc sâm"
+    ],
+    "dinh_nghia": "Củ đen, đắng, hàn; thanh hoả thoái nhiệt, trị mụn nhọt, loa lịch, quai bị, hạch; hư hàn kiêng. {36:1467}{36:1485}{36:1542}{36:1606}"
+   },
+   {
+    "ten": "Tần giao",
+    "mau": [
+     "tần giao"
+    ],
+    "dinh_nghia": "Rễ xoắn đan chéo; đắng, bình; trị phong thấp ở cột sống, đốc mạch, liệt nửa người, nối gân đứt; rửa ngoài; hoàng đản, giải rượu. {36:1694}{36:1713}{36:1724}{37:0}{37:40}{37:53}{37:101}"
+   },
+   {
+    "ten": "Bách hợp",
+    "mau": [
+     "bách hợp",
+     "bạch hợp"
+    ],
+    "dinh_nghia": "Thực phẩm màu trắng, ngọt, bình; nhuận phế, dưỡng tâm, an thần, lợi đại tiểu tiện, tăng sữa; mười đến ba mươi gram, ăn cả bã. Hàn chứng kiêng. {37:181}{37:195}{37:265}{37:298}{37:432}"
+   },
+   {
+    "ten": "Tri mẫu",
+    "mau": [
+     "tri mẫu",
+     "chi mẫu"
+    ],
+    "dinh_nghia": "Củ đắng, hàn; tả phế hoả, thanh vị hoả, trị tiêu khát, phù thũng, ích khí; cùng thạch cao trong bạch hổ thang. Hư hàn kiêng. {37:463}{37:502}{37:518}{37:529}{37:620}"
+   },
+   {
+    "ten": "Bối mẫu",
+    "mau": [
+     "bối mẫu"
+    ],
+    "dinh_nghia": "Củ trắng, cay đắng, bình, không độc; trừ đờm chỉ khái, ho khô; rắc ngoài khép vết thương; hai ba chỉ. Không tự pha nhỏ mắt. {37:980}{37:1070}{37:1162}{37:1183}{37:1195}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dâm dương hoắc",
+    "mau": [
+     "dâm dương hoắc"
+    ],
+    "dinh_nghia": "Lá có gai răng cưa; cay, đắng, ấm; tráng dương, ích tinh, trị dương nuy, đau nhức âm hành; ngâm rượu. Kiêng khi dương cường, mộng tinh. {37:1443}{37:1454}{37:1469}{37:1498}{37:1540}{38:0}{38:118}{38:167}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Cẩu tích",
+    "mau": [
+     "cẩu tích",
+     "cầu tích",
+     "bách chi"
+    ],
+    "dinh_nghia": "Lát cắt giống sống lưng chó; đắng ngọt, ôn; bổ can thận, cường cân cốt, trị lưng gối co cứng, tê dại ở người cao tuổi. {38:716}{38:734}{38:775}{38:800}{38:851}"
+   },
+   {
+    "ten": "Bạch mao căn",
+    "mau": [
+     "bạch mao căn",
+     "mao căn",
+     "mao can"
+    ],
+    "dinh_nghia": "Rễ cỏ tranh, ngọt, hơi hàn; lợi tiểu, cầm máu, tiêu ứ huyết; hợp khi vừa phù vừa xuất huyết trong. Người vị hàn cẩn thận. {38:937}{38:956}{38:978}{38:1000}{38:1125}{38:1196}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tử uyển",
+    "mau": [
+     "tử uyển"
+    ],
+    "dinh_nghia": "Đắng, cay, ấm; ôn phế, trừ đờm, giáng thuỷ ứ trong phế; trị ho; một đến ba chỉ. Ho ra máu cần khám. {38:1230}{38:1259}{38:1278}{38:1294}{38:1345}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tử thảo (tử căn)",
+    "mau": [
+     "tử thảo",
+     "tử căn"
+    ],
+    "dinh_nghia": "Rễ tím; hàn, đắng ngọt mặn; ban chẩn, sởi, thuỷ đậu, mụn nhọt; ghi tử căn trong đơn; hư hàn kiêng; ba chỉ. {38:1345}{38:1369}{38:1402}{38:1436}{38:1451}{38:1477}"
+   },
+   {
+    "ten": "Bại tương thảo",
+    "mau": [
+     "bại tương thảo",
+     "bại tương",
+     "lộc trường"
+    ],
+    "dinh_nghia": "Mùi hôi như dưa muối hỏng; trị bệnh ruột, ruột thừa hoá mủ, viêm phúc mạc; hoá mủ thành nước, giảm đau; một đến bốn tiền. {38:1610}{38:1643}{38:1675}{38:1769}{39:0}{39:67}{39:198}{39:248}{39:416}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bạch tiên bì",
+    "mau": [
+     "bạch tiên bì",
+     "bạch tiên"
+    ],
+    "dinh_nghia": "Vỏ rễ, hàn; chuyên trị hoàng đản cấp, viêm gan bùng phát, tắc mật; ba đến năm tiền. Hư hàn kiêng; có báo cáo hại gan. {39:524}{39:552}{39:566}{39:592}{39:698}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lạc thần (đăng lung thảo)",
+    "mau": [
+     "lạc thần",
+     "năng lung thảo",
+     "đăng lung thảo",
+     "lạc thần châu"
+    ],
+    "dinh_nghia": "Thầy khảo chứng là cây trà lạc thần; quả chua ngọt, bình; hãm trà thanh nhiệt, trừ phiền táo. Chưa xác định chắc loài. {39:770}{39:788}{39:811}{39:824}{39:849}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tử sâm",
+    "mau": [
+     "tử sâm"
+    ],
+    "dinh_nghia": "Hàn; phá huyết, trị thổ huyết, chảy máu cam, huyết bế, hạ lỵ phế thống; hàn chứng kiêng. {39:921}{39:944}{39:973}{39:993}{39:1016}"
+   },
+   {
+    "ten": "Cảo bản",
+    "mau": [
+     "cảo bản",
+     "quy thanh"
+    ],
+    "dinh_nghia": "Đắng, cay; tán phong hàn, giảm đau đầu, đau răng, đau âm hộ; dùng ngoài trị tàn nhang, gàu. {39:1033}{39:1057}{39:1088}{39:1101}{39:1126}"
+   },
+   {
+    "ten": "Thạch vi",
+    "mau": [
+     "thạch vi"
+    ],
+    "dinh_nghia": "Ngọt, hàn; lợi niệu, thanh phế hoả, trị tiểu khó, đái dắt do nhiệt. {39:1137}{39:1164}{39:1187}"
+   },
+   {
+    "ten": "Tỳ giải",
+    "mau": [
+     "tỳ giải"
+    ],
+    "dinh_nghia": "Vàng pha trắng; đắng; bổ can hư, mạnh gân xương, trị đau lưng mỏi gối, mụn nhọt; phối thổ phục linh. {39:1224}{39:1266}{39:1278}{39:1291}{39:1362}"
+   },
+   {
+    "ten": "Phù bình (bèo cám)",
+    "mau": [
+     "phù bình",
+     "thuỷ bình",
+     "bèo cám"
+    ],
+    "dinh_nghia": "Bèo nổi trên nước; cay, hàn; trị phong chẩn ngứa, đan độc, thuỷ thũng, giải rượu; gội mọc tóc; phát hãn yếu hơn ma hoàng. {40:18}{40:41}{40:62}{40:145}{40:164}{40:195}{40:273}"
+   },
+   {
+    "ten": "Vương qua (thổ qua căn)",
+    "mau": [
+     "vương qua",
+     "thổ qua căn",
+     "thổ qua"
+    ],
+    "dinh_nghia": "Rễ rất đắng; chuyên trị bế kinh do ứ huyết ở phụ nữ tuổi sinh đẻ; quá liều gây nôn, tiêu chảy; một đến hai tiền. Mãn kinh, có thai kiêng. {40:311}{40:355}{40:371}{40:415}{40:552}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Địa du",
+    "mau": [
+     "địa du"
+    ],
+    "dinh_nghia": "Cay đắng, hơi hàn; chỉ huyết, thu liễm; trị đại tiện ra máu, trĩ, thổ huyết, băng lậu; dùng ngoài tán bột. Hư hàn cẩn thận. {40:577}{40:614}{40:689}{40:727}{40:780}{40:832}"
+   },
+   {
+    "ten": "Hải tảo",
+    "mau": [
+     "hải tảo",
+     "rong biển"
+    ],
+    "dinh_nghia": "Đắng, hàn, mặn; làm mềm khối cứng, trị bướu cổ, hạch cổ, nách, bẹn; chứa nhiều i-ốt; ba tiền. Hư hàn kiêng. {40:882}{40:900}{40:941}{40:960}{40:1303}{40:1320}{40:1348}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Côn bố",
+    "mau": [
+     "côn bố"
+    ],
+    "dinh_nghia": "Rong biển tương tự hải tảo, dùng thay hải tảo với liều ba tiền. {40:1399}{40:1417}"
+   },
+   {
+    "ten": "Trạch lan",
+    "mau": [
+     "trạch lan"
+    ],
+    "dinh_nghia": "Đắng ngọt, ấm (theo thầy); hoạt huyết hành huyết, trục thuỷ tiêu thũng; dùng nhiều trong phụ khoa; một đến ba chỉ, phù nặng tăng liều. Hoạt huyết kiêng có thai. {40:1633}{40:1651}{40:1685}{40:1704}{41:16}{41:33}{41:46}"
+   },
+   {
+    "ten": "Phòng kỷ",
+    "mau": [
+     "phòng kỷ",
+     "mộc phòng kỷ",
+     "hán phòng kỷ",
+     "quảng phòng kỷ"
+    ],
+    "dinh_nghia": "Cay nồng, hàn lương; lợi tiểu, hành thuỷ, tả thấp nhiệt hạ tiêu, trị phù thũng, ẩm bệnh. Một số loại chứa acid aristolochic gây suy thận. {41:94}{41:155}{41:184}{41:201}{41:320}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Khoản đông hoa",
+    "mau": [
+     "khoản đông hoa",
+     "đông hoa"
+    ],
+    "dinh_nghia": "Hoa nở mùa đông, nhẹ; cay ngọt, ấm; nhuận phế, trừ đàm, giáng phế khí, chỉ khái, định suyễn; hai chỉ. Lâu dài có thể hại gan. {41:576}{41:597}{41:619}{41:643}{41:690}{41:736}{41:764}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thử dương tuyền",
+    "mau": [
+     "thử dương tuyền",
+     "dương tuyền"
+    ],
+    "dinh_nghia": "Dùng ngoài trị ghẻ lở, sát trùng; ngày xưa phơi khô hun khói diệt chấy rận, bọ chét. {41:1211}{41:1231}{41:1251}"
+   },
+   {
+    "ten": "Tức sàng (hương tô)",
+    "mau": [
+     "tức sàng",
+     "hương tô"
+    ],
+    "dinh_nghia": "Mặn, hàn; tán ứ huyết, giảm đau chấn thương, trị đau lưng đau vai, mụn nhọt. Tên theo lời thầy. {41:1267}{41:1291}{41:1309}"
+   },
+   {
+    "ten": "Giả tô (kinh giới)",
+    "mau": [
+     "giả tô",
+     "kinh giới"
+    ],
+    "dinh_nghia": "Cay, ấm; phát biểu giải cảm, khu phong, lợi huyết; giã tươi đắp ngoài; da đang mưng mủ, người tự hãn kiêng. {41:1336}{41:1397}{41:1413}{41:1460}{41:1477}"
+   },
+   {
+    "ten": "Trúc diệp",
+    "mau": [
+     "trúc diệp"
+    ],
+    "dinh_nghia": "Lá tre sạch; cay, bình, hàn; giải nhiệt, trừ đàm, chỉ khái, tiêu khát; hai đến năm chỉ. {41:1702}{41:1728}{41:1753}{41:1772}{41:1791}{42:0}{42:32}{42:45}{42:59}{42:71}"
+   },
+   {
+    "ten": "Hậu phác",
+    "mau": [
+     "hậu phác",
+     "hậu phát"
+    ],
+    "dinh_nghia": "Vỏ cây, đắng, ôn; hạ khí, trừ thực trệ, phục hồi nhu động đại tràng; trị nghịch khí, đau bụng, trướng; có thai thận trọng. {43:0}{43:45}{43:66}{43:88}{43:118}{43:237}{43:301}"
+   },
+   {
+    "ten": "Tử vi (lăng tiêu hoa)",
+    "mau": [
+     "tử vi",
+     "lăng tiêu hoa"
+    ],
+    "dinh_nghia": "Hoa tím, chua, hơi hàn; hành huyết thông kinh, giải huyết ứ, dùng trong phụ khoa; thầy dùng cho khối ở vú. {43:942}{43:961}{43:976}{43:987}"
+   },
+   {
+    "ten": "Tùng la",
+    "mau": [
+     "tùng la"
+    ],
+    "dinh_nghia": "Gây nôn, trừ hàn, tống đờm; nay ít dùng; thầy nói có thể kích thích họng hoặc bấm nội quan. Tự gây nôn nguy hiểm. {43:1362}{43:1639}{43:1658}{43:1671}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Vệ mộc",
+    "mau": [
+     "vệ mộc",
+     "vệ mão"
+    ],
+    "dinh_nghia": "Đắng sáp, hàn; điều kinh chỉ thống, phá túc huyết; không phải vị chủ lực; chỉ dùng cho đau bụng kinh nhiệt; một hai chỉ. Có thai kiêng. {43:1386}{43:1404}{43:1737}{43:1752}{43:1801}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Chỉ thực (và chỉ xác)",
+    "mau": [
+     "chỉ thực",
+     "chỉ xác"
+    ],
+    "dinh_nghia": "Quả quýt non, đắng hàn; phá khí hành đàm, trị hung bí, trướng mãn, táo bón; chỉ xác hái muộn, nhẹ hơn. Một đến hai tiền. {42:1503}{42:1518}{42:1562}{42:1573}{42:1644}{42:1669}{42:1765}{43:13}{43:26}{43:130}"
+   },
+   {
+    "ten": "Lộc thai",
+    "mau": [
+     "lộc thai"
+    ],
+    "dinh_nghia": "Bào thai hươu; bổ tinh tuỷ, tử cung, tráng dương; thu hái không nhân đạo nên thầy chưa từng dùng. {44:412}{44:425}{44:442}"
+   },
+   {
+    "ten": "Ngưu giác và ngưu tuỷ",
+    "mau": [
+     "ngưu giác",
+     "ngưu tuỷ",
+     "tuỷ bò"
+    ],
+    "dinh_nghia": "Sừng trâu và tuỷ bò; ngưu tuỷ bổ cốt tuỷ; thầy khuyên hầm xương ống bò, người ăn chay thay bằng đậu. {44:467}{44:484}{44:499}{44:512}{44:522}"
+   },
+   {
+    "ten": "Linh dương giác",
+    "mau": [
+     "linh dương giác",
+     "linh dương"
+    ],
+    "dinh_nghia": "Sừng xoắn; mặn, hàn; chống co giật gân cơ, co quắp, thanh nhiệt minh mục. Thầy dùng cho u não, động kinh. Loài được bảo vệ; co giật là cấp cứu. {44:604}{44:630}{44:644}{44:669}{44:689}{44:717}{44:740}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tê giác",
+    "mau": [
+     "tê giác",
+     "tây giác"
+    ],
+    "dinh_nghia": "Đại hàn, thanh huyết nhiệt; bị cấm trên toàn cầu; thầy chỉ giữ mảnh sừng rụng ở sở thú, nói không cần dùng vì có thạch cao. {44:832}{44:848}{44:864}{44:916}{44:935}{44:953}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thích vị bì",
+    "mau": [
+     "thích vị bì"
+    ],
+    "dinh_nghia": "Da nhím; hoạt huyết hoá ứ, thấu xuyên; trị trĩ, rò hậu môn, sán khí; nung sao tán bột, tuyệt đối không dùng sống. {44:1132}{44:1156}{44:1174}{44:1265}{44:1297}{44:1315}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Yến thử thỉ và thiên thử thỉ",
+    "mau": [
+     "yến thử thỉ",
+     "thiên thử thỉ",
+     "phấn yến"
+    ],
+    "dinh_nghia": "Phân dơi, phân chim yến (vị 229–230); thầy nói ít dùng, đọc tham khảo. {44:1099}{44:1120}"
+   },
+   {
+    "ten": "Ngưu hoàng",
+    "mau": [
+     "ngưu hoàng"
+    ],
+    "dinh_nghia": "Sỏi mật bò bệnh, tả nhiệt định kinh; trong Ngưu hoàng thanh tâm hoàn; năm phân đến một tiền; Trọng Cảnh không dùng. {27:1471}{27:1485}{27:1632}{27:1678}{44:484}{44:499}"
+   },
+   {
+    "ten": "Lục giác giao (bạch giao)",
+    "mau": [
+     "lục giác giao",
+     "lục giác dao",
+     "bạch giao",
+     "bạch dao",
+     "lộc nhung",
+     "lộc giác",
+     "lộc giác giao"
+    ],
+    "dinh_nghia": "Keo nấu từ sừng hươu, bồi bổ mạch đốc; hợp người hư hàn, lưng gối lạnh đau. Hạ tiêu có nhiệt, thực nhiệt thì kiêng. {28:0}{28:67}{28:85}{28:210}{44:142}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Biệt giáp",
+    "mau": [
+     "biệt giáp",
+     "mai ba ba"
+    ],
+    "dinh_nghia": "Mai ba ba, mặn; nhuyễn kiên, công phá u cứng, trưng hà, ngược tích; hạ thai; hai đến bốn tiền, trọng tễ bảy tám. Có thai kiêng. {45:277}{45:314}{45:345}{45:380}{45:436}{45:551}{45:707}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Giải (cua đồng)",
+    "mau": [
+     "cua đồng",
+     "giải cua"
+    ],
+    "dinh_nghia": "Cua đồng, mặn hàn; tán huyết, giải kết, sơ can khí, trị ngộ độc, dị ứng; thầy dùng giải độc sơn. {45:717}{45:827}{45:852}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ô tặc ngư cốt (hải phiêu tiêu)",
+    "mau": [
+     "ô tặc ngư cốt",
+     "hải phiêu tiêu",
+     "mai mực"
+    ],
+    "dinh_nghia": "Mai mực xốp, mặn, hơi ấm; bổ can, thông kinh, trị kinh nguyệt không đều, hư lao mất huyết; một hai tiền. Khác tang phiêu tiêu. {45:1258}{45:1275}{45:1296}{45:1315}{45:1331}{45:1343}"
+   },
+   {
+    "ten": "Lộ phong phòng",
+    "mau": [
+     "lộ phong phòng",
+     "tổ ong",
+     "phong phòng"
+    ],
+    "dinh_nghia": "Tổ ong vò vẽ, rất nhẹ; ba đến năm phân; thông sữa, cai sữa, giải khối cứng ở vú; phải sao nung kỹ. {44:1342}{44:1368}{44:1383}{44:1407}{44:1432}{44:1748}{44:1790}{45:0}{45:23}{45:70}{45:94}{45:248}{45:260}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Oa du (sên trần)",
+    "mau": [
+     "oa du",
+     "sên trần"
+    ],
+    "dinh_nghia": "Ốc sên không vỏ; mặn, không độc; trị tặc phong, méo miệng, co quắp gân cơ; phải nướng sao ngay khi hái. Có thể mang giun phổi chuột. {46:133}{46:155}{46:169}{46:187}{46:199}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thạch long tử (thằn lằn)",
+    "mau": [
+     "thạch long tử",
+     "thằn lằn"
+    ],
+    "dinh_nghia": "Thằn lằn nhỏ sấy khô; mặn, hàn, hơi độc; trị ngũ lâm, tiểu không thông do nhiệt; hư hàn, thai phụ kiêng; một hai con sao tro. {46:281}{46:293}{46:320}{46:333}{46:406}{46:465}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phỉ liêm (gián)",
+    "mau": [
+     "phỉ liêm",
+     "phỉ liên",
+     "con gián"
+    ],
+    "dinh_nghia": "Mặn, hơi độc; trị huyết ứ tích tụ, viêm khớp, u xơ; gián mang vi khuẩn, không ăn sống. {46:780}{46:801}{46:820}{46:876}{46:887}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phục dực (phân dơi)",
+    "mau": [
+     "phục dực",
+     "phục dược",
+     "dạ minh sa",
+     "diệt minh sa"
+    ],
+    "dinh_nghia": "Phân dơi nướng qua lửa; cay, hàn; sáng mắt, trị quáng gà, mộng mắt, loa lịch; tỳ vị hư kiêng. Có thể mang nấm. {46:1110}{46:1127}{46:1155}{46:1176}{46:1191}{46:1233}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mai thực (ô mai)",
+    "mau": [
+     "ô mai",
+     "mai thực",
+     "bạch mai"
+    ],
+    "dinh_nghia": "Quả mơ hun khói rất chua; thu liễm, hạ khí, trị tiêu chảy kéo dài, kiết lỵ, giun đũa, mất ngủ; chuột rút kiêng chua. {46:1324}{46:1338}{46:1396}{46:1433}{46:1459}{46:1487}{46:1507}{46:1607}"
+   },
+   {
+    "ten": "Đại đậu hoàng quyển",
+    "mau": [
+     "đậu quyển",
+     "đại đậu hoàng quyển"
+    ],
+    "dinh_nghia": "Mầm đậu đen; ngọt, bình; tiêu tích, khai vị, hành thuỷ trừ thấp, nhuận tràng; dược lực yếu như giá đậu. {46:1654}{46:1679}{46:1695}{46:1710}"
+   },
+   {
+    "ten": "Thấu mễ",
+    "mau": [
+     "thấu mễ",
+     "hạt kê đen"
+    ],
+    "dinh_nghia": "Ngũ cốc thô màu tối, mặn, hàn; dưỡng âm, tiêu nhiệt, bổ tỳ vị; ăn thường xuyên tốt, hơn gạo tinh chế. {46:1729}{46:1765}{46:1784}"
+   },
+   {
+    "ten": "Bạch cương tàm",
+    "mau": [
+     "bạch cương tàm",
+     "bạch cương tằm",
+     "cương tàm",
+     "cương tằm"
+    ],
+    "dinh_nghia": "Tằm chết cứng, mặn cay; khu phong hoá đờm, trị đau đầu; dùng ngoài tán bột trị sẹo, tàn nhang, bạt đinh nhọt; hai ba tiền. Đinh nhọt ở mặt cần khám. {43:987}{45:1343}{45:1357}{45:1374}{45:1433}{45:1473}{45:1535}{46:61}{46:76}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thử mễ (đan thử mễ)",
+    "mau": [
+     "thử mễ",
+     "đan thử mễ"
+    ],
+    "dinh_nghia": "Hạt kê đỏ sẫm hoặc vàng, ngọt, ấm; bổ trung ích khí; một trong các thực cốc. {47:13}{47:36}"
+   },
+   {
+    "ten": "Thạch hôi (vôi sống)",
+    "mau": [
+     "thạch hôi",
+     "vôi sống"
+    ],
+    "dinh_nghia": "Nung đá vôi; cay, ấm, có độc; cầm máu ngoài, tiêu thịt hoại tử. Ăn mòn, gây bỏng; không uống. {47:285}{47:314}{47:329}{47:342}{47:381}{47:394}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dự thạch (thanh phân thạch)",
+    "mau": [
+     "dự thạch",
+     "thanh phân thạch",
+     "cố dương thạch",
+     "ngọc thạch"
+    ],
+    "dinh_nghia": "Khoáng độc cực mạnh (chứa asen); người uống chết ngay, tằm ăn không nhả tơ; cay, đại nhiệt; thầy chỉ dặn biết qua. {47:405}{47:431}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Duyên đơn (chì đỏ)",
+    "mau": [
+     "duyên đơn",
+     "chì đỏ",
+     "thanh duyên"
+    ],
+    "dinh_nghia": "Khoáng kim loại rất nặng, cay, hơi lạnh, độc; trấn tâm, trừ đờm, trị kinh giật, điên giản; một chỉ. Gây ngộ độc chì. {47:443}{47:468}{47:481}{47:492}{47:532}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phấn tích (chì phấn)",
+    "mau": [
+     "phấn tích",
+     "duyên phấn",
+     "chì phấn"
+    ],
+    "dinh_nghia": "Hợp chất chì, cay, lạnh; chỉ dùng ngoài trị khối cứng trên da; uống hại huyết. Độc, không nên dùng. {47:545}{47:559}{47:589}{47:601}{47:626}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bạch ác (đất sét trắng)",
+    "mau": [
+     "bạch ác",
+     "bạch ngạc",
+     "đất sét trắng"
+    ],
+    "dinh_nghia": "Đất trắng, đắng, ấm; táo thấp, cầm tiêu chảy kiết lỵ, đắp ngoài mụn nhọt. Có thể lẫn kim loại nặng. {47:1379}{47:1414}{47:1426}{47:1442}"
+   },
+   {
+    "ten": "Ô đầu (xuyên ô, thảo ô)",
+    "mau": [
+     "ô đầu",
+     "xuyên ô",
+     "thảo ô",
+     "ô đầu mật",
+     "xạ võng"
+    ],
+    "dinh_nghia": "Củ mẹ của phụ tử, cay, nóng, độc lớn; phù dương, trị phong thấp, khớp đau. Xuyên ô để uống, thảo ô chỉ dùng ngoài. Nguy cơ ngộ độc aconitine. {49:472}{49:574}{49:592}{49:616}{49:1028}{49:1041}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thiên hùng",
+    "mau": [
+     "thiên hùng"
+    ],
+    "dinh_nghia": "Rễ cái cùng cây với phụ tử và ô đầu, cay, ấm, độc lớn; thầy dùng tráng dương, hư lao, đau xương khớp. Chứa aconitine. {49:1218}{49:1252}{49:1293}{49:1342}{49:1437}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mật ong",
+    "mau": [
+     "mật ong"
+    ],
+    "dinh_nghia": "Ngọt, nhuận; bổ trung ích khí, dưỡng ngũ tạng, nhuận tràng; làm chất kết dính viên hoàn. Trẻ dưới 12 tháng không dùng. {29:404}{29:425}{29:446}{29:496}{49:688}{49:1469}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hoàng kỳ",
+    "mau": [
+     "hoàng kỳ",
+     "hoàng tỳ",
+     "bắc kỳ"
+    ],
+    "dinh_nghia": "Vị ngọt, hơi ấm, không độc; đại bổ khí và tỳ, cố biểu, tiêu phù, trị hoàng hãn, vết loét lâu liền. Loại đắng thì bỏ. {19:1409}{19:1512}{20:350}{49:361}"
+   },
+   {
+    "ten": "Nhục quế (khuẩn quế)",
+    "mau": [
+     "nhục quế",
+     "khuẩn quế",
+     "quế bì"
+    ],
+    "dinh_nghia": "Vị cay, tính đại nhiệt; vào thận, ôn bổ mệnh môn hoả. Thể nóng dùng sẽ táo bón. Tán bột uống sống, không sắc. {24:176}{24:247}{24:468}{48:404}{48:423}{48:455}{48:1557}{49:389}{49:406}{49:1164}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lộc nhung",
+    "mau": [
+     "lộc nhung"
+    ],
+    "dinh_nghia": "Sừng non hươu; ngọt mặn; đại bổ chân dương, sinh tinh, bổ tuỷ, bổ đốc mạch. Thầy dùng cả cho u não, ung thư; chưa có bằng chứng. {44:142}{44:161}{44:226}{44:244}{44:304}{48:991}{49:1376}{49:1684}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Uyển quỳ",
+    "mau": [
+     "uyển quỳ"
+    ],
+    "dinh_nghia": "Vị 269, cùng họ xạ can, diệp can; ít dùng, xem qua. {50:1348}{50:1377}"
+   },
+   {
+    "ten": "Sinh khương (gừng tươi)",
+    "mau": [
+     "sinh khương",
+     "gừng tươi"
+    ],
+    "dinh_nghia": "Giải độc bán hạ, kiêm trừ thuỷ; kê sinh bán hạ thì kèm lượng sinh khương gấp đôi. {50:82}{50:109}{50:129}{50:164}{50:184}{50:245}"
+   },
+   {
+    "ten": "Hải cáp",
+    "mau": [
+     "hải cáp"
+    ],
+    "dinh_nghia": "Vỏ sò biển vụn; mặn, bình, không độc; hoá đờm, làm mềm khối cứng; mạnh hơn văn cáp, thay được nhau. {29:1496}{29:1521}{29:1543}{29:1558}{50:995}{50:1022}"
+   },
+   {
+    "ten": "Phòng phong",
+    "mau": [
+     "phòng phong"
+    ],
+    "dinh_nghia": "Vị cay ngọt, tính ấm, không độc; trừ phong thấp, đau nhức khớp, đau đầu do phong; hay đi với hoàng kỳ. {20:1161}{20:1245}{20:1347}{50:1348}"
+   },
+   {
+    "ten": "Tiêu thạch (diêm tiêu)",
+    "mau": [
+     "tiêu thạch",
+     "diêm tiêu"
+    ],
+    "dinh_nghia": "Diêm tiêu, vị đắng, tính hàn; trị tích nhiệt ở tạng phủ, phá chỗ kết. Gặp lửa hay va chạm mạnh có thể nổ. {7:1579}{7:1629}{7:1673}{50:773}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Linh đương tử",
+    "mau": [
+     "linh đương tử"
+    ],
+    "dinh_nghia": "Vị 273, dùng rễ; ngày nay rất ít dùng, xem qua. Tên theo nghe, chưa rõ. {51:1273}{51:1291}"
+   },
+   {
+    "ten": "Thanh hao",
+    "mau": [
+     "thanh hao",
+     "thảo hao"
+    ],
+    "dinh_nghia": "Đắng nhẹ; thanh hư nhiệt ở can đởm, trị hoàng đản, ngứa da, ghẻ lở; hai đến ba tiền, hãm như trà. Số vị trong lời giảng nghe không rõ. {51:1336}{51:1365}{51:1378}{51:1418}{51:1502}"
+   },
+   {
+    "ten": "Tuyền phúc hoa (kim phế thảo)",
+    "mau": [
+     "tuyền phúc hoa",
+     "tuyển phúc hoa",
+     "tuyền phục hoa",
+     "kim phế thảo"
+    ],
+    "dinh_nghia": "Vị 275, hoa, mặn, ấm; giáng khí trút đờm, kiện vị, hành thuỷ, cầm nôn; hai đến ba tiền; thường đi đôi đại giả thạch. {51:1533}{51:1562}{51:1574}{51:1643}{51:1678}{51:1763}"
+   },
+   {
+    "ten": "Mang tiêu (phác tiêu)",
+    "mau": [
+     "mang tiêu",
+     "măng tiêu",
+     "phác tiêu"
+    ],
+    "dinh_nghia": "Vị mặn, tính hàn; làm mềm khối cứng, công phân táo, hay đi cùng đại hoàng. Hoà vào nước thuốc, không sắc. {8:37}{8:64}{8:297}{43:130}{43:146}{43:158}{51:0}{51:31}"
+   },
+   {
+    "ten": "Ngũ bội tử",
+    "mau": [
+     "ngũ bội tử"
+    ],
+    "dinh_nghia": "Bột rất chát, bám tốt; xưa chấm lên chỗ lở loét trong miệng. {19:598}{19:626}{19:646}{51:1463}"
+   },
+   {
+    "ten": "Chi tử (dành dành)",
+    "mau": [
+     "chi tử",
+     "chỉ tử",
+     "dành dành"
+    ],
+    "dinh_nghia": "Quả rất đắng, hàn; tả hoả, thanh hư nhiệt, trừ tâm phiền, trị hoàng đản, mắt đỏ; một đến ba tiền. Có báo cáo hại gan liều cao. {42:1211}{42:1229}{42:1246}{42:1263}{42:1351}{42:1472}{51:1418}{51:1481}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Sơn thù du",
+    "mau": [
+     "sơn thù du",
+     "sơn thủ du",
+     "sơn du"
+    ],
+    "dinh_nghia": "Quả chua, quy can; tư âm, dưỡng huyết, trợ dương, sáp tinh; trị di tinh, ù tai, tiểu không tự chủ; có trong lục vị, bát vị. {43:563}{43:591}{43:624}{43:670}{43:829}{43:859}{43:889}{45:671}{51:1445}"
+   },
+   {
+    "ten": "Tục đoạn",
+    "mau": [
+     "tục đoạn"
+    ],
+    "dinh_nghia": "Vị rất đắng, tính ấm; chủ dược thương khoa, nối gân xương, trị bong gân, mụn nhọt, khối cứng. Gãy xương hàn hay nhiệt đều dùng. {20:1736}{21:44}{21:356}{51:1692}"
+   },
+   {
+    "ten": "Ngô thù du",
+    "mau": [
+     "ngô thù du",
+     "ngô thủ du",
+     "mộc thư du",
+     "thù du"
+    ],
+    "dinh_nghia": "Hạt rất đắng, cay nồng, ôn, hơi độc; cầm nôn do hư hàn, ôn trung, trị đau đầu, nôn nước chua do can hàn; phối can khương; năm phân đến ba tiền. Âm hư kiêng. {42:135}{42:159}{42:181}{42:306}{42:438}{42:473}{42:983}{50:566}{51:1749}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ma hoàng",
+    "mau": [
+     "ma hoàng",
+     "thanh long",
+     "mã hoàng"
+    ],
+    "dinh_nghia": "Thân cây xanh, cay đắng; phát hãn, hạ sốt, định suyễn, lợi thuỷ; bỏ đốt vì đốt cầm mồ hôi; không dùng độc vị. Chứa ephedrin, hại tim mạch. {35:1254}{35:1293}{35:1355}{36:19}{36:110}{51:1224}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thạch cao",
+    "mau": [
+     "thạch cao",
+     "hàn thuỷ thạch"
+    ],
+    "dinh_nghia": "Khoáng vật trắng, cay ngọt, đại hàn; thanh nhiệt phần khí phế, vị, tam tiêu, chỉ khát, chỉ hãn; đặc trị dương minh chứng. Hàn chứng, hư chứng kiêng. {33:459}{33:537}{33:555}{33:1073}{41:394}{41:407}{41:419}{51:346}{51:456}"
+   },
+   {
+    "ten": "Đại giả thạch",
+    "mau": [
+     "đại giả thạch",
+     "huyết thạch"
+    ],
+    "dinh_nghia": "Đá đỏ, đắng ngọt, lạnh; trọng trấn giáng khí, trị nôn, ợ chua, trào ngược axit do nhiệt vị. Có thể lẫn kim loại nặng. {47:678}{47:702}{47:734}{47:793}{47:805}{47:820}{51:1562}{51:1612}{51:1630}{51:1719}"
+   },
+   {
+    "ten": "Bạch cức (vị 217, tên nghe không chắc)",
+    "mau": [
+     "bạch cức"
+    ],
+    "dinh_nghia": "Vị 217; lời giảng nghe là bạch cập, ít dùng nên lướt qua. Theo thứ tự bản kinh có thể là bạch cức, chưa chắc. {43:1208}"
+   },
+   {
+    "ten": "Lê lô",
+    "mau": [
+     "lê lô",
+     "lệ lô"
+    ],
+    "dinh_nghia": "Vị 276, cây giống cây hành; thuốc gây nôn rất mạnh để tống thực phẩm độc, sát trùng; ngửi cũng hắt hơi. Độc, hạ huyết áp, chậm tim. {51:1777}{51:1793}{52:0}{52:20}{52:32}{52:41}{52:61}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Cầu vẫn",
+    "mau": [
+     "cầu vẫn"
+    ],
+    "dinh_nghia": "Vị 277; người nay không nhận ra là vị gì, thầy hẹn xác định sau. {52:79}"
+   },
+   {
+    "ten": "Xạ can (diệp can)",
+    "mau": [
+     "xạ can",
+     "diệp can",
+     "ô phiến"
+    ],
+    "dinh_nghia": "Vị 278, đắng, bình; thanh hoả giải độc, tiêu đờm, đau họng; từ ba tiền; kiêng tỳ vị hư, không thực nhiệt. {52:92}{52:111}{52:123}{52:136}{52:153}{52:217}"
+   },
+   {
+    "ten": "Xà hàm (xà am thảo)",
+    "mau": [
+     "xà hàm",
+     "xà am thảo"
+    ],
+    "dinh_nghia": "Vị 279, ít dùng, khó mua; trị rắn cắn, thanh nhiệt giải độc. {52:234}"
+   },
+   {
+    "ten": "Thường sơn (thục tất)",
+    "mau": [
+     "thường sơn",
+     "thục tất",
+     "thục thất"
+    ],
+    "dinh_nghia": "Vị 280–281; mầm là thường sơn miêu; xưa trị sốt rét, tống đàm ứ qua nôn tả. Thầy nói chứa quinine, thực ra là febrifugine, gây nôn, độc gan. {52:264}{52:302}{52:313}{52:325}{52:356}{52:376}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bạch liễm",
+    "mau": [
+     "bạch liễm"
+    ],
+    "dinh_nghia": "Vị 283 (theo lời giảng), đắng, bình; trị sưng, mụn nhọt, trĩ rò, tiêu chảy ra máu; dùng ngoài trị nhọt lưng, lao hạch, vết chém. {52:1164}{52:1184}{52:1199}{52:1216}"
+   },
+   {
+    "ten": "Thanh tương tử (thảo quyết minh)",
+    "mau": [
+     "thanh tương tử",
+     "thanh thương tử",
+     "thảo quyết minh"
+    ],
+    "dinh_nghia": "Vị 284, đắng, hơi lạnh, hai đến ba tiền; trấn can sáng mắt, trị mắt đỏ, mộng mắt, màng mắt. Tăng nhãn áp thận trọng. Phải sắc, khó uống thẳng. {52:1242}{52:1266}{52:1319}{52:1336}{52:1346}{52:1366}"
+   },
+   {
+    "ten": "Toan khuẩn",
+    "mau": [
+     "toan khuẩn"
+    ],
+    "dinh_nghia": "Vị 285, nay không ai dùng, học cổ y chỉ cần biết từng có. {52:1382}"
+   },
+   {
+    "ten": "Bạch cập",
+    "mau": [
+     "bạch cập"
+    ],
+    "dinh_nghia": "Đắng cay, hàn; chuyên trị phế thổ huyết, ho ra máu do chấn thương, nhọt loét; ba đến năm tiền; kiêng ung nhọt đã vỡ mủ hoại tử. {52:1412}{52:1428}{52:1441}{52:1458}{52:1474}{52:1709}"
+   },
+   {
+    "ten": "Quyết minh tử",
+    "mau": [
+     "quyết minh"
+    ],
+    "dinh_nghia": "Vị ngọt đắng mặn; thanh can, sáng mắt, lợi tiểu. Sao thơm hãm uống như trà. {21:938}{21:949}{21:987}{52:1242}{52:1346}"
+   },
+   {
+    "ten": "Mẫu đơn bì",
+    "mau": [
+     "mẫu đơn bì",
+     "đơn bì"
+    ],
+    "dinh_nghia": "Vỏ rễ mẫu đơn; cay đắng, hơi hàn; hoạt huyết hoá ứ, thông kinh, sơ can; hai ba chỉ. Đang chảy máu, huyết băng kiêng. {41:781}{41:810}{41:828}{41:844}{41:861}{41:1080}{52:1564}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mạch môn đông",
+    "mau": [
+     "mạch môn đông",
+     "mạch môn"
+    ],
+    "dinh_nghia": "Củ rễ, vị ngọt, hơi hàn, không độc; nhuận phế, thanh hư hoả, sinh tân dịch, trị ho khan, khô miệng. {14:271}{14:398}{14:419}{52:1564}"
+   },
+   {
+    "ten": "Hổ chưởng (thiên nam tinh)",
+    "mau": [
+     "hổ chưởng",
+     "thiên nam tinh",
+     "nam tinh"
+    ],
+    "dinh_nghia": "Củ có độc, đắng, ấm; trục ngoan đàm, khu phong, trừ thấp; dùng nhầm thì tê môi lưỡi. Dùng ngoài sống kích ứng da. {50:908}{50:925}{50:942}{50:1088}{50:1331}{50:1348}{51:960}{51:1242}{52:1576}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Cát cánh",
+    "mau": [
+     "cát cánh"
+    ],
+    "dinh_nghia": "Vị 272, cay, ấm, độc nhỏ; tuyên phế, trừ đờm mủ, phế ung, ngực sườn đau như dao đâm; phế ung hoá mủ. Liều cao gây nôn. {51:911}{51:936}{51:1002}{51:1102}{51:1119}{51:1136}{52:1721}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Trạch tất (triết thất)",
+    "mau": [
+     "triết thất",
+     "trạch tất"
+    ],
+    "dinh_nghia": "Vị 288; thầy nói là mầm non đại kích (thực ra là cây khác cùng họ); đắng, trục thuỷ, dùng ngoài trị phù; có trong triết thất thang. Có nhựa độc. {53:477}{53:511}{53:524}{53:535}{53:551}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Vị 289 (tên nghe không chắc)",
+    "mau": [
+     "vị hương nhu"
+    ],
+    "dinh_nghia": "Lời giảng nghe là vị hương nhu; rất ít dùng, thầy lướt qua. Theo thứ tự bản kinh có thể là nhân vu, chưa chắc. {53:653}"
+   },
+   {
+    "ten": "Quán chúng",
+    "mau": [
+     "quán chúng"
+    ],
+    "dinh_nghia": "Vị 290, đắng, hơi lạnh; diệt giun đũa, sán dây, chảy máu cam; một đến ba tiền. Có độc, cẩn thận ở trẻ em. {53:671}{53:686}{53:717}{53:753}{53:779}{53:798}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nhiêu hoa (hoàng nguyên hoa)",
+    "mau": [
+     "hoàng nguyên hoa",
+     "nhiêu hoa"
+    ],
+    "dinh_nghia": "Vị 291; lời giảng gọi là đào hoa, khó mua; trục thuỷ khí mười hai kinh, trị bụng tích nước; thay bằng cam toại, nguyên hoa, đại kích. {53:824}{53:843}{53:856}{53:890}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lang nha (nha tử)",
+    "mau": [
+     "lang nha",
+     "nha tử"
+    ],
+    "dinh_nghia": "Vị 292; giải độc diệt sán dây; dùng ngoài trị lở loét âm hộ, rất ít uống. Độc. {53:903}{53:921}{53:938}{53:969}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dương trịch trục",
+    "mau": [
+     "dương trịch trục",
+     "mạn đà la"
+    ],
+    "dinh_nghia": "Vị 293, cực độc, ít dùng; dê ăn phải co chân rồi chết; Hoa Đà dùng làm thuốc gây mê. Không dùng. {53:969}{53:988}{53:1015}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Vị 295 (dương đề?)",
+    "mau": [
+     "dược đề",
+     "dương đề"
+    ],
+    "dinh_nghia": "Vị 295, lời giảng nghe là dược đề; ít dùng; diệt trùng, ngứa ghẻ ngoài da; uống nhiều tiêu chảy mạnh. {53:1240}{53:1255}"
+   },
+   {
+    "ten": "Biển súc",
+    "mau": [
+     "biển súc"
+    ],
+    "dinh_nghia": "Vị 296; sát trùng, diệt giun, tắm trị mẩn ngứa, bọ ghẻ; một đến hai tiền. {53:1255}{53:1295}{53:1307}{53:1319}"
+   },
+   {
+    "ten": "Lang độc",
+    "mau": [
+     "lang độc"
+    ],
+    "dinh_nghia": "Vị 297, rất độc, hiếm; xưa trị cửu trùng tâm thống, mụn nhọt lâu năm; thổ dân tẩm tên. Thầy ít uống. Tránh dùng. {53:1367}{53:1399}{53:1429}{53:1446}{53:1473}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Xạ hương",
+    "mau": [
+     "xạ hương",
+     "đương môn tử",
+     "kỳ hương"
+    ],
+    "dinh_nghia": "Chất tiết hươu xạ, rất thơm nồng, cay ôn, thấu tán mở khiếu; chỉ dùng bằng đầu tăm, không sắc. Có thai kiêng; loài hươu được bảo vệ. {27:898}{27:1015}{27:1146}{27:1274}{27:1425}{48:871}{48:886}{53:1033}{53:1070}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thạch xương bồ",
+    "mau": [
+     "xương bồ"
+    ],
+    "dinh_nghia": "Vị cay, tính ấm, thơm, không độc; trừ phong hàn thấp, khai tâm khiếu, thông chín khiếu, thông mũi, sáng tai mắt. {10:347}{10:421}{10:530}{53:425}"
+   },
+   {
+    "ten": "Vị 299–301 (quỷ cửu, dương đào, nữ thanh)",
+    "mau": [
+     "quỷ cửu",
+     "dương đào",
+     "nữ thanh"
+    ],
+    "dinh_nghia": "Ba vị đã thất truyền, người hái thuốc nay không nhận ra; Trọng Cảnh cũng không dùng. Cần khai quật và kiểm chứng lâm sàng. {54:169}{54:189}{54:203}"
+   },
+   {
+    "ten": "Liên kiều",
+    "mau": [
+     "liên kiều"
+    ],
+    "dinh_nghia": "Vị 302, đắng cay, hàn; tán kết, thanh nhiệt, bài mủ, trị da nhiệt, tiểu buốt, đau răng, mụn; hay đi cùng kim ngân hoa; hai đến ba tiền. Thể hư kiêng. {54:246}{54:266}{54:287}{54:307}{54:351}{54:383}{54:427}"
+   },
+   {
+    "ten": "Vị 303–305 (thất truyền)",
+    "mau": [
+     "vị 303",
+     "vị 304",
+     "vị 305"
+    ],
+    "dinh_nghia": "Ba vị rất hiếm, không còn ai nhận ra; chỉ đọc qua. {54:441}"
+   },
+   {
+    "ten": "Tảo hưu",
+    "mau": [
+     "tảo hưu",
+     "thất diệp nhất chi hoa"
+    ],
+    "dinh_nghia": "Vị 306; giải độc rắn chuông, rắn cạp nia, ba đến năm tiền, tán bột bôi vết cắn; rắn cắn vẫn phải đi cấp cứu. {54:460}{54:483}{54:585}{54:600}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thạch tằng tằng",
+    "mau": [
+     "thạch tằng tằng",
+     "thạch tảng tăng"
+    ],
+    "dinh_nghia": "Vị 307, mặn; làm mềm khối cứng, đờm kết, trị tích tụ ung thũng, lợi tiểu; hiện ít dùng. {54:600}{54:616}{54:643}{54:655}"
+   },
+   {
+    "ten": "Vị 308–310 (lộc âm, đáo ngưu biển)",
+    "mau": [
+     "lộc âm",
+     "đáo ngưu biển"
+    ],
+    "dinh_nghia": "Ba vị không còn ai nhận biết, hầu như không dùng; tên theo nghe. {54:679}"
+   },
+   {
+    "ten": "Bạch đầu ông",
+    "mau": [
+     "bạch đầu ông",
+     "dã tàng nhân"
+    ],
+    "dinh_nghia": "Vị 298, đắng cay, ấm (lời giảng); chủ dược trị nhiệt lỵ, độc lỵ, mủ máu, đau bụng; ba tiền; hàn lỵ thì không dùng. {53:1473}{53:1497}{53:1569}{53:1627}{53:1671}{54:0}{54:17}{54:35}{54:49}{54:57}{54:169}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hoàng bá",
+    "mau": [
+     "hoàng bá",
+     "xuyên bá",
+     "bá mộc"
+    ],
+    "dinh_nghia": "Vỏ vàng, vị đắng, tính hàn; thanh thấp nhiệt bàng quang, tỳ vị, lở ngứa sinh dục; kiên âm. Hay phối thương truật, tri mẫu. {25:1568}{25:1587}{25:1623}{51:399}{54:80}"
+   },
+   {
+    "ten": "Trư linh",
+    "mau": [
+     "trư linh",
+     "chư linh",
+     "trương linh"
+    ],
+    "dinh_nghia": "Lợi niệu, giảm khát, trị tiêu khát, sỏi tiết niệu, tiêu chảy; dùng lâu tổn thận khí; trư linh thang có a giao, hoạt thạch. Lợi tiểu vẫn gây mất nước. {43:1050}{43:1068}{43:1104}{43:1162}{43:1175}{43:1191}{54:95}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phục linh",
+    "mau": [
+     "phục linh"
+    ],
+    "dinh_nghia": "Củ vỏ đen ruột trắng, ngọt nhạt, bình; lợi thuỷ mà sinh tân, bổ tỳ, an thần, hoá đờm. Soi ánh sáng thấy đường xơ là thật. {25:911}{25:976}{25:995}{24:1364}{54:108}"
+   },
+   {
+    "ten": "Can khương",
+    "mau": [
+     "can khương",
+     "cát khương",
+     "gừng khô"
+    ],
+    "dinh_nghia": "Gừng già ba năm, cay, ấm; ôn phế, ôn trung, trừ hàn, hồi dương, chỉ huyết, khí hoá nước; hai đến ba chỉ. Dùng sống trong Tứ nghịch, Lý trung. {22:140}{34:510}{34:571}{34:798}{34:991}{42:983}{42:1006}{42:1040}{50:463}{50:481}{51:1224}{51:1242}{51:1749}{54:108}"
+   },
+   {
+    "ten": "Xích thạch chi",
+    "mau": [
+     "xích thạch chi",
+     "xích thạch tử",
+     "thạch chi"
+    ],
+    "dinh_nghia": "Đất đá đỏ, tính đại ôn, không độc; thu sáp, cầm lỵ, cầm máu, cầm đới hạ, trị sa trực tràng. {9:1605}{9:1750}{9:1768}{54:125}{54:136}"
+   },
+   {
+    "ten": "Vũ dư lương",
+    "mau": [
+     "vũ dư lương"
+    ],
+    "dinh_nghia": "Lớp bột vàng trong lòng đá, vị ngọt, rất chát; thu sáp, cầm tiêu chảy, kiết lỵ ra máu, làm vững hạ tiêu. {8:1410}{8:1453}{8:1517}{54:125}{54:136}"
+   },
+   {
+    "ten": "Độc hoạt",
+    "mau": [
+     "độc hoạt",
+     "khương hoạt"
+    ],
+    "dinh_nghia": "Vị cay đắng, không độc; trừ phong, trị đau nhức khớp, đau chạy chỗ, co cứng. Đau âm ỉ do hư thì không dùng. {14:689}{14:827}{14:1030}{54:17}"
+   },
+   {
+    "ten": "Cam thảo",
+    "mau": [
+     "cam thảo"
+    ],
+    "dinh_nghia": "Vị ngọt, tính bình; bổ ngũ tạng, giải độc, điều hoà các vị, giảm đau. Dùng sống để giải độc, chích để bổ. {11:624}{11:668}{11:1291}{50:1659}{50:1711}{51:0}{52:1075}{52:1085}{54:527}{54:543}{54:564}"
+   },
+   {
+    "ten": "Thục tiêu (hoa tiêu)",
+    "mau": [
+     "thục tiêu",
+     "tiêu mục"
+    ],
+    "dinh_nghia": "Hạt đất Thục, cay, ấm, độc nhẹ; chọn hạt đã nứt miệng; tán hàn trừ thấp, ôn trung, sát trùng; năm phân đến một chỉ; trong kiến trung thang. {55:339}{55:359}{55:378}{55:399}{55:416}{55:474}{55:503}{55:519}"
+   },
+   {
+    "ten": "Táo giáp (bồ kết)",
+    "mau": [
+     "táo giáp",
+     "tạo giáp",
+     "bồ kết"
+    ],
+    "dinh_nghia": "Vị 315, quả khô đập nát sắc; cay mặn, ấm, độc nhẹ; kiềm mạnh tẩy đờm đặc, thông khiếu; ba chỉ, luôn kèm đại táo; thai phụ kiêng. {55:585}{55:616}{55:629}{55:698}{55:722}{55:768}{55:787}{55:799}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Táo thích (gai bồ kết)",
+    "mau": [
+     "táo thích",
+     "tạo thích",
+     "táo giáp thích"
+    ],
+    "dinh_nghia": "Gai móc câu cây bồ kết, cay, ấm; khu phong, sát trùng; mạnh hơn táo giáp; họng sưng bế tắc, lở loét mưng mủ. {55:629}{55:658}{55:946}{55:958}{55:972}"
+   },
+   {
+    "ten": "Liễu hoa",
+    "mau": [
+     "liễu hoa",
+     "rễ liễu",
+     "liễu hú"
+    ],
+    "dinh_nghia": "Vị 316, cây liễu toàn thân là thuốc; trừ thấp, giải nhiệt, giảm đau, vàng da, rửa mụn ghẻ. Thầy nói sắc rễ liễu cho khối vú sớm: sai, cần sinh thiết. {55:1004}{55:1023}{55:1056}{55:1075}{55:1106}{55:1119}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Uất lý nhân",
+    "mau": [
+     "uất lý nhân"
+    ],
+    "dinh_nghia": "Vị 318, chua, bình, không độc; nhuận táo, phá huyết, hành thuỷ, hạ khí; ba đến năm chỉ; quá liều tiêu chảy mất nước. {55:1266}{55:1290}{55:1301}{55:1313}{55:1330}{55:1367}"
+   },
+   {
+    "ten": "Mãng thảo",
+    "mau": [
+     "mãng thảo"
+    ],
+    "dinh_nghia": "Vị 319, chỉ rửa ngoài mẩn ngứa, ghẻ; không uống; mô tả giống lau sậy không khớp mãng thảo thật (cực độc); không tự hái. {55:1405}{55:1433}{55:1449}{55:1467}{55:1597}{55:1659}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lôi hoàn",
+    "mau": [
+     "lôi hoàn"
+    ],
+    "dinh_nghia": "Vị 320, đắng mặn, lạnh, độc nhẹ; tẩy giun đũa, sán, tích trệ ở trẻ; thầy làm cao mềm bôi cho trẻ. {55:1490}{55:1507}{55:1520}{55:1711}{55:1746}{55:1765}"
+   },
+   {
+    "ten": "Đồng diệp (lá ngô đồng)",
+    "mau": [
+     "đồng diệp",
+     "ngô đồng"
+    ],
+    "dinh_nghia": "Vị 321, lá ngô đồng, tiêu sưng, mụn nhọt, mọc tóc; trị chàm, ngứa; hoa sáng mắt; lá gội đầu. {55:1520}{55:1545}{55:1562}{55:1575}{55:1781}{55:1790}"
+   },
+   {
+    "ten": "Ba đậu",
+    "mau": [
+     "ba đậu"
+    ],
+    "dinh_nghia": "Vị 313, hạt đất Ba Thục, cay, đại nhiệt, kịch độc; tấn hạ phá tích; chỉ một liều vài hạt; hãm nước, không sắc. Tắc ruột, thai chết lưu là cấp cứu; không tự dùng. {54:1605}{54:1629}{54:1744}{55:0}{55:16}{55:42}{55:144}{55:200}{55:249}{55:288}{55:311}{50:773}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tử bạch bì",
+    "mau": [
+     "tử bạch bì",
+     "vỏ cây tử"
+    ],
+    "dinh_nghia": "Vỏ rễ cây tử, đắng; thanh nhiệt, ít dùng; Trọng Cảnh dùng thay bằng tang bạch bì; mụn nhọt ngoài da. {56:0}{56:10}{56:56}{56:84}"
+   },
+   {
+    "ten": "Vị cuối bản kinh (hầu như không dùng)",
+    "mau": [
+     "thạch nam",
+     "hoàng hoàng thử lý",
+     "loan hoa",
+     "man tiêu hoàn",
+     "đồ noãn mỹ vụ",
+     "mã đào",
+     "hà mô",
+     "thử phụ"
+    ],
+    "dinh_nghia": "Các vị ghi cuối bản kinh như thạch nam, loan hoa, mã đào, hà mô, thử phụ: thầy nói hầu như không còn ai dùng. {56:103}{56:118}{56:143}"
+   },
+   {
+    "ten": "Địa long (giun đất)",
+    "mau": [
+     "địa long",
+     "bạch cảnh khưu dẫn",
+     "khưu dẫn"
+    ],
+    "dinh_nghia": "Giun đất có vòng cổ trắng, mặn, hàn; giải độc, công kiên, can huyết lao; thầy dùng cho u não; hai tiền. U não cần chuyên khoa. {56:400}{56:426}{56:438}{56:457}{56:480}{56:497}{56:542}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ngô công (rết)",
+    "mau": [
+     "ngô công",
+     "con rết"
+    ],
+    "dinh_nghia": "Rết phơi khô, cay, ấm, độc; khử phong tán kết, trị kinh giản, u hạch; hại âm huyết; một đến hai tiền; ít dùng nay. {56:572}{56:598}{56:616}{56:633}{56:656}{56:665}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ban miêu",
+    "mau": [
+     "ban miêu"
+    ],
+    "dinh_nghia": "Sâu độc giống bọ cánh cứng; cay, lạnh, độc cao; xưa phá u xơ tử cung, trục thai; uống bứt rứt mót tiểu. Chứa cantharidin, không dùng. {56:937}{56:970}{56:981}{56:994}{56:1021}{56:1038}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bối tử",
+    "mau": [
+     "bối tử"
+    ],
+    "dinh_nghia": "Vỏ sò biển có răng cưa, mặn; tán kết thanh nhiệt, u hạch bạch huyết; mài làm thuốc nhỏ mắt (không nên tự nhỏ). {56:1057}{56:1080}{56:1099}{56:1113}{56:1133}"
+   },
+   {
+    "ten": "Vị phụ lục ít dùng (lâu cô, địa đảm, mã lục…)",
+    "mau": [
+     "lâu cô",
+     "dế nhũi",
+     "mã lục",
+     "địa đảm"
+    ],
+    "dinh_nghia": "Các vị côn trùng ở phụ lục như phỉ liêm, lâu cô, mã lục, địa đảm, thử phụ gần như không ai dùng. {56:1133}{56:1149}"
+   },
+   {
+    "ten": "Bạch ngư (cá chép trắng)",
+    "mau": [
+     "bạch ngư",
+     "bạch ngư sương"
+    ],
+    "dinh_nghia": "Cá trắng nước ngọt nhiều nhớt; lợi thuỷ, hành khí hạ thuỷ; cá chép đen với xích tiểu đậu hay dùng hơn. {56:1305}{56:1326}{56:1353}"
+   },
+   {
+    "ten": "Thuỷ điệt (đỉa)",
+    "mau": [
+     "thuỷ điệt",
+     "thủy điệt",
+     "thủy đỉa",
+     "thuỷ đỉa"
+    ],
+    "dinh_nghia": "Đỉa nhỏ hung dữ, nướng khô; đắng, bình hơi hàn, có độc; phá huyết ứ ở hạ tiêu, tử cung, bàng quang. Có thai kiêng. {46:229}{46:242}{46:710}{46:721}{46:734}{46:754}{56:675}{56:709}{56:723}{56:766}{56:812}{56:867}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Manh trùng (ruồi trâu)",
+    "mau": [
+     "manh trùng",
+     "mãng trùng",
+     "mã trùng",
+     "ngưu mãng",
+     "ruồi trâu"
+    ],
+    "dinh_nghia": "Ruồi trâu sống ở chuồng trâu bò, nướng bỏ cánh chân đầu; phá huyết ứ mạnh, có trong để đương thang; có độc. Có thai kiêng. {46:478}{46:524}{46:572}{46:585}{46:630}{46:685}{56:675}{56:748}{56:766}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tần bì",
+    "mau": [
+     "tần bì"
+    ],
+    "dinh_nghia": "Đắng, hàn; thu liễm, trừ nhiệt; trị mắt đỏ, mộng thịt, hoàng đản, bệnh ngoài da; hàn chứng kiêng. Không tự rửa mắt. {43:451}{43:486}{43:498}{43:510}{43:531}{56:84}{56:1232}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tang bạch bì",
+    "mau": [
+     "tang bạch bì"
+    ],
+    "dinh_nghia": "Vỏ rễ dâu; ngọt cay; tả phế hoả, hành thuỷ đạo; trị suyễn đầy, phù, cổ trướng, đới hạ; hai ba chỉ. {41:1517}{41:1553}{41:1612}{41:1629}{41:1664}{56:56}"
+   },
+   {
+    "ten": "Hùng hoàng",
+    "mau": [
+     "hùng hoàng",
+     "từ hoàng"
+    ],
+    "dinh_nghia": "Khoáng vật cay đắng, ấm, có độc nhẹ; giải độc trùng, trị mụn nhọt; dùng ngoài, uống chỉ một hai phân hoà vào thuốc; chứa asen. {31:1427}{31:1441}{31:1572}{32:62}{32:84}{55:852}{55:863}{55:873}{56:867}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Long nhãn",
+    "mau": [
+     "long nhãn"
+    ],
+    "dinh_nghia": "Ngọt, bình; bổ huyết, ích tỳ, dưỡng tâm an thần; trị huyết hư, hay quên, hoảng hốt; hãm trà, nấu đường đỏ gừng; hai ba chỉ. {43:1003}{43:1022}{43:1038}{43:1258}{43:1275}{43:1451}{43:1615}{56:887}"
+   },
+   {
+    "ten": "Sài hồ",
+    "mau": [
+     "sài hồ"
+    ],
+    "dinh_nghia": "Vị đắng; vị chính của kinh thiếu dương, trị lúc nóng lúc lạnh, ngực sườn đầy tức, thư can giải uất. {13:1225}{13:1318}{13:1409}{51:1494}{52:1305}{56:383}"
+   },
+   {
+    "ten": "Thiền thoái và xà thoái",
+    "mau": [
+     "thiền thoái",
+     "xà thoái",
+     "xác ve"
+    ],
+    "dinh_nghia": "Xác ve và xác rắn lột; thanh phong tán hoả, không độc; trị vảy nến, chàm ngứa, tái tạo da; ba năm phân. {45:949}{45:1012}{45:1038}{45:1055}{45:1079}{56:1149}{56:1181}{56:1211}{56:1232}{56:193}{56:210}{56:254}{56:279}{56:294}{56:320}{56:351}"
+   },
+   {
+    "ten": "Hạnh nhân",
+    "mau": [
+     "hạnh nhân",
+     "khổ hạnh nhân"
+    ],
+    "dinh_nghia": "Nhân quả mơ, ngọt đắng, ấm, hơi độc; tuyên phế trừ đàm, nhuận tràng; ba tiền, giã dập khi sắc. Hạnh nhân đắng và nhân tươi chứa amygdalin, độc. {57:204}{57:228}{57:337}{57:353}{57:398}{57:439}{57:499}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phục bối (tiểu đậu hoa)",
+    "mau": [
+     "phục bối",
+     "tiểu đậu hoa"
+    ],
+    "dinh_nghia": "Vị 354 (theo lời giảng), ít dùng; thay bằng đạm đậu xị trong chi tử đậu xị thang. {57:560}{57:574}{57:587}"
+   },
+   {
+    "ten": "Khổ qua (bầu đắng?)",
+    "mau": [
+     "khổ qua",
+     "khổ hồ"
+    ],
+    "dinh_nghia": "Vị 355 (số nghe không rõ); khác mướp đắng Đài Loan; đắng, hơi độc; quả hạt trị thuỷ thũng; ít dùng. Tên có thể là khổ hồ. {57:599}{57:618}{57:733}{57:746}{57:758}"
+   },
+   {
+    "ten": "Thuỷ cần",
+    "mau": [
+     "thuỷ cần",
+     "thủy cần"
+    ],
+    "dinh_nghia": "Vị 356, cần nước dài mảnh như lá trúc; ngọt, bình; cầm máu, giải nhiệt, kiện vị; giải rượu, trẻ sốt cao, tiểu ra máu. Thực phẩm. {57:781}{57:791}{57:806}{57:825}"
+   },
+   {
+    "ten": "Bì chỉ",
+    "mau": [
+     "bì chỉ"
+    ],
+    "dinh_nghia": "Vị cuối bản kinh (357); cực hiếm dùng, nay không ai nhận ra. {57:825}{57:848}"
+   },
+   {
+    "ten": "Kha lê lặc (kha tử)",
+    "mau": [
+     "kha lê lặc",
+     "kha tử",
+     "kha lê"
+    ],
+    "dinh_nghia": "Hạt Quảng Đông, sáu cạnh; đắng chua chát, ấm; sáp trường, bảo phế điều khí; khí lỵ; ngậm khi họng sưng. Họng ngạt thở là cấp cứu. {57:1081}{57:1092}{57:1110}{57:1122}{57:1155}{57:1165}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Chi chu (nhện)",
+    "mau": [
+     "chi chu",
+     "con nhện"
+    ],
+    "dinh_nghia": "Nhện bụng to, màu xám đen; trong chi chu tán trị sán khí; thầy nói bắt ở góc tây nam bằng la bàn. Quy ước truyền thống. {57:1433}{57:1465}{57:1478}{57:1493}{57:1507}{57:1531}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Xích tiểu đậu",
+    "mau": [
+     "xích tiểu đậu"
+    ],
+    "dinh_nghia": "Đậu đỏ hạt nhỏ, cay, bình; hành thuỷ tán ứ, trĩ ngoại, mụn nhọt, giải rượu; ba đến năm tiền; ngâm 30 phút trước sắc. Dễ nhầm hạt cườm đỏ cực độc. {57:1561}{57:1578}{57:1598}{57:1612}{57:1641}{57:1672}{57:1693}{57:1711}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đào nhân",
+    "mau": [
+     "đào nhân",
+     "nhân hạt đào"
+    ],
+    "dinh_nghia": "Hạt đào, ngọt đắng, nhuận; hoạt huyết hoá ứ, nhuận tràng; ho đờm máu, đau kinh, sản hậu, xơ gan; ba tiền trở lên. Hạt đào chứa amygdalin, thai kiêng. {56:1366}{56:1404}{56:1422}{56:1472}{56:1493}{56:1578}{56:1658}{57:60}{57:149}{57:167}{57:180}{57:499}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lỗ hàm (muối)",
+    "mau": [
+     "lỗ hàm",
+     "hải diêm",
+     "thanh diêm",
+     "muối biển",
+     "muối mỏ"
+    ],
+    "dinh_nghia": "Hải diêm (muối biển), thanh diêm (muối mỏ); ít muối thanh nhiệt, lợi tiểu; ăn mặn hại xương. Bệnh thận, tim, huyết áp vẫn cần hạn chế. {47:1067}{47:1087}{47:1238}{47:1250}{47:1274}{47:1293}{57:872}{57:883}{57:903}{57:925}{57:950}{57:962}{57:981}{57:1033}{57:1057}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hoạt thạch",
+    "mau": [
+     "hoạt thạch",
+     "hỏa thạch"
+    ],
+    "dinh_nghia": "Vị ngọt, tính hàn; thanh nhiệt, lợi tiểu, thông sỏi, giải nắng, thông sữa. Người hư hàn, tỳ vị yếu không dùng. {8:784}{8:896}{8:1017}{43:1191}{57:950}"
+   },
+   {
+    "ten": "Cam toại",
+    "mau": [
+     "cam toại"
+    ],
+    "dinh_nghia": "Vị 282, đắng ngọt, hàn, có độc; thuốc tuấn hạ trục thuỷ rất mạnh; chỉ kê một thang; kỵ cam thảo; dùng sống. Thầy đùa về nuốt thử, rất nguy hiểm. {52:454}{52:474}{52:494}{52:521}{52:923}{52:1075}{52:1147}{53:19}{53:399}{54:543}{54:1043}{54:1085}{54:1124}{54:1532}{57:1064}{57:685}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Khiên ngưu tử",
+    "mau": [
+     "khiên ngưu",
+     "khiên ngưu tử"
+    ],
+    "dinh_nghia": "Hạt trục thuỷ nhanh hơn cam toại; thường dùng cùng cam toại ba tiền mỗi vị cho cổ trướng. Độc, thai kiêng. {52:575}{52:637}{52:1128}{53:123}{53:261}{54:543}{57:1064}{57:659}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nguyên hoa",
+    "mau": [
+     "nguyên hoa"
+    ],
+    "dinh_nghia": "Hoa nhẹ nhất trong nhóm cam toại, đại kích; công đờm ẩm thượng tiêu, ngực sườn; cay, ấm, độc; phối bán hạ sống; thập táo thang dùng bột sống. Độc với cá. {54:963}{54:989}{54:1019}{54:1043}{54:1235}{54:1252}{52:707}{52:752}{52:774}{53:217}{53:399}{53:856}{57:685}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thương lục",
+    "mau": [
+     "thương lục",
+     "xích thương lục"
+    ],
+    "dinh_nghia": "Vị 294, cay, bình, độc; trục thuỷ trị thuỷ trướng; rễ trắng uống một đến hai tiền, rễ đỏ chỉ đắp rốn với xạ hương. Độc, dễ nhầm sâm. {53:1033}{53:1070}{53:1097}{53:1124}{53:1135}{53:1225}{54:543}{57:659}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đại kích",
+    "mau": [
+     "đại kích",
+     "kinh đại kích"
+    ],
+    "dinh_nghia": "Vị 287, đắng, hàn, có độc nhỏ; tuấn dược trục thuỷ; hai đến ba tiền, bột một phần ba tiền; luôn thêm đại táo, kiêng muối. Thai phụ kiêng. {53:0}{53:19}{53:29}{53:68}{53:94}{53:217}{53:448}{52:1735}{54:543}{54:1043}{54:1085}{54:1103}{54:1532}{57:685}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đại hoàng (xuyên quân)",
+    "mau": [
+     "đại hoàng",
+     "xuyên quân",
+     "cẩm văn đại hoàng"
+    ],
+    "dinh_nghia": "Vị 270, đắng, lạnh; tẩy thực, tống thực tích; phối ngũ theo hàn thực hay nhiệt thực; thể hư không dùng. Có thai kiêng. {50:1377}{50:1411}{50:1434}{50:1456}{50:1515}{50:1538}{50:1629}{51:0}{51:14}{51:62}{51:82}{51:153}{51:262}{51:313}{51:470}{51:501}{55:0}{57:685}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bán hạ",
+    "mau": [
+     "bán hạ",
+     "sinh bán hạ",
+     "khương bán hạ",
+     "pháp bán hạ",
+     "thuỷ ngọc",
+     "thủy ngọc"
+    ],
+    "dinh_nghia": "Củ mọc nơi ẩm, tên cổ thuỷ ngọc; trừ đờm, tháo nước. Có sinh bán hạ và khương bán hạ; bán hạ sống kích ứng da, độc. {49:1708}{49:1739}{49:1769}{49:1788}{50:0}{50:11}{50:411}{50:433}{50:505}{50:566}{50:702}{50:784}{50:883}{51:0}{51:1242}{51:1738}{52:1593}{54:989}{56:497}{57:685}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bạch truật",
+    "mau": [
+     "bạch truật"
+    ],
+    "dinh_nghia": "Vị đắng; trừ thấp, kiện tỳ, lợi nước, trị đau khớp do thấp, ăn kém. Người âm hư, khô tân dịch không dùng. {12:61}{12:122}{12:909}{54:80}{54:108}{57:659}"
+   },
+   {
+    "ten": "Hoàng cầm",
+    "mau": [
+     "hoàng cầm"
+    ],
+    "dinh_nghia": "Thân rỗng, ngoài vàng trong ửng xanh; đắng, bình; thanh nhiệt can đởm, trị nhiệt lỵ, hoàng đản, nôn, tâm hạ bĩ; hàn lỵ kiêng; hai đến bốn chỉ. {38:232}{38:277}{38:307}{38:473}{38:604}{38:705}{51:399}{51:1445}{51:1481}{54:80}{57:120}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lý ngư (cá chép)",
+    "mau": [
+     "lý ngư",
+     "cá chép"
+    ],
+    "dinh_nghia": "Cá chép nước ngọt, ngọt lạnh; bài thuỷ tiêu thũng, trị phù, cổ trướng, phù thai kỳ; hay đi với xích tiểu đậu. {29:1754}{30:62}{30:77}{30:229}{56:1326}{56:1353}{57:1631}{57:1711}{57:1734}"
+   },
+   {
+    "ten": "Ngải diệp",
+    "mau": [
+     "ngải diệp",
+     "ngải cứu",
+     "ngải nhung"
+    ],
+    "dinh_nghia": "Lá ngải cứu; đắng, ấm; ôn can, vào tử cung, trị hàn thống kinh, điều kinh, chỉ huyết, an thai; một đến ba tiền. Ra máu khi có thai cần khám. {58:0}{58:16}{58:30}{58:43}{58:56}{58:71}{58:82}{58:141}{58:154}{58:162}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Di đường (kẹo mạch nha)",
+    "mau": [
+     "di đường",
+     "kẹo mạch nha"
+    ],
+    "dinh_nghia": "Kẹo mạch nha cô đặc 12 giờ, ngọt, ấm; tư nhuận tỳ phế, kiện vị bổ trung; khuấy vào thuốc sau khi sắc. Dính, dễ sâu răng. {58:381}{58:403}{58:414}{58:426}{58:445}{58:458}{58:487}"
+   },
+   {
+    "ten": "Trắc bách diệp",
+    "mau": [
+     "trắc bách diệp",
+     "bách diệp"
+    ],
+    "dinh_nghia": "Lá trắc bách mọc hai bên; lương huyết chỉ huyết; nôn ra máu, chảy máu cam, tiểu ra máu; phối đương quy trị rụng tóc (chưa có bằng chứng). Nôn ra máu là cấp cứu. {58:559}{58:572}{58:589}{58:599}{58:626}{58:643}{58:654}{58:669}{58:681}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đậu xị (hương xị)",
+    "mau": [
+     "đậu xị",
+     "hương xị",
+     "đạm đậu xị"
+    ],
+    "dinh_nghia": "Đậu đen chế, mặn; thuỷ hoả tương tế; trong chi tử đậu xị thang trị phiền muộn, mất ngủ sau bệnh lớn; thay phục bối. {58:699}{58:722}{58:733}{58:754}{58:768}{58:778}{57:574}{57:587}"
+   },
+   {
+    "ten": "Vị 12 phụ lục (tên nghe không chắc)",
+    "mau": [
+     "thang trạch tả diệp"
+    ],
+    "dinh_nghia": "Vị trong Vương bất lưu hành tán; thầy tìm nửa năm không thấy, nay không ai nhận diện nên tạm bỏ qua. {58:919}{58:938}"
+   },
+   {
+    "ten": "Một dược",
+    "mau": [
+     "một dược"
+    ],
+    "dinh_nghia": "Nhựa cây, đắng cay; tán huyết, tiêu sưng giảm đau sinh cơ; thương khoa, gãy xương, trật khớp; cho người tâm đảm hư; hai tiền, đau nặng ba bốn tiền. Thai kiêng; dễ chảy máu. {58:938}{58:968}{58:982}{58:1002}{58:1020}{58:1031}{58:1057}{58:1153}{58:1217}{58:1242}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nhũ hương",
+    "mau": [
+     "nhũ hương"
+    ],
+    "dinh_nghia": "Nhựa cây thơm, đắng cay, ấm; hoạt huyết sinh cơ, giảm đau, thông kinh lạc; chuột rút, mụn nhọt; hai tiền. Thai kiêng; co giật là cấp cứu. {58:1105}{58:1123}{58:1136}{58:1153}{58:1166}{58:1186}{58:1217}{58:1242}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nẫm mễ (gạo nếp)",
+    "mau": [
+     "nẫm mễ",
+     "gạo nếp"
+    ],
+    "dinh_nghia": "Gạo nếp hoặc gạo tẻ hạt tròn, càng cũ càng tốt; ngọt mát; bổ tỳ thanh phế, trừ phiền chỉ khát; có trong bạch hổ thang; nấu cháo. {58:1401}{58:1419}{58:1428}{58:1440}{58:1452}"
+   },
+   {
+    "ten": "Lý căn bạch bì",
+    "mau": [
+     "lý căn bạch bì",
+     "rễ mận"
+    ],
+    "dinh_nghia": "Vỏ rễ cây mận, xưa lấy hướng đông nam; mặn, đại hàn; chủ tiêu khát, bôn đồn khí; khó mua. Khát nhiều cần đo đường huyết. {58:1637}{58:1650}{58:1678}{58:1697}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tử tô diệp",
+    "mau": [
+     "tử tô diệp",
+     "lá tía tô",
+     "tía tô"
+    ],
+    "dinh_nghia": "Lá tía tô, hành khí, giải độc hải sản, trị dị ứng ngứa da sau ăn tôm cá; phơi khô nhẹ; sắc uống hoặc tán bột. {45:876}{45:895}{45:928}{45:938}{58:215}{58:227}{58:251}{58:264}{58:280}{58:291}{58:309}{58:334}{58:346}{58:358}{58:368}"
+   },
+   {
+    "ten": "Bạch chỉ",
+    "mau": [
+     "bạch chỉ"
+    ],
+    "dinh_nghia": "Rễ cay, thơm, trắng, ấm; giải biểu khu phong, chủ dược đau đầu vùng trán, dưỡng da đắp mặt; năm chỉ. Dễ nhạy cảm ánh nắng. {37:1254}{37:1284}{37:1338}{37:1375}{37:1422}{58:1253}{58:1287}{58:1310}{58:1336}{58:1347}{58:1366}{58:1378}"
+   },
+   {
+    "ten": "Kê thỉ bạch (phân gà trắng)",
+    "mau": [
+     "kê thỉ bạch",
+     "kê sử bạch",
+     "kê xử bạch",
+     "kê sứ bạch"
+    ],
+    "dinh_nghia": "Phần trắng của phân gà, thầy dùng cho cổ trướng nước. Rất nguy hiểm vì mang vi khuẩn; xem phần Cần thận trọng. {28:803}{28:859}{28:979}{52:550}{58:794}{58:826}{58:840}{58:858}{58:903}{58:919}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thạch lưu huỳnh",
+    "mau": [
+     "lưu huỳnh",
+     "lưu hoàng",
+     "thạch lưu huỳnh",
+     "thổ lưu huỳnh"
+    ],
+    "dinh_nghia": "Khoáng vật màu vàng nhạt từ núi lửa, chua, đại nhiệt; bổ dương, trị hư hàn, phù, ghẻ; thổ lưu huỳnh nâu kịch độc chỉ dùng ngoài. Uống liều lớn nguy hiểm. {32:108}{32:145}{32:303}{32:409}{33:0}{33:18}{48:131}{48:146}{48:168}{48:215}{48:333}{48:871}{49:1437}{51:399}{53:1399}{53:1417}{58:874}{58:890}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phụ tử",
+    "mau": [
+     "phụ tử",
+     "sinh phụ tử",
+     "chế phụ tử",
+     "chế phụ",
+     "bào phụ tử"
+    ],
+    "dinh_nghia": "Củ con của ô đầu; cay, ấm, đại độc; ôn trung, phá tích tụ, trị hàn thấp; chứa aconitine gây loạn nhịp. Thị trường đa phần là chế phụ tử. {47:1470}{47:1481}{47:1520}{47:1533}{47:1586}{47:1599}{47:1689}{47:1719}{48:0}{48:56}{48:473}{48:559}{48:688}{48:1083}{48:1264}{48:1335}{48:1762}{49:0}{49:77}{49:160}{49:285}{49:438}{49:1574}{51:365}{51:399}{51:456}{57:981}{57:994}{57:1014}{58:162}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tế tân",
+    "mau": [
+     "tế tân"
+    ],
+    "dinh_nghia": "Vị cay, tính ấm; phát tán mạnh, trị đau đầu, đau răng, ho đờm loãng do hàn. Thầy nói không độc, thực ra rất nguy hiểm. {16:1593}{16:1709}{17:338}{17:648}{58:175}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Xuyên khung",
+    "mau": [
+     "xuyên khung",
+     "khung cùng",
+     "khung khung"
+    ],
+    "dinh_nghia": "Vị cay, tính ấm; hành khí, hoạt huyết, giải uất, trị đau đầu, bệnh phụ nữ do khí huyết ứ. Không dùng kéo dài. {18:1544}{18:1577}{19:223}{52:1576}{56:383}{58:181}"
+   },
+   {
+    "ten": "Diên hồ sách",
+    "mau": [
+     "diên hồ sách",
+     "huyền hồ sách"
+    ],
+    "dinh_nghia": "Thầy phối với ngũ linh chi giảm đau ung thư, ví như morphin; chưa có bằng chứng thay thế. {55:1187}{55:1199}{58:1031}{58:1153}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ngũ linh chi",
+    "mau": [
+     "ngũ linh chi"
+    ],
+    "dinh_nghia": "Vị 317, phân sóc bay, đắng, hơi hàn; thầy dùng giảm đau ung thư với diên hồ sách; bạch đới, sán khí; không thay thế thuốc giảm đau chuẩn. {55:1137}{55:1154}{55:1168}{55:1187}{55:1199}{55:1232}{55:1257}{58:1031}{58:1153}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đương quy",
+    "mau": [
+     "đương quy"
+    ],
+    "dinh_nghia": "Đắng, ngọt, ấm; nhiều tinh dầu, bổ huyết, hoạt huyết, nhuận tràng; cho phụ khoa. Tiêu chảy phân lỏng kiêng; củ khô đét mất tác dụng. {35:730}{35:826}{35:867}{35:898}{35:1242}{58:626}{58:643}"
+   },
+   {
+    "ten": "Hồng hoa",
+    "mau": [
+     "hồng hoa",
+     "tạng hồng hoa",
+     "xuyên hồng hoa"
+    ],
+    "dinh_nghia": "Hoạt huyết hàng đầu; cay, ấm; liều cao phá huyết, thấp dưỡng huyết; tạng hồng hoa mạnh hơn xuyên hồng hoa. Thai kiêng; tăng nguy cơ chảy máu. {57:1220}{57:1237}{57:1271}{57:1289}{57:1298}{57:1395}{57:1422}{58:181}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Kê tử hoàng (lòng đỏ trứng gà)",
+    "mau": [
+     "kê tử hoàng",
+     "lòng đỏ trứng gà",
+     "lòng đỏ trứng"
+    ],
+    "dinh_nghia": "Vị 19, lòng đỏ trứng gà sống; thuốc dẫn đưa a giao vào tâm; trấn tâm thần, ích khí bổ huyết. Cho vào khi thuốc ấm. Trứng sống có thể mang Salmonella. {59:34}{59:46}{59:58}{59:80}{59:94}{59:176}{59:192}{59:284}{59:353}{59:379}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Trư đờm (mật lợn)",
+    "mau": [
+     "trư đờm",
+     "mật lợn"
+    ],
+    "dinh_nghia": "Mật lợn đắng, hàn; thanh tâm sáng mắt, nhuận tràng; không uống, dùng thụt đại tràng hoặc thay bằng glycerin. Tự thụt có thể rách trực tràng. {59:391}{59:412}{59:435}{59:454}{59:474}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Trư phu (da lợn)",
+    "mau": [
+     "trư phu",
+     "da lợn"
+    ],
+    "dinh_nghia": "Da lợn sắc uống, Trọng Cảnh dùng trong trư phu thang trị đau họng, mụn lở, hạch sưng, mưng mủ. {59:492}{59:508}"
+   },
+   {
+    "ten": "Mộc thông (thông thảo)",
+    "mau": [
+     "mộc thông",
+     "thông thảo"
+    ],
+    "dinh_nghia": "Lát cắt như bánh xe; đắng, bình; lợi tiểu, thuỷ thũng, thông sữa; một đến hai chỉ. Loại quan mộc thông chứa acid aristolochic gây suy thận. {59:706}{59:722}{59:745}{59:765}{59:783}{59:795}{59:810}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tân giáng (tên nghe không chắc)",
+    "mau": [
+     "tân giáng",
+     "tần giao"
+    ],
+    "dinh_nghia": "Vị 23, chỉ huyết hành huyết; Trọng Cảnh chỉ dùng trong một bài; ít dùng; năm phân đến một chỉ, sao cháy. {59:823}{59:848}{59:865}"
+   },
+   {
+    "ten": "Bạch tiền",
+    "mau": [
+     "bạch tiền"
+    ],
+    "dinh_nghia": "Vị 25, ngọt, hơi ấm; giáng khí trừ đờm, trị ho thở ngược, ho ra máu; phối tảo đình tử; ít cấm kỵ theo thầy. Ho ra máu cần khám. {59:1055}{59:1089}{59:1096}{59:1109}{59:1132}{59:1146}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thần khúc",
+    "mau": [
+     "thần khúc"
+    ],
+    "dinh_nghia": "Vị 26, tiêu thực hoá đờm, kiện tỳ khai vị; thêm một đến ba chỉ khi ăn kém, chướng bụng, mọi bệnh. {59:1158}{59:1180}{59:1196}{59:1222}"
+   },
+   {
+    "ten": "Tiểu mạch (lúa mì)",
+    "mau": [
+     "tiểu mạch",
+     "lúa mì"
+    ],
+    "dinh_nghia": "Vị 27, dưỡng tâm trừ phiền, lợi tiểu, cầm máu; cơm lúa mì trị tâm phiền; kiêng khi tỳ hư đầy chướng. {59:1222}{59:1250}{59:1261}{59:1336}{59:1354}"
+   },
+   {
+    "ten": "Táo tâm thổ (phục long can)",
+    "mau": [
+     "táo tâm thổ",
+     "tâm thổ",
+     "phục long can"
+    ],
+    "dinh_nghia": "Vị 28, đất lòng bếp củi nung nhiều năm; ngọt, bình; chữa lành niêm mạc dạ dày, nôn ra máu; năm chỉ, bọc vải xô. Nôn ra máu là cấp cứu. {59:1370}{59:1390}{59:1406}{59:1422}{59:1437}{59:1449}{59:1566}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tam thất",
+    "mau": [
+     "tam thất"
+    ],
+    "dinh_nghia": "Vị thương khoa hàng đầu, trồng ở Hồ Quảng; ngọt đắng, ấm; hoạt huyết hoá ứ, chỉ thống; gãy xương, bong gân, chấn thương. Tăng nguy cơ chảy máu. {58:1697}{58:1713}{59:0}{59:11}{59:23}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Giới bạch và thông bạch (hành)",
+    "mau": [
+     "giới bạch",
+     "thông bạch",
+     "thông diệp",
+     "thông vĩ"
+    ],
+    "dinh_nghia": "Giới bạch mùi như tỏi. Hành: thông bạch thông kinh mạch; chà lá quanh đầu vú để ra sữa. Không đặt lá hành vào niệu đạo. {47:113}{47:125}{47:136}{47:168}{47:181}{59:878}{59:906}{59:918}{59:932}{59:946}{59:979}{59:992}{59:1006}{59:1025}",
+    "canh_bao": true
+   },
+   {
+    "ten": "A giao",
+    "mau": [
+     "a giao"
+    ],
+    "dinh_nghia": "Keo nấu từ da lừa, đen, tanh; bổ huyết, an thai, cầm máu, nhuận phế. Hoà vào thuốc đã sắc, không sắc chung; một tiền. {28:373}{28:405}{28:435}{28:563}{43:1208}{59:94}{59:136}{59:150}{59:163}"
+   },
+   {
+    "ten": "Hoàng liên",
+    "mau": [
+     "hoàng liên"
+    ],
+    "dinh_nghia": "Củ vàng, vị cực đắng, rất hàn; thanh nhiệt giải độc, tả hoả, sát trùng; dùng uống hoặc bôi ngoài. Hàn chứng thì thận trọng. {19:293}{19:446}{19:486}{49:1142}{50:1538}{51:328}{51:399}{55:288}{59:295}{59:318}{59:330}"
+   },
+   {
+    "ten": "Thăng ma",
+    "mau": [
+     "thăng ma",
+     "thang ma"
+    ],
+    "dinh_nghia": "Vị ngọt cay; giải độc, thăng dương, dùng cho mụn nhọt, lở loét chân răng, ban đỏ vùng mặt. {23:750}{23:793}{23:861}{59:318}{59:330}{59:341}"
+   },
+   {
+    "ten": "Hạ khô thảo",
+    "mau": [
+     "hạ khô thảo"
+    ],
+    "dinh_nghia": "Vị 311, mọc từ đông chí, khô ở hạ chí; trị loa lịch, bướu cổ, viêm amidan, can đởm thấp nhiệt; ba đến năm tiền, rẻ. Không dùng độc vị khi đang viêm cấp. {54:696}{54:771}{54:845}{54:865}{54:883}{54:899}{59:391}"
+   },
+   {
+    "ten": "Đan sâm",
+    "mau": [
+     "đan sâm",
+     "xích sâm"
+    ],
+    "dinh_nghia": "Vị đắng, hơi hàn; hoạt huyết hoá ứ, dưỡng huyết, quy tâm, trị mất ngủ, hồi hộp, bệnh phụ khoa. {21:1065}{21:1082}{21:1257}{59:652}"
+   },
+   {
+    "ten": "Ích mẫu (sung uý tử)",
+    "mau": [
+     "ích mẫu",
+     "x mẫu",
+     "sung úy tử",
+     "sung uý tử"
+    ],
+    "dinh_nghia": "Vị cay đắng, hơi hàn; trừ ứ, điều kinh, dùng sau sinh, trị nghịch kinh, mẩn ngứa. Người băng huyết không dùng. {13:239}{13:426}{13:590}{59:669}{59:680}"
+   },
+   {
+    "ten": "Hợp hoan bì",
+    "mau": [
+     "hợp hoan",
+     "dạ hợp"
+    ],
+    "dinh_nghia": "Vỏ cây, ngọt; an hoà tâm khí, giải phiền muộn; hoạt huyết, tiêu thũng, nối gân xương; trị phế ung nôn mủ máu; ít kiêng kỵ. {44:18}{44:52}{44:64}{44:74}{44:84}{59:568}"
+   },
+   {
+    "ten": "Viễn chí",
+    "mau": [
+     "viễn chí"
+    ],
+    "dinh_nghia": "Vị đắng, tính ôn, không độc; an thần, giúp trí nhớ, thầy dùng bổ tâm, trị hồi hộp. Tâm thực hoả không dùng. {16:594}{16:767}{16:894}{49:1164}{49:1450}{52:1075}{59:587}"
+   },
+   {
+    "ten": "Bạch vi",
+    "mau": [
+     "bạch vi"
+    ],
+    "dinh_nghia": "Đắng mặn, bình; lương huyết, thoái nhiệt; trị trúng phong, sốt, hôn mê, huyết nhiệt mặt đỏ; quy xung nhâm. Có thể làm tụt huyết áp. {39:1576}{39:1591}{39:1652}{39:1669}{39:1718}{39:1761}{59:1055}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đình lịch tử",
+    "mau": [
+     "đình lịch tử",
+     "đình lịch",
+     "định lịch tử",
+     "bình lịch tử"
+    ],
+    "dinh_nghia": "Vị 271, cay, hàn; hạ khí hành thuỷ, xả dịch ở phế, hen suyễn; mạnh giữa ba đậu và đại hoàng, luôn phối đại táo. Kiêng cổ trướng do tỳ hư. {51:534}{51:581}{51:630}{51:754}{51:766}{51:862}{59:1109}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đại táo (hồng táo)",
+    "mau": [
+     "đại táo",
+     "hồng táo",
+     "táo đỏ",
+     "hắc táo"
+    ],
+    "dinh_nghia": "Táo đỏ; ngọt, bổ tỳ vị, sinh tân dịch, hoà các vị thuốc; mỗi thang khoảng mười quả. Thấp nhiệt nặng thì bớt. {30:1088}{30:1150}{30:1182}{30:1315}{51:766}{51:777}{52:774}{52:864}{52:1085}{52:1104}{53:217}{53:245}{53:879}{54:564}{54:1166}{54:1182}{54:1195}{54:1532}{55:722}{55:734}{55:799}{59:1322}"
+   },
+   {
+    "ten": "Uất kim",
+    "mau": [
+     "uất kim"
+    ],
+    "dinh_nghia": "Cay đắng, hàn; lương huyết phá ứ, giải khí uất; thầy dùng trong bệnh gan, ba đến bảy chỉ. Gan bệnh cần theo dõi chức năng gan; thai kiêng. {59:530}{59:545}{59:568}{59:587}{59:609}{59:624}{59:638}{59:652}{59:680}{60:114}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Giá trùng (sùng đất)",
+    "mau": [
+     "giá trùng",
+     "trãi trùng",
+     "sùng đất",
+     "địa biệt trùng",
+     "trạ trùng",
+     "địa bạch trùng"
+    ],
+    "dinh_nghia": "Thầy nói là sùng đất (ấu trùng bọ dừa) hoặc địa biệt trùng sống dưới bếp lò, lưng bẹt. Mặn, hơi độc; phá huyết ứ, trưng hà; trong đại hoàng giá trùng hoàn. Thai kiêng. {45:1089}{45:1107}{45:1145}{45:1178}{46:887}{46:909}{46:930}{46:981}{46:1015}",
+    "canh_bao": true
+   }
+  ]
+ },
+ {
+  "nhom": "Dược tính và cách dùng",
+  "muc": [
+   {
+    "ten": "Ngũ vị",
+    "mau": [
+     "ngũ vị"
+    ],
+    "dinh_nghia": "Năm vị chua, đắng, ngọt, cay, mặn, lần lượt vào can, tâm, tỳ, phế, thận. Thầy dựa vào vị để đoán đường đi của thuốc. {2:1026}{2:1260}"
+   },
+   {
+    "ten": "Vị chua",
+    "mau": [
+     "vị chua"
+    ],
+    "dinh_nghia": "Thu liễm, làm săn lại: cầm tiêu chảy, cầm mồ hôi. Vị chua tự nhiên đi vào can. {2:1637}{2:1141}"
+   },
+   {
+    "ten": "Vị đắng",
+    "mau": [
+     "vị đắng"
+    ],
+    "dinh_nghia": "Có ba tác dụng: tả hạ, làm cứng chắc và làm khô thấp. Vị đắng đi vào tâm. {3:13}{3:30}"
+   },
+   {
+    "ten": "Vị ngọt",
+    "mau": [
+     "vị ngọt"
+    ],
+    "dinh_nghia": "Bồi bổ, điều hoà các vị dễ chọi nhau và làm hoãn cơn co thắt. Vị ngọt đi vào tỳ. {3:127}{3:153}"
+   },
+   {
+    "ten": "Vị cay",
+    "mau": [
+     "vị cay"
+    ],
+    "dinh_nghia": "Phát tán, giúp dược lực lưu thông, giải biểu ra mồ hôi; theo thầy còn làm nhuận chỗ khô. {3:226}{3:276}"
+   },
+   {
+    "ten": "Vị mặn",
+    "mau": [
+     "vị mặn"
+    ],
+    "dinh_nghia": "Làm mềm khối kết cứng như u bướu, sỏi, và dẫn thuốc xuống hạ tiêu. {3:326}{3:366}"
+   },
+   {
+    "ten": "Vị đạm",
+    "mau": [
+     "vị đạm"
+    ],
+    "dinh_nghia": "Vị nhạt, thấm thấp, lợi tiểu, thông khiếu, như ý dĩ, khiếm thực, hạt sen. {3:438}{3:464}"
+   },
+   {
+    "ten": "Tứ khí",
+    "mau": [
+     "tứ khí",
+     "hàn nhiệt ôn lương"
+    ],
+    "dinh_nghia": "Bốn khí hàn, nhiệt, ôn, lương của thuốc. Khí thuộc dương, vị thuộc âm; khí đậm sinh nhiệt, khí mỏng thì phát tán. {3:808}{3:869}"
+   },
+   {
+    "ten": "Thăng giáng phù trầm",
+    "mau": [
+     "thăng giáng",
+     "thăng phù",
+     "trầm giáng"
+    ],
+    "dinh_nghia": "Hướng đi của thuốc: thứ nhẹ thì nổi lên đầu mặt, ngoài da; thứ nặng đục thì chìm xuống thận, vào xương. {3:1181}{3:1225}"
+   },
+   {
+    "ten": "Pháo chế",
+    "mau": [
+     "pháo chế",
+     "bào chế"
+    ],
+    "dinh_nghia": "Chế biến dược liệu. Theo thầy, pháo chế làm đổi dược tính chứ không chỉ khử độc, như sinh phụ tử khác pháo phụ tử. {1:1437}"
+   },
+   {
+    "ten": "Liều lượng thời Hán",
+    "mau": [
+     "liều lượng thời hán",
+     "đơn vị thời hán",
+     "đo lường thời hán"
+    ],
+    "dinh_nghia": "Cân, lượng, đấu, thăng của đời Hán. Theo thầy, một lượng thời Hán bằng một tiền ngày nay, khoảng ba gam. {1:1202}{1:1239}"
+   },
+   {
+    "ten": "Thang, tán, hoàn",
+    "mau": [
+     "thuốc thang",
+     "thuốc tán",
+     "thuốc hoàn",
+     "viên hoàn"
+    ],
+    "dinh_nghia": "Thuốc thang quét mạnh; thuốc tán tác động tại chỗ như họng, da; thuốc hoàn ngấm chậm mà tập trung. {1:889}{1:957}"
+   },
+   {
+    "ten": "Quân thần tá sứ",
+    "mau": [
+     "quân thần tá sứ"
+    ],
+    "dinh_nghia": "Cách chia vai các vị trong một bài thuốc. Thầy dặn đừng theo cứng nhắc: hiểu từng vị thì phối linh hoạt. {1:1598}"
+   },
+   {
+    "ten": "Tương tu, tương ố, tương sát",
+    "mau": [
+     "tương tu",
+     "tương ố",
+     "tương sát"
+    ],
+    "dinh_nghia": "Quan hệ khi phối hai vị: tương tu thì giúp nhau, tương ố thì cản công của nhau, tương sát thì vị này giải độc vị kia. {4:410}{4:490}"
+   },
+   {
+    "ten": "Quy kinh",
+    "mau": [
+     "quy kinh",
+     "quy nhập",
+     "nhập kinh"
+    ],
+    "dinh_nghia": "Đường kinh, tạng phủ mà thuốc đi tới. Thầy suy ra từ màu, vị và thể chất của vị thuốc. {4:119}{4:188}"
+   },
+   {
+    "ten": "Ngũ hành",
+    "mau": [
+     "ngũ hành"
+    ],
+    "dinh_nghia": "Mộc, hoả, thổ, kim, thuỷ ứng với can, tâm, tỳ, phế, thận; thầy dùng quan hệ sinh, khắc giữa chúng để chọn vị thuốc. {5:719}{5:874}"
+   },
+   {
+    "ten": "Lục dâm",
+    "mau": [
+     "lục dâm"
+    ],
+    "dinh_nghia": "Sáu thứ tà khí phong, hàn, thử, thấp, táo, hoả; mỗi thứ có cách chọn khí và vị riêng để trị. {4:1398}"
+   },
+   {
+    "ten": "Chích mật",
+    "mau": [
+     "chích mật",
+     "sao mật"
+    ],
+    "dinh_nghia": "Sao dược liệu với mật ong. Thầy lấy cam thảo làm ví dụ: chích mật cho sém thì thêm vị đắng thơm và đi vào tâm. {6:566}{6:633}"
+   },
+   {
+    "ten": "Thủy phi",
+    "mau": [
+     "thủy phi"
+    ],
+    "dinh_nghia": "Tán khoáng vật rồi khuấy trong nước, gạn bỏ tạp chất, lấy bột mịn lắng dưới đáy; dùng cho chu sa. {6:1454}{6:1495}"
+   },
+   {
+    "ten": "Thượng phẩm",
+    "mau": [
+     "thượng phẩm",
+     "thượng kinh"
+    ],
+    "dinh_nghia": "Bậc thuốc đầu trong Bản Kinh: không độc, dùng lâu được, thiên về dưỡng sinh. {6:1355}"
+   },
+   {
+    "ten": "Dương hư, âm hư",
+    "mau": [
+     "dương hư",
+     "âm hư"
+    ],
+    "dinh_nghia": "Dương hư thì hiện âm chứng: mặt tối, ít nói, không khát. Âm hư thì hiện dương chứng: mặt đỏ, bứt rứt, khát. {9:1424}{9:1498}"
+   },
+   {
+    "ten": "Biện chứng luận trị",
+    "mau": [
+     "biện chứng luận trị"
+    ],
+    "dinh_nghia": "Dựa vào triệu chứng người bệnh kể và thầy thấy mà kê thuốc, không dựa vào tên bệnh Tây y. {14:462}{14:479}"
+   },
+   {
+    "ten": "Dùng sống, dùng chín",
+    "mau": [
+     "sinh dùng",
+     "dùng sống"
+    ],
+    "dinh_nghia": "Nhiều vị để sống thì hoạt huyết, phá huyết; sao chín thì nghiêng về cầm máu. {18:757}{18:836}"
+   },
+   {
+    "ten": "Huyết ứ",
+    "mau": [
+     "huyết ứ"
+    ],
+    "dinh_nghia": "Máu đọng; dấu hiệu theo thầy là da chân khô như vảy cá, lưỡi có điểm tím đen. Dùng thuốc hoạt huyết hoá ứ. {26:163}{26:185}{26:209}"
+   },
+   {
+    "ten": "Phù dương",
+    "mau": [
+     "phù dương"
+    ],
+    "dinh_nghia": "Dương khí bốc lên thay vì ở trong âm; tim đập nhanh, hoảng loạn; dùng thuốc kim thạch như long cốt để giữ xuống. {27:652}{27:668}{27:699}"
+   },
+   {
+    "ten": "Mạch đốc",
+    "mau": [
+     "mạch đốc"
+    ],
+    "dinh_nghia": "Mạch chạy dọc sống lưng; thầy nói sừng động vật là phần dư của mạch đốc, tóc là phần dư của huyết. {28:67}{28:85}"
+   },
+   {
+    "ten": "Mẹo đắp ngoài (xuyên khung, bí ma tử)",
+    "mau": [
+     "bí ma tử",
+     "đắp ngoài"
+    ],
+    "dinh_nghia": "Bột xuyên khung bọc túi vải xịt rượu đắp gai xương, hạt thầu dầu giã đắp u mỡ. Hạt thầu dầu rất độc, xem cảnh báo. {29:1363}{29:1393}{29:1444}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thổ pháp (gây nôn)",
+    "mau": [
+     "thổ pháp"
+    ],
+    "dinh_nghia": "Cách chữa bằng gây nôn để tống đờm, tà khí ở thượng tiêu; dùng qua đế. Rất nguy hiểm nếu tự làm. {31:714}{31:780}{31:793}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dương minh chứng",
+    "mau": [
+     "dương minh"
+    ],
+    "dinh_nghia": "Nhiệt thịnh sau khi tà nhập dương minh: sốt nóng không sợ lạnh, khát nước lạnh, vã mồ hôi, hoặc táo bón nặng; dùng thạch cao. {33:618}{33:638}{33:659}{33:1048}"
+   },
+   {
+    "ten": "Nhiệt cực sinh hàn",
+    "mau": [
+     "nhiệt cực sinh hàn"
+    ],
+    "dinh_nghia": "Nhiệt lên cực điểm có thể chuyển sang hàn; thầy dùng để biện minh cho sinh phụ tử khi thạch cao không hạ được nhiệt. Nguy hiểm. {33:852}{33:883}{33:901}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bạch hổ, thanh long, chu tước",
+    "mau": [
+     "bạch hổ",
+     "thanh long",
+     "chu tước",
+     "huyền vũ",
+     "tứ tượng"
+    ],
+    "dinh_nghia": "Tên bốn thần thú dùng gọi vị thuốc trong cổ phương: thạch cao là bạch hổ, ma hoàng là thanh long, hồng táo là chu tước. {33:459}{33:475}{33:511}"
+   },
+   {
+    "ten": "Dương và hoả",
+    "mau": [
+     "dương và hoả"
+    ],
+    "dinh_nghia": "Hoả là nóng sâu bên trong, dương là hơi ấm cảm nhận bên ngoài; lưu huỳnh bổ hoả, dương khởi thạch bổ dương. {34:177}{34:197}{34:212}"
+   },
+   {
+    "ten": "Nhịn ăn (bích cốc)",
+    "mau": [
+     "nhịn ăn",
+     "bích cốc"
+    ],
+    "dinh_nghia": "Phương pháp nhịn ăn dùng cát phấn để không mất nước; thầy nói để bỏ đói khối u. Nguy hiểm với người suy kiệt. {34:1535}{34:1557}{34:1581}{34:1631}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Biểu hư và biểu thực",
+    "mau": [
+     "biểu hư",
+     "biểu thực"
+    ],
+    "dinh_nghia": "Biểu hư: lỗ chân lông mở, có mồ hôi, dùng quế chi hay cát căn. Biểu thực: lỗ chân lông bít, không mồ hôi, dùng ma hoàng. {35:65}{35:103}{35:1334}{35:1581}"
+   },
+   {
+    "ten": "Vị khí",
+    "mau": [
+     "vị khí"
+    ],
+    "dinh_nghia": "Sức tiêu hoá, ăn ngon; thầy coi là điều cần phục hồi trước nhất ở người bệnh nặng; còn vị khí thì người bệnh chưa chết. {35:1129}{35:1143}"
+   },
+   {
+    "ten": "Hãn và huyết đồng nguyên",
+    "mau": [
+     "đồng nguyên"
+    ],
+    "dinh_nghia": "Mồ hôi và máu cùng nguồn; phát hãn quá mức làm hư huyết, nước tiểu đặc, gây tiểu ra máu trong nhiệt lâm. {36:1334}{36:1366}{36:1394}"
+   },
+   {
+    "ten": "Âm dược và dương dược",
+    "mau": [
+     "âm dược",
+     "dương dược"
+    ],
+    "dinh_nghia": "Thược dược là âm dược, quế chi là dương dược; dương hư tăng quế chi, dương thịnh âm hư tăng thược dược. {36:681}{36:694}{36:714}{36:738}"
+   },
+   {
+    "ten": "Tử năng lệnh mẫu thực",
+    "mau": [
+     "tử năng lệnh mẫu thực"
+    ],
+    "dinh_nghia": "Con làm mẹ no đủ: vị thuốc trắng vào phế kim, phế là con của tỳ nên bổ tỳ rất mạnh. {36:878}{36:890}"
+   },
+   {
+    "ten": "Vị hoả",
+    "mau": [
+     "vị hoả",
+     "vị hỏa"
+    ],
+    "dinh_nghia": "Dạ dày co bóp nhanh quá mức, ăn khoẻ liên tục; dùng tri mẫu, thạch cao để hạ. {37:529}{37:556}{37:563}{37:589}"
+   },
+   {
+    "ten": "Huyết nhiệt",
+    "mau": [
+     "huyết nhiệt"
+    ],
+    "dinh_nghia": "Huyết quá nhiệt bốc lên mặt, đỏ bừng bốc hoả; dùng thuốc lương huyết như bạch vi, không chọn theo tên cao huyết áp. {39:1718}{39:1734}{39:1745}"
+   },
+   {
+    "ten": "Thuốc khoáng vật và luyện đan",
+    "mau": [
+     "luyện đan",
+     "đạo gia"
+    ],
+    "dinh_nghia": "Đạo gia luyện lưu huỳnh, ngọc đá thành đan mong thọ như vàng đá; thầy nói khoáng vật mạnh hơn thảo mộc. Đã gây ngộ độc. {39:1451}{39:1482}{39:1508}{39:1547}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lấy thông làm bổ",
+    "mau": [
+     "lấy thông làm bổ"
+    ],
+    "dinh_nghia": "Gỡ được chỗ tắc cho cơ thể khoẻ lại cũng là bổ, không chỉ uống sâm, kỳ. {13:70}{13:105}{13:117}{39:124}{39:307}{39:325}"
+   },
+   {
+    "ten": "Bát cương",
+    "mau": [
+     "bát cương"
+    ],
+    "dinh_nghia": "Tám mặt để biện chứng: âm dương, biểu lý, hư thực, hàn nhiệt. {8:228}{39:441}{39:503}"
+   },
+   {
+    "ten": "Nhuyễn kiên và tiêu kiên",
+    "mau": [
+     "nhuyễn kiên",
+     "tiêu kiên"
+    ],
+    "dinh_nghia": "Vị mặn làm mềm khối cứng, tiêu u cục, hạch; hợp với hải tảo, côn bố; hư hàn kiêng. {40:941}{40:960}{40:1348}{40:1374}"
+   },
+   {
+    "ten": "Thực dưỡng",
+    "mau": [
+     "thực dưỡng"
+    ],
+    "dinh_nghia": "Dùng thức ăn bình thường để nuôi cơ thể và phòng bệnh; thầy lấy hải tảo làm ví dụ. {40:1002}{40:1037}{40:1582}{40:1599}"
+   },
+   {
+    "ten": "Phân biệt hàn nhiệt khi hỏi bệnh",
+    "mau": [
+     "rêu lưỡi",
+     "muốn uống nước đá"
+    ],
+    "dinh_nghia": "Khát hay không; muốn nước nóng hay lạnh; rêu trắng dày là hàn, vàng dày là nhiệt; mồ hôi đầu. {42:726}{42:858}{42:873}{42:890}"
+   },
+   {
+    "ten": "Nhu động ruột",
+    "mau": [
+     "nhu động"
+    ],
+    "dinh_nghia": "Sự co bóp đẩy thức ăn và phân đi tới; hậu phác phục hồi đại tràng, chỉ thực phục hồi tiểu tràng. {43:118}{43:130}{43:272}"
+   },
+   {
+    "ten": "Đồng khí tương cầu (ăn gì bổ nấy)",
+    "mau": [
+     "đồng khí tương cầu",
+     "ăn gì bổ nấy",
+     "lấy hình bổ hình"
+    ],
+    "dinh_nghia": "Thầy giải thích bổ bằng thịt, tạng động vật theo hình tượng; cho rằng hơn vitamin tinh chế. Chưa có bằng chứng như vậy. {44:266}{44:291}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dinh dưỡng tinh chế và tự nhiên",
+    "mau": [
+     "dinh dưỡng tinh chế",
+     "thực phẩm chức năng",
+     "viên canxi"
+    ],
+    "dinh_nghia": "Thầy cho vitamin, canxi viên tinh chế nuôi tế bào ung thư, còn quả cam, bã mía thì không. Không có bằng chứng. {44:266}{44:1646}{44:1665}{44:1673}{44:1735}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thuốc động vật phải bào chế",
+    "mau": [
+     "thuốc động vật",
+     "thuốc nguồn gốc động vật",
+     "các vị thuốc động vật"
+    ],
+    "dinh_nghia": "Phải nướng, bỏ cánh đầu chân; tuyệt đối không dùng sống vì nhiễm khuẩn, ký sinh trùng; quy bản, biệt giáp cũng nướng. {44:1297}{44:1315}{45:0}{45:10}{45:35}{45:330}"
+   },
+   {
+    "ten": "Công trung đái bổ",
+    "mau": [
+     "công trung đái bổ",
+     "vừa công vừa bổ"
+    ],
+    "dinh_nghia": "Người khoẻ thì công bệnh; người yếu vừa công vừa bổ, như biệt giáp với sơn thù du; kiệt sức thì chỉ bổ. {35:936}{43:794}{45:671}{45:688}"
+   },
+   {
+    "ten": "Đúng chứng thì dừng",
+    "mau": [
+     "khỏi rồi dừng",
+     "thuốc công phạt"
+    ],
+    "dinh_nghia": "Thuốc phá huyết mạnh: đúng chứng một liều là khỏi, khỏi rồi dừng, không có bệnh không dùng. {46:838}{46:857}{46:876}"
+   },
+   {
+    "ten": "Côn trùng và cá làm thuốc",
+    "mau": [
+     "thuốc côn trùng",
+     "côn trùng làm thuốc"
+    ],
+    "dinh_nghia": "Nhóm công phá mạnh trong Trung phẩm; phải nướng, bỏ cánh chân; cá thì dùng cá nước ngọt, không dùng cá biển. {45:35}{46:1266}{46:1282}{46:1300}"
+   },
+   {
+    "ten": "Gạo lứt và thực cốc",
+    "mau": [
+     "gạo lứt",
+     "thực cốc",
+     "thực liệu",
+     "bột mì trắng"
+    ],
+    "dinh_nghia": "Thầy khuyên bỏ gạo trắng, bột mì trắng; ăn gạo lứt, khoai lang đỏ để có chất xơ; rau củ ngũ cốc là thực liệu dưỡng sinh. {46:1729}{47:0}{47:36}{47:55}{47:70}{47:238}"
+   },
+   {
+    "ten": "Pháo phụ tử và sinh phụ tử",
+    "mau": [
+     "pháo phụ tử",
+     "phá phụ tử",
+     "bào phụ tử",
+     "chế phụ tử"
+    ],
+    "dinh_nghia": "Sinh phụ tử (củ tươi, thận, lý hàn); pháo phụ tử (đã sao, thu hãn, biểu hư, tiểu rỉ). Thầy dùng liều lớn; chế phụ vẫn còn độc nếu chế sai. {48:0}{48:10}{48:28}{48:56}{48:736}{48:1335}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Biểu hàn",
+    "mau": [
+     "biểu hàn",
+     "ố hàn"
+    ],
+    "dinh_nghia": "Sợ lạnh ở phần biểu: da thịt đau như bị roi, mạch phù, không mồ hôi; dùng ma hoàng thang chứ không dùng phụ tử. {48:1083}{48:1101}{48:1144}{48:1238}"
+   },
+   {
+    "ten": "Dương hư",
+    "mau": [
+     "dương hư",
+     "thận dương hư"
+    ],
+    "dinh_nghia": "Dương khí suy: tinh chảy, mồ hôi vã, lưỡi thè, sa tạng, mất cảm giác muốn đi tiểu; thầy dùng phụ tử. {48:1166}{48:1179}{48:1189}{48:1501}{48:1509}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hồi dương cứu nghịch",
+    "mau": [
+     "hồi dương",
+     "cứu nghịch",
+     "hồi dương cứu nghịch"
+    ],
+    "dinh_nghia": "Cấp cứu kéo dương khí trở lại khi chân tay lạnh, mạch yếu, thở như sợi tóc; thầy dùng sinh phụ tử liều lớn. Người thật sự thoi thóp phải gọi cấp cứu. {48:1264}{48:1294}{48:1308}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mệnh môn hoả",
+    "mau": [
+     "mệnh môn hỏa",
+     "mệnh môn"
+    ],
+    "dinh_nghia": "Ngọn lửa sinh mệnh ở giữa hai quả thận; suy thì sợ lạnh, tay chân lạnh, tiểu đêm. {24:349}{24:964}{48:75}{48:100}{48:117}{48:368}{48:377}{48:389}{48:423}{48:440}"
+   },
+   {
+    "ten": "Đốc mạch và nhâm mạch",
+    "mau": [
+     "đốc mạch",
+     "nhâm mạch"
+    ],
+    "dinh_nghia": "Đốc mạch chạy dọc sống lưng, bổ bằng lộc nhung; nhâm mạch bổ bằng quy bản; tần giao trị đau đốc mạch. {36:1740}{37:53}{44:226}{44:244}{44:404}{48:497}{48:938}{48:950}{48:974}"
+   },
+   {
+    "ten": "Ô đầu mật (cách chế)",
+    "mau": [
+     "ô đầu mật",
+     "mật ô đầu",
+     "sa thâm ô đầu"
+    ],
+    "dinh_nghia": "Sắc ô đầu lấy nước, bỏ bã, rồi cô với mật ong; uống từng thìa pha vào quế chi thang. Mật ong không giải được aconitine. {49:616}{49:660}{49:688}{49:720}{49:733}{49:1488}{49:1506}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Kiêng muối sau phù thũng",
+    "mau": [
+     "kiêng muối",
+     "kiêng ăn muối"
+    ],
+    "dinh_nghia": "Thầy dặn người đã hết phù hay bệnh thận kiêng muối kể cả muối biển, vì thuốc đã mặn. {49:1659}{49:1671}{49:1694}"
+   },
+   {
+    "ten": "Lý hàn",
+    "mau": [
+     "lý hàn"
+    ],
+    "dinh_nghia": "Cái lạnh sâu trong người, mùa hè vẫn run, phải ngồi sát lò sưởi mới dám thay áo; thầy dùng lưu huỳnh, phụ tử. {32:1351}{32:1369}{32:1393}{48:229}{48:246}{48:1083}{48:1124}{48:1251}{49:228}{49:217}"
+   },
+   {
+    "ten": "Hỏi khát trước khi dùng bán hạ",
+    "mau": [
+     "bán hạ khát",
+     "khát mà không muốn uống"
+    ],
+    "dinh_nghia": "Khát nhiều thì không dùng bán hạ vì bán hạ ráo nước; khát mà không muốn uống là ứ huyết, cũng kiêng. {50:505}{50:521}{50:530}{50:784}{50:800}{50:819}"
+   },
+   {
+    "ten": "Đàm ẩm",
+    "mau": [
+     "đàm ẩm",
+     "đàm thuỷ",
+     "đàm thủy",
+     "ngoan đàm"
+    ],
+    "dinh_nghia": "Thầy cho đàm ẩm là gốc nhiều bệnh lạ: ngứa da, hôn mê, khò khè; dùng bán hạ trừ thuỷ và nam tinh trừ đàm đặc. {50:1041}{50:1141}{50:1154}{50:1169}{50:1181}"
+   },
+   {
+    "ten": "Thực tích",
+    "mau": [
+     "thực tích"
+    ],
+    "dinh_nghia": "Thức ăn ứ đọng; dùng đại hoàng tống ra; hàn thực thêm phụ tử, nhiệt thực thêm hoàng cầm, hoàng liên. {50:1456}{50:1515}{50:1538}{50:1590}{50:1608}"
+   },
+   {
+    "ten": "Hàn thực và nhiệt thực",
+    "mau": [
+     "hàn thực",
+     "nhiệt thực"
+    ],
+    "dinh_nghia": "Táo bón do hàn: nước tiểu trong dài, bụng không đau; do nhiệt: nước tiểu vàng sẫm, tiểu rát, bụng đau dữ. {37:687}{37:709}{37:727}{37:740}{43:353}{43:366}{50:1515}{50:1538}{50:1552}"
+   },
+   {
+    "ten": "Hàn cực sinh nhiệt, nhiệt cực sinh hàn",
+    "mau": [
+     "hàn cực sinh nhiệt",
+     "nhiệt cực sinh hàn",
+     "thủ nhi bất tẩu",
+     "tẩu nhi bất thủ"
+    ],
+    "dinh_nghia": "Thầy dùng thuốc ngược: nhiệt chứng không hạ thì thêm sinh phụ tử, hàn chứng không ấm thì thêm hoàng cầm, hoàng liên, đại hoàng. Rất nguy hiểm. {51:313}{51:328}{51:346}{51:365}{51:399}{51:421}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nội thực và khám bụng",
+    "mau": [
+     "nội thực",
+     "thiên khu",
+     "quan nguyên"
+    ],
+    "dinh_nghia": "Ấn thiên khu (mộ đại trường), quan nguyên (mộ tiểu trường) đau là nội thực; nước tiểu vàng đậm là nhiệt thực. {51:216}{51:242}"
+   },
+   {
+    "ten": "Tử thuỷ",
+    "mau": [
+     "tử thủy",
+     "tử thuỷ"
+    ],
+    "dinh_nghia": "Phù chân nặng ấn lõm không nảy lên; thầy xem là thời cơ dùng cam toại; phù ấn nảy lên thì không dùng. {52:589}{52:612}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Dán rốn (huyệt thần khuyết)",
+    "mau": [
+     "dán rốn",
+     "thần khuyết"
+    ],
+    "dinh_nghia": "Tán thương lục mịn, trộn chút xạ hương, gói vải đắp rốn, chườm ấm; thầy nói tiểu nhiều, không cần uống. Thuốc độc vẫn hấp thu qua da. {53:177}{53:1033}{53:1070}{53:1085}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Giải độc phải dùng thang, bỏ cam thảo",
+    "mau": [
+     "đừng cho cam thảo",
+     "dùng dạng sắc"
+    ],
+    "dinh_nghia": "Giải độc và trục thuỷ cần thuốc đi nhanh: dùng dạng sắc, không thêm cam thảo vì cam thảo làm chậm; trục thuỷ thì dùng hồng táo. {54:511}{54:527}{54:543}{54:564}"
+   },
+   {
+    "ten": "Xông hậu môn bằng hùng hoàng",
+    "mau": [
+     "xông hậu môn",
+     "khói hùng hoàng"
+    ],
+    "dinh_nghia": "Đốt hùng hoàng trên ngói nóng, xông hậu môn cho rò, trĩ; khói là asen oxit rất độc. Thầy cho bệnh nhân tự làm ở nhà. Không nên. {55:825}{55:852}{55:863}{55:873}{55:901}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thuốc tuấn hạ (trục thuỷ)",
+    "mau": [
+     "tuấn hạ",
+     "thuốc trục thủy",
+     "trục thuỷ"
+    ],
+    "dinh_nghia": "Thuốc tống nước rất nhanh qua nôn, tả, tiểu: cam toại, khiên ngưu tử, nguyên hoa, đại kích; chỉ dùng một thang. Mất nước, hạ kali nguy hiểm. {52:454}{52:536}{52:575}{52:637}{52:654}{52:707}{53:0}{53:29}{53:140}{53:261}{53:567}{54:963}{54:1019}{54:1103}{54:1166}{54:1532}{55:144}{55:225}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Âm dương thuỷ",
+    "mau": [
+     "âm dương thuỷ",
+     "âm dương thủy"
+    ],
+    "dinh_nghia": "Nước giếng pha nước sông, xưa dùng gây nôn giải độc; nước bẩn dễ nhiễm khuẩn. Không dùng. {56:887}{56:899}{56:913}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Uống trước hay sau bữa ăn",
+    "mau": [
+     "uống trước bữa ăn",
+     "uống sau bữa ăn"
+    ],
+    "dinh_nghia": "Thuốc đi lên đầu thì uống sau ăn; thuốc xuống ruột, đại tràng, gối, chân hoặc giải biểu thì uống trước ăn. {56:542}{56:563}{56:572}"
+   },
+   {
+    "ten": "Dĩ thông vi bổ",
+    "mau": [
+     "dĩ thông vi bổ"
+    ],
+    "dinh_nghia": "Khai thông là bồi bổ: tháo ruột, ứ huyết, mủ đờm thì ăn được, hấp thu được; thầy chê phái Ôn bệnh chỉ biết bổ. {51:1019}{51:1036}{51:1053}{51:1068}{53:359}{53:373}{55:200}{56:1541}{56:1554}"
+   },
+   {
+    "ten": "Đậu hũ giải độc",
+    "mau": [
+     "đậu hũ",
+     "đậu phụ giải độc"
+    ],
+    "dinh_nghia": "Thầy nói sản phẩm từ đậu giải nhiệt độc; dùng đậu hũ khi chế hạnh nhân, ngọc trai, phụ tử. {57:512}{57:544}{57:560}"
+   },
+   {
+    "ten": "Ngâm hạt đậu trước khi sắc",
+    "mau": [
+     "ngâm đậu",
+     "ngâm nước"
+    ],
+    "dinh_nghia": "Thuốc dạng hạt đậu (như xích tiểu đậu) ngâm nước 30 phút đến một giờ trước khi đun để hạt nhừ, ra chất. {57:1693}{57:1711}{57:1783}{57:1800}"
+   },
+   {
+    "ten": "Giấm gạo (khổ tửu)",
+    "mau": [
+     "giấm gạo",
+     "nấu giấm"
+    ],
+    "dinh_nghia": "Giấm chua thu liễm; nấu với ngải diệp bôi ngoài; dùng giấm gạo, tránh giấm táo, giấm trái cây công nghiệp. {58:99}{58:118}{58:128}"
+   },
+   {
+    "ten": "Liều theo vóc dáng",
+    "mau": [
+     "vóc dáng"
+    ],
+    "dinh_nghia": "Dược liệu nhẹ như ngải diệp: người nhỏ một tiền, trung bình hai tiền, người to ba tiền; gia giảm theo thể trạng. {58:43}{58:56}"
+   },
+   {
+    "ten": "Cho vào cuối khi sắc",
+    "mau": [
+     "sắc quá lâu",
+     "bắc ra 1 2 phút"
+    ],
+    "dinh_nghia": "Thuốc có tinh dầu bay hơi như tử tô cho vào cuối, đun một hai phút; sắc lâu mất tác dụng hành khí. {58:264}{58:280}"
+   },
+   {
+    "ten": "Cháo khoai lang buổi sáng",
+    "mau": [
+     "cháo khoai lang"
+    ],
+    "dinh_nghia": "Thầy nói cháo gạo lứt nấu khoai lang đỏ ăn lúc 7–9 giờ sáng, bụng đói, bồi bổ tỳ vị, sinh tân dịch. {58:1440}{58:1452}{58:1471}{58:1495}{58:1507}{58:1619}"
+   },
+   {
+    "ten": "Nhóm thuốc giảm đau (trấn thống)",
+    "mau": [
+     "trấn thống"
+    ],
+    "dinh_nghia": "Ngũ linh chi, diên hồ sách, nhũ hương, một dược giảm đau nhờ hoạt huyết thông kinh; không thay thế thuốc giảm đau ung thư. {58:1031}{58:1153}{58:1166}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thụt hậu môn và mật kiến đạo",
+    "mau": [
+     "dung dịch thụt",
+     "viên nhét glycerin",
+     "mật kiến đạo"
+    ],
+    "dinh_nghia": "Mật lợn, glycerin hoặc cam thảo cô với mật ong nặn viên nhét hậu môn, thông đại tiện; xi lanh đầu tù. Tự thụt thận trọng. {59:435}{59:454}{59:474}{59:492}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thuốc đại nhiệt mở âm thực (theo lời thầy)",
+    "mau": [
+     "thuốc đại nhiệt",
+     "âm thực giả thực"
+    ],
+    "dinh_nghia": "Thầy ví thuốc đại nhiệt như lửa rừng dọn tà khí, không để tác dụng phụ, an toàn hơn hoá trị. Sai: thuốc này độc, hoá trị chữa khỏi nhiều ung thư. {59:1622}{59:1639}{59:1650}{59:1697}{59:1709}{59:1719}{59:1732}{59:1744}{59:1761}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Âm thực",
+    "mau": [
+     "âm thực"
+    ],
+    "dinh_nghia": "Khối cứng tích tụ trong các tạng thuộc âm; Kim quỹ nói âm thực tắc tử, thầy cho rằng Trọng Cảnh chưa có lưu huỳnh để chữa. {32:872}{32:890}{32:908}{59:1622}{59:1639}{59:1650}"
+   },
+   {
+    "ten": "Tráng dương và bổ tinh",
+    "mau": [
+     "tráng dương",
+     "bổ tinh",
+     "dương ủy",
+     "liệt dương"
+    ],
+    "dinh_nghia": "Chỉ dùng thuốc tráng dương khi suy sinh lý; bình thường chỉ tư âm bổ tinh; quá liều lộc nhung, thiên hùng có thể phản tác dụng (lời thầy). {49:1376}{49:1394}{49:1407}{49:1425}{49:1684}{59:1719}{59:1732}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lòng đỏ trứng làm thuốc dẫn",
+    "mau": [
+     "thuốc dẫn"
+    ],
+    "dinh_nghia": "Thuốc sứ dẫn thuốc bổ vào đúng tạng; lòng đỏ trứng dẫn a giao vào tâm trong hoàng liên a giao thang. {59:94}{59:150}{59:163}{59:176}"
+   },
+   {
+    "ten": "Giữ tâm thư thái, sống thọ",
+    "mau": [
+     "thanh tâm quả dục"
+    ],
+    "dinh_nghia": "Thầy khuyên thanh tâm quả dục, sống chan hoà, tránh tin tức gây tức giận; thuốc giải uất không đủ nếu tâm còn uất. {60:91}{60:114}{60:136}{60:151}"
+   }
+  ]
+ },
+ {
+  "nhom": "Bài thuốc",
+  "muc": [
+   {
+    "ten": "Độc sâm thang",
+    "mau": [
+     "độc sâm thang"
+    ],
+    "dinh_nghia": "Chỉ một vị nhân sâm sắc đặc, dùng cấp cứu khi nguy kịch. {10:1423}{10:1443}"
+   },
+   {
+    "ten": "Xích thạch chi Vũ dư lương thang",
+    "mau": [
+     "xích thạch chi vũ dư lương",
+     "xích thạch tử vũ dư lương"
+    ],
+    "dinh_nghia": "Cặp xích thạch chi và vũ dư lương, để thu sáp cầm tiêu chảy, kiết lỵ ra máu. {10:49}{8:1488}"
+   },
+   {
+    "ten": "Chích cam thảo thang",
+    "mau": [
+     "chích cam thảo thang",
+     "trích cam thảo thang"
+    ],
+    "dinh_nghia": "Bài kinh phương chín vị, chích cam thảo làm chủ, dùng khi tim hồi hộp, mạch ngắt quãng. {11:1145}{11:1164}"
+   },
+   {
+    "ten": "Truật phụ thang",
+    "mau": [
+     "truật phụ thang",
+     "bạch truật phụ"
+    ],
+    "dinh_nghia": "Bạch truật trừ thấp, phụ tử trừ hàn; thầy dùng cho hàn thấp và mủ ăn sâu. Có phụ tử, độc. {12:193}{12:236}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mạch môn đông thang",
+    "mau": [
+     "mạch môn đông thang"
+    ],
+    "dinh_nghia": "Bài lấy mạch môn làm chủ, trị ho khan, miệng khô rát. {14:271}{14:434}{14:479}"
+   },
+   {
+    "ten": "Ngũ tử diễn tông hoàn",
+    "mau": [
+     "ngũ tử diễn tông"
+    ],
+    "dinh_nghia": "Bài thuốc viên bổ tinh gồm các vị hạt, trong đó có sa tiền tử. {14:1433}"
+   },
+   {
+    "ten": "Mộc hương binh lang hoàn",
+    "mau": [
+     "mộc hương binh lang"
+    ],
+    "dinh_nghia": "Viên thuốc có mộc hương hành khí và binh lang trừ tích trệ, giun sán. {15:344}{15:357}"
+   },
+   {
+    "ten": "Trạch tả thang",
+    "mau": [
+     "trạch tả thang"
+    ],
+    "dinh_nghia": "Trạch tả và bạch truật, trị đờm ẩm dưới tim gây chóng mặt. {16:442}{16:452}"
+   },
+   {
+    "ten": "Ngũ linh tán",
+    "mau": [
+     "ngũ linh tán",
+     "ngũ linh"
+    ],
+    "dinh_nghia": "Cổ phương trong Kim quỹ, trị tiểu tiện khó. {16:452}"
+   },
+   {
+    "ten": "Sơ tạc ẩm",
+    "mau": [
+     "sơ tạc ẩm",
+     "thao tác ẩm"
+    ],
+    "dinh_nghia": "Bài trị phù toàn thân lấy trạch tả làm chủ; có thương lục công phạt rất mạnh, thầy dặn không tự bốc. {16:378}{16:412}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ma hoàng phụ tử tế tân thang",
+    "mau": [
+     "ma hoàng phụ tử tế tân"
+    ],
+    "dinh_nghia": "Cổ phương trị chứng hàn, có tế tân và phụ tử. Cả ba vị đều mạnh, phụ tử độc. {17:350}{17:584}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nhân trần cao thang",
+    "mau": [
+     "nhân trần cao"
+    ],
+    "dinh_nghia": "Cổ phương lấy nhân trần làm chủ, trị vàng da do thấp nhiệt trung tiêu. {22:1503}{22:1521}"
+   },
+   {
+    "ten": "Toan táo nhân thang",
+    "mau": [
+     "toan táo nhân thang"
+    ],
+    "dinh_nghia": "Cổ phương lấy toan táo nhân làm chủ, trị hư phiền mất ngủ. {25:1528}"
+   },
+   {
+    "ten": "Phong tủy đan",
+    "mau": [
+     "phong thủy đan",
+     "phong tủy đan"
+    ],
+    "dinh_nghia": "Bài dùng hoàng bá với sa nhân, cam thảo, nói để giữ khí thận; thầy dặn phải nhóm lửa trước. {25:1698}{25:1734}"
+   },
+   {
+    "ten": "Ngũ bì ẩm",
+    "mau": [
+     "ngũ bì ẩm"
+    ],
+    "dinh_nghia": "Phối các loại vỏ như sinh khương bì, phục linh bì, du bì để lợi thuỷ tiêu thũng. {25:1384}{25:1404}"
+   },
+   {
+    "ten": "Tiểu thanh long thang",
+    "mau": [
+     "tiểu thanh long"
+    ],
+    "dinh_nghia": "Cổ phương trong Thương hàn luận có ma hoàng, quế chi, can khương, tế tân, ngũ vị tử; dùng cho ho do hàn ẩm. {17:350}{22:102}{22:124}"
+   },
+   {
+    "ten": "Long cốt mẫu lệ",
+    "mau": [
+     "long cốt mẫu lệ",
+     "mẫu lệ"
+    ],
+    "dinh_nghia": "Cặp thuốc kim thạch cố nạp dương khí, dùng cho di tinh, tiểu không tự chủ, tim đập nhanh; mẫu lệ mặn làm mềm khối cứng. {27:717}{27:736}{27:774}{27:788}"
+   },
+   {
+    "ten": "Xạ phàn tán",
+    "mau": [
+     "xạ phản tán",
+     "xạ phàn tán"
+    ],
+    "dinh_nghia": "Bột xạ hương khoảng 2% với phèn 98%, xịt mũi, tai; thầy dùng cho viêm xoang, viêm tai giữa. {27:1032}{27:1047}{27:1060}"
+   },
+   {
+    "ten": "Mật tiễn đạo",
+    "mau": [
+     "mật tiễn"
+    ],
+    "dinh_nghia": "Thỏi mật ong cô đặc nhét hậu môn thông đại tiện khi phân táo kết, trong Thương hàn luận. {29:514}{29:532}{29:560}"
+   },
+   {
+    "ten": "Quế chi gia long cốt mẫu lệ thang",
+    "mau": [
+     "gia long cốt mẫu lệ"
+    ],
+    "dinh_nghia": "Cổ phương lấy quế chi thang thêm long cốt và mẫu lệ để cố biểu, cố sáp, trị xuất tinh sớm, di tinh. {29:934}{29:947}"
+   },
+   {
+    "ten": "Đại bổ âm hoàn",
+    "mau": [
+     "đại bổ âm"
+    ],
+    "dinh_nghia": "Hoàng bá, tri mẫu, thục địa, quy bản; tư âm giáng hoả. {29:1181}"
+   },
+   {
+    "ten": "Tứ thần thang",
+    "mau": [
+     "tứ thần"
+    ],
+    "dinh_nghia": "Món thực dưỡng phối hoài sơn, hạt sen, ý dĩ, khiếm thực để trừ thấp; nấu cùng ruột heo. {30:769}{30:791}"
+   },
+   {
+    "ten": "Đại táo thang",
+    "mau": [
+     "đại táo thang"
+    ],
+    "dinh_nghia": "Cổ phương lấy hồng táo làm chủ, trị đau khớp theo lời thầy. {30:1417}"
+   },
+   {
+    "ten": "Ma nhân hoàn",
+    "mau": [
+     "ma nhân hoàn"
+    ],
+    "dinh_nghia": "Cổ phương trong Thương hàn luận lấy ma tử nhân làm chủ, trị chứng tỳ ước, táo bón. {31:227}{31:240}"
+   },
+   {
+    "ten": "Hùng hoàng giải độc hoàn",
+    "mau": [
+     "hùng hoàng giải độc"
+    ],
+    "dinh_nghia": "Bài của Từ Khắc Tiềm gồm ba đậu, hùng hoàng, uất kim cho chứng hầu tý cấp; chỉ dùng cấp cứu. Hai vị đều độc. {31:1757}{31:1779}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Kim toả trì",
+    "mau": [
+     "kim tỏa trì",
+     "kim toả"
+    ],
+    "dinh_nghia": "Bài mở họng nghẹt gồm phác tiêu, tiêu thạch, hùng hoàng, đại hoàng; chỉ khi cấp bách. {32:19}{32:29}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Kim dịch đan",
+    "mau": [
+     "kim dịch đan"
+    ],
+    "dinh_nghia": "Bài lưu huỳnh luyện theo Cát Hồng: sao ba ngày ba đêm, chôn trong hũ chì bảy ngày. Có nguy cơ ngộ độc chì và asen. {32:1459}{32:1481}{32:1512}{32:1534}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Từ chu hoàn",
+    "mau": [
+     "từ chu hoàn",
+     "tử chu hoàn"
+    ],
+    "dinh_nghia": "Bài nổi tiếng có từ thạch để trấn kinh, an thần; thường có chu sa. {33:1438}"
+   },
+   {
+    "ten": "Cát căn thang",
+    "mau": [
+     "cát căn thang"
+    ],
+    "dinh_nghia": "Cổ phương trị gáy cứng, cảm lạnh sau khi ra mồ hôi; hay dùng cho trẻ; thuỷ đậu, sởi, ban chẩn. {34:1205}{34:1232}{34:1302}"
+   },
+   {
+    "ten": "Lý trung thang",
+    "mau": [
+     "lý trung thang"
+    ],
+    "dinh_nghia": "Cổ phương trừ lý hàn ở trung tiêu, dùng can khương sống. {34:919}{34:930}"
+   },
+   {
+    "ten": "Ma hoàng thang (phản hồn thang)",
+    "mau": [
+     "ma hoàng thang",
+     "phản hồn"
+    ],
+    "dinh_nghia": "Cổ phương lấy ma hoàng làm chủ, trị thương hàn biểu thực không mồ hôi, hen suyễn; thầy gọi là phản hồn thang. {35:123}{35:1293}{35:1504}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thược dược cam thảo thang",
+    "mau": [
+     "thược dược cam thảo"
+    ],
+    "dinh_nghia": "Cổ phương trong Kinh phương lấy thược dược làm chủ, dùng liều nặng để giảm đau co thắt. {36:637}"
+   },
+   {
+    "ten": "Bạch hợp thang",
+    "mau": [
+     "bạch hợp thang"
+    ],
+    "dinh_nghia": "Cổ phương trong Kim quỹ lấy bách hợp làm chủ, trị bệnh hồ hoặc; thầy hẹn giảng khi tới Kim quỹ. {37:250}{37:323}"
+   },
+   {
+    "ten": "Hoàng cầm thang",
+    "mau": [
+     "hoàng cầm thang"
+    ],
+    "dinh_nghia": "Cổ phương lấy hoàng cầm làm chủ dược, trị nhiệt lỵ. {38:248}{38:384}"
+   },
+   {
+    "ten": "Tử vân cao",
+    "mau": [
+     "tử vân cao"
+    ],
+    "dinh_nghia": "Cao dùng ngoài: cô đặc nước sắc tử căn, nấu với sáp ong; bôi mụn nhọt, chàm, chai sạn. {38:1532}{38:1547}{38:1569}{38:1587}"
+   },
+   {
+    "ten": "Ý dĩ phụ tử bại tương tán",
+    "mau": [
+     "ý dĩ phụ tử bại tương",
+     "bại tương thang",
+     "bại tương tán"
+    ],
+    "dinh_nghia": "Cổ phương Kim quỹ: ý dĩ, phụ tử, bại tương thảo; thầy dùng cho ruột thừa hoá mủ, viêm phúc mạc. Phụ tử độc; cần cấp cứu ngoại khoa. {38:1769}{38:1784}{39:67}{39:77}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tử sâm thang",
+    "mau": [
+     "tử sâm thang"
+    ],
+    "dinh_nghia": "Cổ phương trong Kim quỹ lấy tử sâm làm quân dược, trị hạ lỵ phế thống. {39:961}"
+   },
+   {
+    "ten": "Tiêu tích hoàn",
+    "mau": [
+     "tiêu tích hoàn"
+    ],
+    "dinh_nghia": "Hán Đường số 90, dùng hải tảo làm mềm khối cứng, tiêu tích; thầy dùng cho ca sưng chướng, táo bón, béo. {40:1500}{40:1512}{40:1542}{40:1560}"
+   },
+   {
+    "ten": "Bài giảm cân mẫu của thầy",
+    "mau": [
+     "bài giảm cân",
+     "đơn giảm cân"
+    ],
+    "dinh_nghia": "Thạch cao liều cao, tri mẫu, phòng kỷ, phục linh, trạch tả; làm dạ dày co, hết thèm ăn, lợi tiểu. Có thể gây mất nước, không nên tự dùng. {41:363}{41:394}{41:432}{41:444}{41:494}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Trúc diệp thang",
+    "mau": [
+     "trúc diệp thang"
+    ],
+    "dinh_nghia": "Cổ phương lấy trúc diệp làm chủ, dùng cho tiêu khát, đàm nhiệt ở phụ nữ có thai. {41:1772}{41:1791}"
+   },
+   {
+    "ten": "Quy tỳ thang",
+    "mau": [
+     "quy tỳ thang"
+    ],
+    "dinh_nghia": "Cổ phương bổ tâm tỳ, dùng long nhãn để bổ huyết, an thần; trị huyết hư, hay quên. {43:1022}{43:1226}{43:1421}"
+   },
+   {
+    "ten": "Đào hồng tứ vật thang",
+    "mau": [
+     "đào hồng tứ vật"
+    ],
+    "dinh_nghia": "Tứ vật thang thêm đào nhân, hồng hoa, dùng khi huyết ứ nặng ở phụ khoa. {43:1752}{43:1770}"
+   },
+   {
+    "ten": "Trư linh thang",
+    "mau": [
+     "trư linh thang"
+    ],
+    "dinh_nghia": "Cổ phương lợi thuỷ có dùng trạch tả. {15:1786}{43:1191}{43:1208}"
+   },
+   {
+    "ten": "Lục vị địa hoàng hoàn",
+    "mau": [
+     "lục vị địa hoàng",
+     "lục vị"
+    ],
+    "dinh_nghia": "Ba vị bổ (sơn thù du, hoài sơn, thục địa) cùng ba vị tả (đan bì, trạch tả, phục linh); dùng cho người táo, khô khát. {15:837}{24:294}{24:327}{43:591}{43:653}"
+   },
+   {
+    "ten": "Ngưu hoàng thanh tâm hoàn",
+    "mau": [
+     "ngưu hoàng thanh tâm"
+    ],
+    "dinh_nghia": "Hoàn của nhà thuốc Đồng Nhân Đường, thanh tâm trừ phiền; xưa cho trẻ sốt co giật. Có chu sa, hùng hoàng. {27:1471}{27:1596}{27:1632}{27:1648}{44:499}"
+   },
+   {
+    "ten": "Bài nùng (thất thất thang)",
+    "mau": [
+     "thất thất thang",
+     "bài nùng",
+     "bài nung"
+    ],
+    "dinh_nghia": "Thầy gọi là thất thất thang, dùng lộ phong phòng, bạch truật, bào phụ tử để bài mủ, kể cả mủ sâu trong xương. Phụ tử độc. {45:182}{45:207}{45:230}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đào thừa khí thang",
+    "mau": [
+     "đào thừa khí"
+    ],
+    "dinh_nghia": "Cổ phương hạ ứ huyết cho bí tiểu sau chấn thương hạ bộ; thầy hẹn giảng ở Thương hàn. {46:364}"
+   },
+   {
+    "ten": "Đại hoàng giá trùng hoàn",
+    "mau": [
+     "đại hoàng giá trùng",
+     "đại hoàng trãi trùng"
+    ],
+    "dinh_nghia": "Cổ phương Kim quỹ trị ứ huyết lâu năm, da cẳng chân khô như vảy cá; thầy hẹn giảng ở Kim quỹ. Có thai kiêng. {45:1107}{45:1166}{45:1178}{45:1191}{45:1243}{46:930}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Quế phụ bát vị hoàn",
+    "mau": [
+     "quế phụ bát vị",
+     "bát vị hoàn",
+     "quy phụ bát vị"
+    ],
+    "dinh_nghia": "Lục vị địa hoàng hoàn thêm nhục quế và phụ tử, dùng cho người hư hàn. {24:229}{24:294}{24:311}{43:591}{48:455}"
+   },
+   {
+    "ten": "Ban long hoàn",
+    "mau": [
+     "ban long",
+     "bát long",
+     "bàn long"
+    ],
+    "dinh_nghia": "Hoàn gồm lộc nhung, bạch giao, lộc giác giao; bổ dương, bổ mạch đốc; hạ tiêu có nhiệt thì kiêng. {28:97}{28:283}{28:294}{44:304}{44:404}{48:991}"
+   },
+   {
+    "ten": "Đương quy sinh khương dương nhục thang",
+    "mau": [
+     "đương quy sinh khương dương nhục",
+     "canh dương nhục",
+     "canh thịt dê"
+    ],
+    "dinh_nghia": "Cổ phương canh thịt dê với đương quy và gừng tươi; thầy nấu mùa đông và thả thêm sinh phụ tử, rất nguy hiểm. {48:559}{48:574}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ô đầu quế chi thang",
+    "mau": [
+     "ô đầu quế chi thang",
+     "ô đầu thang"
+    ],
+    "dinh_nghia": "Quế chi thang thêm một thìa ô đầu mật; thầy dùng cho viêm khớp dạng thấp biến dạng nặng. Nguy cơ ngộ độc. {49:733}{49:762}{49:796}{49:865}{49:1642}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thiên hùng tán",
+    "mau": [
+     "thiên hùng tán"
+    ],
+    "dinh_nghia": "Cổ phương gồm thiên hùng, quế chi, bạch truật, long cốt; thầy bảo thử để tăng sức, nhưng thiên hùng độc. {49:1543}{49:1564}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Quế chi thang",
+    "mau": [
+     "quế chi thang"
+    ],
+    "dinh_nghia": "Cổ phương hoà doanh vệ, dùng khi biểu hư có mồ hôi; một trong ba bài gốc cùng ma hoàng thang, cát căn thang. {35:93}{35:123}{35:142}{49:733}{49:762}"
+   },
+   {
+    "ten": "Tam sinh ẩn",
+    "mau": [
+     "tam sinh ẩn"
+    ],
+    "dinh_nghia": "Sinh bán hạ, sinh nam tinh, sinh phụ tử mỗi vị ba tiền; thầy dùng cấp cứu đàm bít họng. Ba vị đều độc, không dùng. {50:39}{50:58}{50:1113}{50:1129}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đại hoàng cam thảo thang",
+    "mau": [
+     "đại hoàng cam thảo thang"
+    ],
+    "dinh_nghia": "Cổ phương hai vị: đại hoàng tẩy thực, cam thảo hoãn lại để dọn dạ dày; buồn nôn thêm bán hạ. {50:1629}{50:1659}{50:1711}{50:1784}"
+   },
+   {
+    "ten": "Mông thạch cổn đàm hoàn",
+    "mau": [
+     "mông thạch cổn đàm",
+     "khống diên đan"
+    ],
+    "dinh_nghia": "Thầy nhắc cùng khống diên đan là các bài trừ đàm mạnh. {50:1076}"
+   },
+   {
+    "ten": "Nhân sâm bán hạ can khương thang",
+    "mau": [
+     "nhân sâm bán hạ can khương"
+    ],
+    "dinh_nghia": "Cổ phương phụ khoa ba vị: nhân sâm, bán hạ, can khương, thầy dùng cho nôn nghén hư hàn. Bán hạ sống độc; thai phụ không tự dùng. {42:1058}{42:1116}{42:1140}{42:1151}{42:1162}{50:446}{50:463}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đại thừa khí thang, tiểu thừa khí thang, điều vị thừa khí thang",
+    "mau": [
+     "tiểu thừa khí",
+     "điều vị thừa khí"
+    ],
+    "dinh_nghia": "Ba bài thừa khí của Trọng Cảnh đều có đại hoàng để tháo rỗng ruột. {51:107}"
+   },
+   {
+    "ten": "Cát cánh cam thảo thang",
+    "mau": [
+     "cát cánh cam thảo",
+     "cắt cánh cam thảo"
+    ],
+    "dinh_nghia": "Bài hai vị dùng cho phế ung, khạc ra mủ đặc. {11:907}{11:925}{51:1002}"
+   },
+   {
+    "ten": "Đại thừa khí thang",
+    "mau": [
+     "đại thừa khí"
+    ],
+    "dinh_nghia": "Cổ phương công hạ để chữa sốt do táo bón tích tụ ở đại trường. {37:952}{51:107}"
+   },
+   {
+    "ten": "Xạ can ma hoàng thang",
+    "mau": [
+     "xạ can ma hoàng"
+    ],
+    "dinh_nghia": "Kinh phương trị ho khò khè, có xạ can và ma hoàng. {52:92}{52:111}"
+   },
+   {
+    "ten": "Đại hoàng cam toại thang",
+    "mau": [
+     "đại hoàng cam toại"
+    ],
+    "dinh_nghia": "Kinh phương của Trọng Cảnh dùng đại hoàng với cam toại trị tích dịch; thầy hẹn giảng sau. Mạnh. {52:707}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tiểu sài hồ thang",
+    "mau": [
+     "tiểu sài hồ thang",
+     "tiểu sài hồ"
+    ],
+    "dinh_nghia": "Bài kinh phương lấy sài hồ làm chủ để hoà giải thiếu dương; nhân sâm trong bài hay thay bằng đảng sâm. {11:21}{13:1251}{50:661}{52:1305}{52:1319}"
+   },
+   {
+    "ten": "Triết thất thang (trạch tất thang)",
+    "mau": [
+     "triết thất thang",
+     "trạch tất thang"
+    ],
+    "dinh_nghia": "Cổ phương Kim quỹ dùng triết thất (mầm đại kích); thầy hẹn giảng sau. {53:477}"
+   },
+   {
+    "ten": "Đình lịch đại táo tả phế thang",
+    "mau": [
+     "đình lịch đại táo",
+     "cam toại bán hạ thang",
+     "cam toại bán hạ"
+    ],
+    "dinh_nghia": "Các bài xả dịch ở phế của Kim quỹ; thầy hẹn giảng sau. Đình lịch tử không dùng đơn độc. {51:798}{51:813}{51:827}{51:845}{53:879}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thập toàn đại bổ thang",
+    "mau": [
+     "thập toàn đại bổ"
+    ],
+    "dinh_nghia": "Bài đại bổ gồm tứ quân, tứ vật, nhục quế, hoàng kỳ; thầy dùng cho người kiệt sức hoàn toàn, không công phạt. {35:950}{35:983}{43:813}{49:1311}{53:618}"
+   },
+   {
+    "ten": "Ô mai hoàn",
+    "mau": [
+     "ô mai hoàn"
+    ],
+    "dinh_nghia": "Bài kinh phương tẩy giun; phối vị đắng, chua, cay: hoàng liên, ô mai, can khương. {19:743}{19:902}{53:741}"
+   },
+   {
+    "ten": "Bạch đầu ông thang",
+    "mau": [
+     "bạch đầu ông thang"
+    ],
+    "dinh_nghia": "Cổ phương trị xích lỵ, lỵ cấp hậu trọng: đi xong vẫn nóng rát, mót rặn; bạch đầu ông là chủ dược. {53:1497}{53:1649}{53:1659}{53:1682}{53:1791}{54:169}"
+   },
+   {
+    "ten": "Thập táo thang",
+    "mau": [
+     "thập táo thang"
+    ],
+    "dinh_nghia": "Bài công trục nước rất mạnh, có cam toại, đại kích; không dùng cam thảo để thuốc khỏi bị chậm lại. {11:844}{11:863}{51:813}{51:845}{52:707}{52:786}{52:800}{52:876}{52:909}{52:1085}{53:155}{53:399}{53:593}{53:618}{54:1103}{54:1321}{54:1509}{54:1532}{54:1551}{54:1569}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đại kiến trung thang",
+    "mau": [
+     "đại kiến trung thang"
+    ],
+    "dinh_nghia": "Kinh phương dùng thục tiêu, can khương, nhân sâm, ôn trung tán hàn; thục tiêu là vị chủ chốt. {55:474}"
+   },
+   {
+    "ten": "Tẩu mã thang",
+    "mau": [
+     "tẩu mã thang"
+    ],
+    "dinh_nghia": "Bài chứa ba đậu, vừa uống là ruột xả như ngựa chạy; thầy dùng khi thức ăn tắc từ họng tới hậu môn. Tắc ruột là cấp cứu. {54:1629}{54:1642}{54:1655}{54:1744}{54:1758}{55:0}{55:16}{55:249}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hoàng kỳ kiến trung thang",
+    "mau": [
+     "hoàng kỳ kiến trung"
+    ],
+    "dinh_nghia": "Cổ phương bổ khí có hoàng kỳ làm chủ. {19:1500}{49:1103}{55:474}"
+   },
+   {
+    "ten": "Vi cảnh thang",
+    "mau": [
+     "vi cảnh thang",
+     "vĩ kinh"
+    ],
+    "dinh_nghia": "Bài trong Thiên kim yếu phương của Tôn Tư Mạc, có đông qua nhân; thầy bổ sung vào Thương hàn Kim quỹ. {31:975}{31:987}{56:1602}"
+   },
+   {
+    "ten": "Tứ vật thang",
+    "mau": [
+     "tứ vật thang",
+     "tứ vật"
+    ],
+    "dinh_nghia": "Bốn vị bổ huyết hoạt huyết: đương quy, xuyên khung, thược dược, thục địa. {36:984}{36:1008}{49:1311}{56:1694}"
+   },
+   {
+    "ten": "Để đương thang",
+    "mau": [
+     "để đương thang",
+     "trĩ đương thang"
+    ],
+    "dinh_nghia": "Cổ phương Thương hàn dùng manh trùng, thuỷ điệt và các vị phá huyết cho ứ huyết nặng ở hạ tiêu. Có thai kiêng. {46:585}{46:754}{56:766}{56:788}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ma hoàng liên kiều xích tiểu đậu thang",
+    "mau": [
+     "ma hoàng liên kiều xích tiểu đậu"
+    ],
+    "dinh_nghia": "Kinh phương có liên kiều, ma hoàng, xích tiểu đậu, dùng khi biểu hàn kèm thấp nhiệt, vàng da. {54:427}{56:56}"
+   },
+   {
+    "ten": "Kha lê lặc tán",
+    "mau": [
+     "kha lê lặc tán"
+    ],
+    "dinh_nghia": "Cổ phương Kim quỹ dùng kha tử trị khí lỵ, đánh rắm dồn dập khi hạ lỵ. {57:1081}{57:1110}"
+   },
+   {
+    "ten": "Chi chu tán",
+    "mau": [
+     "chi chu tán"
+    ],
+    "dinh_nghia": "Cổ phương dùng nhện trị sán khí, thoát vị bẹn. Thoát vị nghẹt là cấp cứu. {57:1493}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đương quy xích tiểu đậu tán",
+    "mau": [
+     "đương quy xích tiểu đậu"
+    ],
+    "dinh_nghia": "Cổ phương trừ thấp cho trĩ, vùng hậu môn ẩm ướt dính nhớt. {30:274}{57:1612}"
+   },
+   {
+    "ten": "Phục linh nhung diêm thang",
+    "mau": [
+     "nhung diên",
+     "nhung diêm",
+     "phục linh nhung"
+    ],
+    "dinh_nghia": "Cổ phương dùng phục linh với thanh diêm, thầy nhắc để phòng sỏi thận cùng nấu ăn dùng muối mỏ. Chưa có bằng chứng. {47:1345}{47:1357}{57:925}"
+   },
+   {
+    "ten": "Khổ tửu thang",
+    "mau": [
+     "khổ tửu thang",
+     "khổ tử thang"
+    ],
+    "dinh_nghia": "Cổ phương Kim quỹ: bán hạ phối lòng trắng trứng và giấm thông họng sưng. {50:744}{50:761}{57:1187}{57:1196}"
+   },
+   {
+    "ten": "Vương bất lưu hành tán",
+    "mau": [
+     "vương bất lưu hành"
+    ],
+    "dinh_nghia": "Kinh phương trong Kim quỹ; thầy nói có vị 'thang trạch tả diệp' nay không ai nhận diện nên bỏ qua. {58:919}{58:938}"
+   },
+   {
+    "ten": "Bạch hổ thang",
+    "mau": [
+     "bạch hổ thang",
+     "bạch hổ"
+    ],
+    "dinh_nghia": "Cổ phương lấy thạch cao làm chủ, thanh đại nhiệt dương minh. Thầy dùng liều rất lớn. {33:459}{33:618}{33:683}{33:1176}{41:394}{51:365}{58:1419}{58:1428}"
+   },
+   {
+    "ten": "Chi tử đậu xị thang",
+    "mau": [
+     "chi tử đậu xị",
+     "chỉ tử đậu xị"
+    ],
+    "dinh_nghia": "Cổ phương lấy chi tử làm chủ, trị bứt rứt tâm phiền, mất ngủ sau đại bệnh. {42:1410}{42:1429}{42:1440}{57:574}{57:587}{58:768}{58:778}"
+   },
+   {
+    "ten": "Tuyền phúc hoa đại giả thạch thang",
+    "mau": [
+     "tuyền phúc hoa đại giả",
+     "tuyển phúc hoa đại giả",
+     "đại giả thạch thang",
+     "toàn phúc đại giả"
+    ],
+    "dinh_nghia": "Cổ phương giáng vị khí, dùng tuyền phúc hoa và đại giả thạch cho trào ngược axit, nôn. {47:724}{47:820}{47:948}{51:1562}{51:1612}{51:1630}{58:1518}"
+   },
+   {
+    "ten": "Cam mạch đại táo thang",
+    "mau": [
+     "cam mạch đại táo"
+    ],
+    "dinh_nghia": "Cam thảo, hồng táo, tiểu mạch; thầy dùng cho phụ nữ hốt hoảng, thấy ma, khóc không lý do (tạng táo). Cần khám tâm thần. {59:1261}{59:1285}{59:1301}{59:1322}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hoàng thổ thang",
+    "mau": [
+     "hoàng thổ thang"
+    ],
+    "dinh_nghia": "Bài dùng táo tâm thổ trị xuất huyết dạ dày, phân đen. Xuất huyết dạ dày là cấp cứu. {59:1437}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hoàng liên tán",
+    "mau": [
+     "hoàng liên tán"
+    ],
+    "dinh_nghia": "Bài Kinh phương đã thất truyền; thầy thay bằng thăng ma sắc lấy nước thêm hoàng liên, súc miệng. {59:318}{59:330}{59:341}"
+   },
+   {
+    "ten": "Hoàng liên a giao thang",
+    "mau": [
+     "hoàng liên a giao"
+    ],
+    "dinh_nghia": "Cổ phương trong Kim quỹ trị mất ngủ do tâm huyết hư, hư phiền. {28:600}{28:613}{59:58}{59:80}{59:94}{59:176}"
+   },
+   {
+    "ten": "Đương quy tứ nghịch thang",
+    "mau": [
+     "đương quy tứ nghịch"
+    ],
+    "dinh_nghia": "Cổ phương có tế tân, dùng khi tay chân đau nhức, gặp lạnh thì đau tăng. {17:494}{17:507}{59:765}{59:783}"
+   }
+  ]
+ },
+ {
+  "nhom": "Bệnh chứng",
+  "muc": [
+   {
+    "ten": "Cự án",
+    "mau": [
+     "cự án"
+    ],
+    "dinh_nghia": "Bụng ấn vào thì đau, người bệnh gạt tay ra; dấu hiệu bên trong có tích trệ thực. {8:228}{8:252}"
+   },
+   {
+    "ten": "Thực chứng",
+    "mau": [
+     "thực chứng",
+     "biểu thực",
+     "lý thực"
+    ],
+    "dinh_nghia": "Có thứ bị bế lại bên trong: mồ hôi không ra là biểu thực, phân tắc trong ruột là lý thực. {9:150}{9:198}"
+   },
+   {
+    "ten": "Cốt chưng",
+    "mau": [
+     "cốt chưng",
+     "cố trưng"
+    ],
+    "dinh_nghia": "Nóng hâm hấp từ trong xương, người gầy, ăn nhiều không béo, họng khô môi nẻ. {12:909}{12:939}"
+   },
+   {
+    "ten": "Bán biểu bán lý",
+    "mau": [
+     "bán biểu bán lý"
+    ],
+    "dinh_nghia": "Vùng nằm giữa ngoài và trong, thuộc thiếu dương; bệnh ở đây thường lúc nóng lúc lạnh, dùng sài hồ. {13:1251}{13:1267}{13:1409}"
+   },
+   {
+    "ten": "Nghịch kinh",
+    "mau": [
+     "nghịch kinh"
+    ],
+    "dinh_nghia": "Đến kỳ kinh mà máu không xuống dưới, lại chảy ra đường mũi. {13:278}{13:308}"
+   },
+   {
+    "ten": "Hàn nhiệt thác tạp",
+    "mau": [
+     "hàn nhiệt thác tạp"
+    ],
+    "dinh_nghia": "Hàn và nhiệt cùng có trên một người bệnh; phải dùng vị đại hàn cùng vị đại nhiệt. {16:1155}{16:1169}"
+   },
+   {
+    "ten": "Đau đầu theo sáu kinh",
+    "mau": [
+     "đầu thống"
+    ],
+    "dinh_nghia": "Chọn thuốc theo kinh: thái dương dùng khương hoạt, dương minh bạch chỉ, thiếu dương sài hồ, thiếu âm tế tân, quyết âm xuyên khung. {17:555}{17:568}"
+   },
+   {
+    "ten": "Hoàng hãn",
+    "mau": [
+     "hoàng hãn"
+    ],
+    "dinh_nghia": "Mồ hôi vàng làm ố áo, do ra mồ hôi rồi gặp nước lạnh; dùng hoàng kỳ. {20:385}{20:402}{20:451}"
+   },
+   {
+    "ten": "Hoàng đản (vàng da)",
+    "mau": [
+     "hoàng đản",
+     "dương hoàng",
+     "âm hoàng"
+    ],
+    "dinh_nghia": "Da và mắt vàng; vàng do gan mật thì dùng nhân trần, vàng do thiếu máu phải bổ huyết. Dương hoàng và âm hoàng khác nhau. {22:1440}{22:1465}{22:1560}"
+   },
+   {
+    "ten": "Viêm xoang",
+    "mau": [
+     "viêm xoang",
+     "viêm mũi"
+    ],
+    "dinh_nghia": "Niêm mạc mũi xoang viêm, nghẹt mũi, chảy dịch; theo thầy chữa từ phế bằng tân di, xương bồ. Sốt cao, sưng quanh mắt cần khám. {26:424}{26:547}{26:564}"
+   },
+   {
+    "ten": "Đại phong liệt tật (phong cùi)",
+    "mau": [
+     "phong cùi",
+     "đại phong"
+    ],
+    "dinh_nghia": "Bệnh phong Hansen, lở loét, rụng lông mày; xưa dùng nhọt ong phối thuốc độc. Nay chữa khỏi bằng thuốc đa hoá trị liệu. {29:644}{29:670}{29:691}"
+   },
+   {
+    "ten": "Hen suyễn (khó hít vào, khó thở ra)",
+    "mau": [
+     "hen suyễn",
+     "khó hít vào",
+     "khó thở ra"
+    ],
+    "dinh_nghia": "Khó hít vào thì thầy bổ thận và dùng từ thạch; khó thở ra thì bệnh ở phế. Không tự ngừng thuốc xịt corticoid. {33:1476}{33:1496}{33:1516}{33:1527}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Cương kính",
+    "mau": [
+     "cương kính",
+     "nhu kính"
+    ],
+    "dinh_nghia": "Co giật, ưỡn cong lưng, cứng gáy; tân dịch không lên não theo lời thầy; cát căn trong bài nền. Cấp cứu. {34:1407}{34:1443}{34:1493}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Giãn tĩnh mạch chân",
+    "mau": [
+     "giãn tĩnh mạch"
+    ],
+    "dinh_nghia": "Búi tĩnh mạch ngoằn ngoèo ở chân; thầy dùng bạch thược một lạng. Cần siêu âm Doppler. {36:549}{36:561}{36:795}{36:829}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lâm chứng",
+    "mau": [
+     "lâm chứng",
+     "thạch lâm",
+     "sa lâm",
+     "nhiệt lâm"
+    ],
+    "dinh_nghia": "Tiểu buốt, rắt, đỏ sẫm, sỏi; thầy dùng cù mạch, cấm phát hãn. Cần khám vì có thể nhiễm trùng, sỏi. {36:1284}{36:1320}{36:1334}{36:1423}"
+   },
+   {
+    "ten": "Tâm hạ bĩ",
+    "mau": [
+     "tâm hạ bĩ"
+    ],
+    "dinh_nghia": "Vùng dưới xương ức đầy tức khó chịu, hay kèm nôn; do tà ở biểu bị công hạ sớm hãm vào; hoàng cầm giáng nghịch. {38:588}{38:604}{38:641}{38:674}"
+   },
+   {
+    "ten": "Dương cường không hạ",
+    "mau": [
+     "dương cường"
+    ],
+    "dinh_nghia": "Dương vật cương mãi không hạ, thầy dặn kiêng dâm dương hoắc; cương đau kéo dài là cấp cứu. {38:118}{38:131}{38:143}{38:214}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Viêm ruột thừa và viêm phúc mạc",
+    "mau": [
+     "viêm ruột thừa",
+     "viêm phúc mạc",
+     "tràn ung"
+    ],
+    "dinh_nghia": "Ruột thừa hoá mủ, vỡ thành áp xe, viêm phúc mạc (thủng ruột, vỡ túi mật); thầy dùng bại tương thảo. Cần cấp cứu ngoại khoa. {38:1691}{38:1745}{39:0}{39:167}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thực thống, hư thống",
+    "mau": [
+     "thực thống",
+     "hư thống"
+    ],
+    "dinh_nghia": "Thực thống đau dữ dội, ấn vào đau thêm. Hư thống đau âm ỉ, xoa ấn thì dễ chịu. {14:1030}{14:1060}{39:453}{39:468}{39:503}"
+   },
+   {
+    "ten": "Đại tiện ra máu",
+    "mau": [
+     "đại tiện ra máu",
+     "tịnh huyết",
+     "viễn huyết"
+    ],
+    "dinh_nghia": "Máu tươi lẫn gần hậu môn thường từ trĩ; phân đen là máu từ dạ dày. Dùng địa du để cầm máu; cần khám tìm nguyên nhân. {40:614}{40:626}{40:638}{40:649}{40:671}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bế kinh (nguyệt bế)",
+    "mau": [
+     "bế kinh",
+     "nguyệt bế"
+    ],
+    "dinh_nghia": "Đột ngột mất kinh ở tuổi sinh đẻ do ứ huyết, thầy dùng thổ qua căn. Mãn kinh tự nhiên khoảng 49 tuổi thì không dùng. {40:343}{40:371}{40:415}{40:431}{40:449}"
+   },
+   {
+    "ten": "Phong chẩn (mẩn ngứa)",
+    "mau": [
+     "phong chẩn",
+     "đan độc"
+    ],
+    "dinh_nghia": "Nổi mẩn ngứa khi gặp gió, uống rượu, ăn tôm cua; thầy dùng phù bình. Kèm sưng môi mặt, khó thở là cấp cứu. {40:62}{40:84}{40:98}{40:145}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Sa dạ dày",
+    "mau": [
+     "sa dạ dày"
+    ],
+    "dinh_nghia": "Dạ dày chùng xuống, thầy cho ngô thù du một tiền là trở lại vị trí. Chưa có bằng chứng. {42:263}{42:335}{42:346}{42:556}"
+   },
+   {
+    "ten": "Tâm phiền",
+    "mau": [
+     "tâm phiền",
+     "ao nông",
+     "bứt rứt"
+    ],
+    "dinh_nghia": "Trong lòng bứt rứt, bồn chồn, khó ngủ; thầy dùng chi tử, chi tử đậu xị thang. {42:1263}{42:1351}{42:1410}{42:1429}"
+   },
+   {
+    "ten": "Nghịch khí",
+    "mau": [
+     "nghịch khí"
+    ],
+    "dinh_nghia": "Khí bốc ngược lên do đại tràng mất nhu động; thầy dùng hậu phác để hạ khí. {43:237}{43:254}{43:272}{43:283}"
+   },
+   {
+    "ten": "Di tinh",
+    "mau": [
+     "di tinh"
+    ],
+    "dinh_nghia": "Xuất tinh không tự chủ, mộng tinh; thầy dùng sơn thù du, kể cả ở trẻ khoẻ mạnh. {43:670}{43:764}"
+   },
+   {
+    "ten": "Co giật và động kinh",
+    "mau": [
+     "co giật",
+     "động kinh",
+     "co quắp"
+    ],
+    "dinh_nghia": "Cơ co rút bất thường do u não, chấn thương não, động kinh; thầy dùng linh dương giác. Co giật là cấp cứu. {44:644}{44:651}{44:669}{44:689}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Loét do nằm lâu (loét tì đè)",
+    "mau": [
+     "loét do nằm lâu",
+     "loét tì đè",
+     "thịt hoại tử"
+    ],
+    "dinh_nghia": "Vết loét sâu ở lưng, mông người nằm lâu; thầy dùng lộ phong phòng, hùng hoàng làm sạch thịt hoại tử. Cần chăm sóc chuyên khoa. {45:70}{45:80}{45:94}{45:107}{45:122}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bí tiểu",
+    "mau": [
+     "bí tiểu"
+    ],
+    "dinh_nghia": "Không đi tiểu được, rất đau, nguy hiểm sau một ngày; thầy dùng thạch long tử. Cần cấp cứu, đặt ống thông. {46:320}{46:351}{46:376}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Can huyết lao",
+    "mau": [
+     "can huyết lao",
+     "huyết lao"
+    ],
+    "dinh_nghia": "Hư lao do huyết khô ứ đọng, mệt làm là kiệt sức, cẳng chân khô sần vảy cá; thầy dùng địa biệt trùng. {46:1061}{46:1078}"
+   },
+   {
+    "ten": "Cơ phu giáp thác (da vảy cá)",
+    "mau": [
+     "cơ phu giáp thác",
+     "vảy cá"
+    ],
+    "dinh_nghia": "Da cẳng chân khô nhám như vảy cá, vỗ rơi vảy trắng, từ Tam âm giao trở lên; thầy cho là ứ huyết lâu năm. {45:1145}{45:1166}{45:1178}{46:1078}"
+   },
+   {
+    "ten": "Trào ngược axit",
+    "mau": [
+     "trào ngược axit",
+     "axit dạ dày",
+     "ợ chua"
+    ],
+    "dinh_nghia": "Axit dạ dày lên thực quản; thầy cho do đường tinh luyện, dùng đại giả thạch và cắt đồ ngọt. Nuốt vướng, sụt cân cần nội soi. {47:702}{47:793}{47:805}{47:838}{47:948}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Sỏi thận và sỏi mật",
+    "mau": [
+     "sỏi thận",
+     "sỏi mật",
+     "sỏi túi mật"
+    ],
+    "dinh_nghia": "Thầy cho giấm ngừa sỏi mật, thanh diêm làm sạch sỏi thận; chưa có bằng chứng. Phòng sỏi thận cần uống đủ nước. {47:1146}{47:1162}{47:1181}{47:1195}{47:1212}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ung thư máu",
+    "mau": [
+     "ung thư máu",
+     "bệnh bạch cầu",
+     "bạch cầu"
+    ],
+    "dinh_nghia": "Thầy cho sinh phụ tử bồi đốc mạch, ấn đau huyệt Linh Đài (đốt lưng 6) là dấu; chưa có bằng chứng. Cần huyết đồ và chuyên khoa. {48:486}{48:497}{48:514}{48:525}{48:1440}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Vắc xin viêm gan B (lời thầy phản đối)",
+    "mau": [
+     "vắc xin",
+     "tiêm phòng",
+     "viêm gan b"
+    ],
+    "dinh_nghia": "Thầy cho vắc xin gây vẹo cột sống và xơ cứng rải rác. Không có bằng chứng; vắc xin giúp phòng viêm gan B và ung thư gan. {44:337}{44:351}{44:372}{44:393}{48:1002}{48:1014}{48:1030}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Viêm khớp dạng thấp (biến dạng)",
+    "mau": [
+     "viêm khớp dạng thấp",
+     "phong thấp",
+     "biến dạng khớp",
+     "tay co quắp"
+    ],
+    "dinh_nghia": "Khớp tay sưng, đau, biến dạng; thầy dùng ô đầu quế chi thang và kể bà cụ khỏi sau hai tuần. Cần điều trị chuyên khoa. {49:819}{49:831}{49:850}{49:1603}{49:1642}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hư lao",
+    "mau": [
+     "hư lao"
+    ],
+    "dinh_nghia": "Cơ thể suy kiệt, sinh hư nhiệt khó bồi bổ: tứ vật bốc hoả, thập toàn táo bón, lục vị vô hiệu; thầy dùng thiên hùng. {49:1293}{49:1311}{49:1332}"
+   },
+   {
+    "ten": "Nhiễm độc niệu và suy thận",
+    "mau": [
+     "nhiễm độc niệu",
+     "niệu độc",
+     "suy thận",
+     "chạy thận",
+     "lọc máu"
+    ],
+    "dinh_nghia": "Suy thận nặng làm mặt xám đen, mất cảm giác muốn tiểu; thầy dùng sinh phụ tử một củ và bảo dừng chạy thận khi tự tiểu được. Không bỏ lọc máu theo lời thầy. {48:1473}{48:1501}{48:1568}{48:1595}{48:1720}{48:1735}{48:1746}{49:1142}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nôn nghén",
+    "mau": [
+     "nôn nghén",
+     "thai nghén nôn mửa"
+    ],
+    "dinh_nghia": "Nôn mửa nặng khi mang thai, thầy dùng nhân sâm bán hạ can khương. Gây mất nước, cần khám sản. {42:1058}{42:1073}{42:1083}{42:1116}{50:446}{50:839}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nội lậu",
+    "mau": [
+     "nội lậu"
+    ],
+    "dinh_nghia": "Xuất huyết rỉ rả trong cơ thể, người bệnh nói như có vòi nước nhỏ giọt; thầy dùng cát cánh. Cần tìm nguồn chảy máu. {51:1172}{51:1189}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Sốt rét",
+    "mau": [
+     "sốt rét"
+    ],
+    "dinh_nghia": "Lúc nóng lúc lạnh, nôn tả; xưa dùng thường sơn miêu. Thầy nói chứa quinine gấp 100 lần, không đúng. Cần xét nghiệm, thuốc chuẩn. {52:313}{52:337}{52:356}{52:405}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Viêm amidan",
+    "mau": [
+     "amidan",
+     "viêm amidan"
+    ],
+    "dinh_nghia": "Thầy nói hạ khô thảo nấu trứng chỉ phòng, không trị cơn cấp; chê Tây y cắt amidan. Không bỏ tiêm chủng. {54:771}{54:793}{54:806}{54:845}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Viêm đại tràng nặng (tiêu chảy máu nước)",
+    "mau": [
+     "viêm đại tràng",
+     "đóng bỉm"
+    ],
+    "dinh_nghia": "Tiêu chảy dữ dội lẫn máu nước, phải đóng bỉm; thầy dùng bạch đầu ông phối xích thạch chi, vũ dư lương. Cần nội soi và bù nước. {54:108}{54:125}{54:136}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Rắn cắn",
+    "mau": [
+     "rắn cắn",
+     "rắn chuông",
+     "rắn cạp nia"
+    ],
+    "dinh_nghia": "Tảo hưu, xà hàm xưa dùng trị; nay đưa thẳng đến Tây y. Rắn cắn cần huyết thanh kháng nọc. {54:460}{54:483}{54:655}{52:234}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tràn dịch lồng ngực và màng phổi",
+    "mau": [
+     "dịch màng phổi",
+     "tràn dịch",
+     "tích dịch lồng ngực"
+    ],
+    "dinh_nghia": "Thầy dùng cam toại, nguyên hoa, đại kích, thập táo thang; thuốc tống nước mạnh. Tràn dịch nặng cần chọc hút. {52:707}{52:737}{52:909}{52:1021}{53:843}{54:1103}{54:1321}{54:1380}{54:1509}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bướu cổ (anh lưu)",
+    "mau": [
+     "bướu cổ",
+     "anh lưu"
+    ],
+    "dinh_nghia": "Cổ sưng to do thiếu i-ốt hoặc khối cứng ở cổ; thầy dùng hải tảo, côn bố. Cần khám tuyến giáp. {40:900}{40:918}{40:1062}{40:1320}{40:1359}{53:1766}{54:696}{54:865}{54:883}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Rò hậu môn và trĩ lòi dom",
+    "mau": [
+     "rò hậu môn",
+     "trĩ lậu",
+     "lòi dom"
+    ],
+    "dinh_nghia": "Mụn nhọt hậu môn loét không khép miệng; thầy xông khói hùng hoàng và táo giáp; cần khám hậu môn trực tràng. {55:811}{55:825}{55:863}{55:920}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đau do ung thư",
+    "mau": [
+     "đau do ung thư",
+     "giảm đau ung thư"
+    ],
+    "dinh_nghia": "Thầy dùng ngũ linh chi phối diên hồ sách, ví như morphin; đau ung thư cần kiểm soát chuyên khoa. {55:1168}{55:1187}{55:1199}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hội chứng Tourette (tật máy cơ)",
+    "mau": [
+     "tourette",
+     "tật máy cơ"
+    ],
+    "dinh_nghia": "Trẻ lắc đầu, nhún vai, chớp mắt, nói tục không kiểm soát; thầy dùng xà thoái, chê Tây y. Cần khám thần kinh. {56:210}{56:242}{56:332}{56:343}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Nuốt phải đỉa",
+    "mau": [
+     "nuốt đỉa",
+     "đỉa chui"
+    ],
+    "dinh_nghia": "Xưa dùng nước bùn trộn hùng hoàng, long nhãn bọc dầu vừng, âm dương thuỷ; nay cần đến cơ sở y tế. {56:867}{56:887}{56:922}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thai chết lưu",
+    "mau": [
+     "thai chết lưu",
+     "đoạn thai"
+    ],
+    "dinh_nghia": "Thai chết trong bụng; xưa dùng thuốc tuấn hạ tống thai (ba đậu, đại kích). Ngày nay là cấp cứu sản khoa. {53:317}{53:338}{53:359}{55:169}{55:184}{56:656}{56:850}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Phế ung và đờm bọt",
+    "mau": [
+     "phế ung",
+     "đờm bọt",
+     "áp xe phổi"
+    ],
+    "dinh_nghia": "Phổi hoá mủ, ngực đau, khạc mủ hoặc bọt; thầy dùng cát cánh, nam tinh. Cần chụp phổi, kháng sinh. {51:936}{51:960}{51:973}{51:987}{51:1089}{51:1189}{56:1602}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Mụn trứng cá do thuốc",
+    "mau": [
+     "mụn bọc",
+     "mụn trứng cá"
+    ],
+    "dinh_nghia": "Thầy nói đào nhân, hạnh nhân quá nhiều gây thượng hoả nổi mụn; giác hơi hút mủ. Không tự giác hơi. {57:60}{57:77}{57:93}{57:108}{57:120}{57:499}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lao phổi",
+    "mau": [
+     "lao phổi"
+    ],
+    "dinh_nghia": "Thầy kể chuyện ăn hạnh nhân tươi khỏi lao phổi thời kháng Nhật. Lao phổi cần thuốc kháng lao theo phác đồ. {57:240}{57:255}{57:353}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Sán khí (thoát vị bẹn)",
+    "mau": [
+     "sán khí",
+     "thoát vị bẹn"
+    ],
+    "dinh_nghia": "Đau tức vùng bẹn, tinh hoàn; dùng chi chu tán, ngũ linh chi. Thoát vị nghẹt đau, nôn cần mổ cấp cứu. {55:1199}{55:1245}{57:1493}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thiếu máu (theo lời thầy)",
+    "mau": [
+     "thiếu máu"
+    ],
+    "dinh_nghia": "Thầy cho thiếu máu do ứ huyết, dương không nhập âm; dọn ứ thì sinh máu; cần tìm nguyên nhân thật (thiếu sắt, B12, mất máu). {56:1694}{56:1717}{56:1731}{56:1744}{56:1760}{57:0}{57:13}{57:28}{57:37}{57:51}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Trĩ",
+    "mau": [
+     "bệnh trĩ",
+     "trĩ nội",
+     "trĩ ngoại"
+    ],
+    "dinh_nghia": "Búi tĩnh mạch hậu môn phồng, hay gặp ở người ngồi nhiều; cao hòe thực bôi hoặc đặt. Ra máu cần khám loại trừ ung thư. {25:71}{25:115}{25:250}{40:614}{40:658}{40:792}{40:810}{44:1132}{44:1156}{44:1240}{55:825}{55:920}{57:1598}{57:1612}"
+   },
+   {
+    "ten": "Trúng phong",
+    "mau": [
+     "trúng phong",
+     "thiên phong"
+    ],
+    "dinh_nghia": "Đột ngột sốt, hôn mê, bất tỉnh, liệt nửa người; thầy dùng bạch vi. Là đột quỵ, cần gọi cấp cứu. {39:1652}{39:1669}{39:1761}{57:1395}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Giun sán",
+    "mau": [
+     "giun đũa",
+     "sán dây",
+     "thốn bạch trùng",
+     "giun sán"
+    ],
+    "dinh_nghia": "Bụng to ở trẻ, ngứa hậu môn đêm; thuốc diệt giun làm giun theo phân ra; thầy kể dấu hiệu nướu, lòng trắng mắt không có cơ sở. {53:686}{53:717}{53:798}{53:1319}{53:1331}{53:1352}{55:1520}{55:1746}{55:1765}{57:1531}{57:1544}"
+   },
+   {
+    "ten": "Thống kinh",
+    "mau": [
+     "thống kinh"
+    ],
+    "dinh_nghia": "Đau bụng kinh; thầy nói do hàn ở tử cung, dùng ngải diệp, phụ tử chế, tế tân; đau dữ dội cần tìm nguyên nhân (lạc nội mạc, u xơ). {58:141}{58:154}{58:162}{58:175}{58:181}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Họng vướng như có dị vật (khí trệ)",
+    "mau": [
+     "vướng như có dị vật",
+     "họng có dị vật"
+    ],
+    "dinh_nghia": "Họng lúc nào cũng vướng, khạc không ra, không có đàm; thầy gọi là khí trệ, dùng tử tô. Vướng kéo dài, khó nuốt, sụt cân cần soi. {58:251}{58:264}{58:291}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tiêu khát",
+    "mau": [
+     "tiêu khát"
+    ],
+    "dinh_nghia": "Khát nước dữ dội, uống nhiều vẫn không đỡ; dùng lý căn bạch bì. Khát và tiểu nhiều cần đo đường huyết vì có thể là đái tháo đường. {58:1650}{58:1678}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lở ngứa thành mảng (tên nghe không chắc)",
+    "mau": [
+     "hắc tơ"
+    ],
+    "dinh_nghia": "Tên nghe là 'hắc tơ'; thầy nói ngải diệp nấu giấm bôi ngoài. Nấm da cần thuốc chống nấm; giấm nóng làm rát da. {58:99}{58:118}{58:128}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ngộ độc kim loại nặng",
+    "mau": [
+     "ngộ độc kim loại",
+     "giải độc ngũ kim"
+    ],
+    "dinh_nghia": "Thầy nói dùng thạch lưu huỳnh sổ độc; không phải thuốc giải. Ngộ độc kim loại nặng cần cấp cứu. {58:858}{58:874}{58:890}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Bôn đồn",
+    "mau": [
+     "bôn đồn"
+    ],
+    "dinh_nghia": "Tim đập thình thịch, hoảng hốt, nóng cuồn cuộn từ bụng dưới xông lên ngực; dùng quế chi. {23:1744}{23:1779}{58:1678}{58:1697}"
+   },
+   {
+    "ten": "Ung thư gan và nút mạch",
+    "mau": [
+     "ung thư gan",
+     "nút mạch"
+    ],
+    "dinh_nghia": "Thầy phản đối nút mạch, nói thuốc không vào được; thực tế nút mạch hoá chất là điều trị chuẩn. {49:228}{49:239}{49:251}{49:266}{49:285}{57:1361}{58:572}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Cholesterol (theo lời thầy)",
+    "mau": [
+     "cholesterol"
+    ],
+    "dinh_nghia": "Thầy nói cholesterol cao nghĩa là không ung thư, đừng uống thuốc hạ mỡ máu; sai. Cholesterol cao tăng nguy cơ tim mạch. {59:192}{59:206}{59:222}{59:241}{59:260}{59:275}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Thiên phao thương (bọng nước bẩm sinh)",
+    "mau": [
+     "thiên phao thương"
+    ],
+    "dinh_nghia": "Trẻ bẩm sinh da lở loét mủ khi chạm. Thầy kể chôn trẻ trong đất sạch; rất nguy hiểm, cần chăm sóc chuyên khoa. {59:1464}{59:1482}{59:1497}{59:1506}{59:1527}{59:1543}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Xuất huyết dạ dày",
+    "mau": [
+     "xuất huyết dạ dày",
+     "viễn huyết"
+    ],
+    "dinh_nghia": "Nôn ra máu, đi ngoài phân đen (viễn huyết) từ dạ dày; thầy dùng táo tâm thổ. Là cấp cứu. {59:1390}{59:1422}{59:1437}{59:1566}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Đảo kinh",
+    "mau": [
+     "đảo kinh",
+     "kinh nguyệt đi ngược"
+    ],
+    "dinh_nghia": "Kinh nguyệt đi ngược chảy ra mũi; dùng đan sâm, ích mẫu thảo, xung uý tử với uất kim. Chảy máu mũi lặp lại cần khám. {59:652}{59:669}{59:680}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Tạng táo (phụ nữ khóc, hoảng hốt)",
+    "mau": [
+     "tạng táo"
+    ],
+    "dinh_nghia": "Phụ nữ hốt hoảng, khóc không lý do, thấy ma; thầy dùng cam mạch đại táo thang. Cần khám tâm thần, loại trừ trầm cảm. {59:1285}{59:1301}{59:1322}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Lở loét miệng",
+    "mau": [
+     "lở loét niêm mạc miệng",
+     "lở loét từ miệng"
+    ],
+    "dinh_nghia": "Thầy nói loét lan từ miệng ra ngoài thì nhẹ, từ chân tay dồn vào miệng thì nguy; súc miệng thăng ma, hoàng liên. Kéo dài cần khám. {59:295}{59:318}{59:330}{59:341}{59:353}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hung tý",
+    "mau": [
+     "hung tý"
+    ],
+    "dinh_nghia": "Ngực đau, tức, bế tắc; thầy dùng qua lâu thực. Có thể là bệnh tim nặng, cần khám cấp cứu. {35:273}{35:385}{35:513}{59:918}{59:932}{59:946}{59:1006}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Cổ trướng",
+    "mau": [
+     "cổ trướng"
+    ],
+    "dinh_nghia": "Bụng chướng to do tích dịch trong ổ bụng, hay gặp ở xơ gan. Cần khám tìm nguyên nhân; xem cảnh báo về phân gà. {28:803}{28:941}{52:550}{52:589}{52:1128}{58:903}{58:919}{59:745}"
+   },
+   {
+    "ten": "Thổ huyết, ho ra máu",
+    "mau": [
+     "thổ huyết",
+     "ho ra máu",
+     "khái huyết"
+    ],
+    "dinh_nghia": "Thầy cho là do hàn nặng và dùng can khương; thực tế là cấp cứu, cần tìm nguyên nhân. {34:669}{34:685}{34:736}{34:780}{52:1441}{52:1474}{52:1541}{57:240}{57:467}{57:484}{57:1271}{58:572}{58:589}{58:599}{59:1109}{59:1390}{59:1422}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Ung thư vú",
+    "mau": [
+     "ung thư vú",
+     "nhũ nham"
+    ],
+    "dinh_nghia": "Thầy cho khối cứng ở vú do sữa cũ ứ đọng, dùng thông thảo, lộ phong phòng, biệt giáp. Chưa có bằng chứng; cần siêu âm, nhũ ảnh. {36:381}{36:398}{44:1507}{44:1515}{44:1526}{44:1631}{45:248}{45:260}{45:380}{55:1106}{55:1119}{58:840}{59:222}",
+    "canh_bao": true
+   },
+   {
+    "ten": "Hàn lỵ và nhiệt lỵ",
+    "mau": [
+     "hàn lỵ",
+     "nhiệt lỵ"
+    ],
+    "dinh_nghia": "Nhiệt lỵ: phân hôi, chua hăng, dùng hoàng cầm. Hàn lỵ: phân không hôi, còn nguyên thức ăn, kiêng hoàng cầm. {38:307}{38:327}{38:336}{38:347}{53:1568}{53:1583}{53:1595}{54:80}{54:108}{59:379}"
+   },
+   {
+    "ten": "Khối u phát triển chậm, chụp chiếu (theo lời thầy)",
+    "mau": [
+     "hộp đen",
+     "chụp CT scan"
+    ],
+    "dinh_nghia": "Thầy nói khối u mười năm mới to, động vào là di căn, đừng chụp CT, MRI. Sai và nguy hiểm: phát hiện sớm tăng khả năng chữa khỏi. {58:1518}{58:1531}{58:1544}{58:1554}{58:1571}{58:1584}{58:1596}{60:14}{60:32}{60:41}{60:59}{60:70}{60:168}{60:182}{60:206}",
+    "canh_bao": true
+   }
+  ]
+ },
+ {
+  "nhom": "Kinh điển và sách",
+  "muc": [
+   {
+    "ten": "Kinh phương",
+    "mau": [
+     "kinh phương"
+    ],
+    "dinh_nghia": "Các bài thuốc cổ mà Trương Trọng Cảnh phát huy. Thầy gọi là phương thang tuyệt đối: đúng bệnh thì một thang đã chuyển. {1:39}{1:465}{2:105}"
+   },
+   {
+    "ten": "Thái Lô Dược Lục",
+    "mau": [
+     "thái lô dược lục"
+    ],
+    "dinh_nghia": "Sách thuốc mà Trương Trọng Cảnh dựa vào, nay đã thất truyền. {1:82}{1:93}"
+   },
+   {
+    "ten": "Trương Trọng Cảnh",
+    "mau": [
+     "trương trọng cảnh"
+    ],
+    "dinh_nghia": "Thầy thuốc đời Hán gắn với Thương Hàn và Kim Quỹ; theo thầy Nghê, ông là người phát huy kinh phương chứ không sáng lập. {1:39}"
+   },
+   {
+    "ten": "Phái Ôn bệnh",
+    "mau": [
+     "phái ôn bệnh",
+     "ôn bệnh phái"
+    ],
+    "dinh_nghia": "Dòng y học phương Nam chuyên về bệnh ôn nhiệt. Thầy hay phê phán là dùng thuốc quá nhẹ, không dám trục tích trệ. {5:23}{5:39}"
+   },
+   {
+    "ten": "Thượng kinh và Trung kinh",
+    "mau": [
+     "thượng kinh",
+     "trung kinh"
+    ],
+    "dinh_nghia": "Thượng kinh nguyên bản 120 vị để dưỡng sinh; Trung kinh 120 vị có thuốc độc để chữa bệnh. {31:109}{31:1386}{31:1397}"
+   },
+   {
+    "ten": "Bão Phác Tử (Cát Hồng)",
+    "mau": [
+     "bảo pháp tử",
+     "bão phác tử",
+     "cát hồng"
+    ],
+    "dinh_nghia": "Sách luyện đan của Cát Hồng; chứa bài Kim dịch đan. {32:1459}{32:1481}{32:1561}"
+   },
+   {
+    "ten": "Quyển Hạ (hạ phẩm)",
+    "mau": [
+     "quyển hạ",
+     "hạ phẩm",
+     "tá sứ"
+    ],
+    "dinh_nghia": "125 vị tá sứ, nhiều độc, trị bệnh hiểm, không uống lâu; Trọng Cảnh dùng nhiều. {47:238}{47:260}{47:285}"
+   },
+   {
+    "ten": "Bản Thảo Cương Mục",
+    "mau": [
+     "bản thảo cương mục"
+    ],
+    "dinh_nghia": "Sách của Lý Thời Trân, ghi hơn một nghìn tám trăm vị. Thầy chê là thu thập quá rộng, lẫn nhiều thứ không nên làm thuốc. {1:158}{54:1321}{54:1586}"
+   },
+   {
+    "ten": "Thần Nông Bản Thảo Kinh",
+    "mau": [
+     "thần nông bản thảo"
+    ],
+    "dinh_nghia": "Sách dược học cổ, tích luỹ qua cả một thời kỳ, chia thuốc làm thượng, trung, hạ phẩm. {1:0}{2:321}{56:155}{56:1181}"
+   },
+   {
+    "ten": "Dược Trưng (Yoshimasu Tōdō)",
+    "mau": [
+     "dược trưng",
+     "dược chứng"
+    ],
+    "dinh_nghia": "Sách của Yoshimasu Tōdō, phái Cổ phương Nhật; liệt kê chứng nào dùng vị nào, giản lược hơn phân tích của Đường Tông Hải. {54:230}{57:149}"
+   },
+   {
+    "ten": "Thánh Huệ Phương",
+    "mau": [
+     "thánh huệ phương"
+    ],
+    "dinh_nghia": "Sách đời Tống; thầy nhắc cơm lúa mì trị tâm phiền, mất ngủ. {59:1336}"
+   },
+   {
+    "ten": "Thương hàn luận và Kim quỹ yếu lược",
+    "mau": [
+     "thương hàn luận",
+     "thương hàn kim quỹ",
+     "kim quỹ y lược",
+     "kim quỹ yếu lược"
+    ],
+    "dinh_nghia": "Hai bộ sách của Trương Trọng Cảnh; thầy hẹn giảng sau Thần Nông Bản Thảo Kinh, nhất là thuốc lợi thuỷ trị phù, chướng nước. {59:1580}{59:1588}{59:1605}{59:1761}{59:1795}{60:0}{60:222}"
+   },
+   {
+    "ten": "Hoàng Đế Nội Kinh (khoá trước)",
+    "mau": [
+     "hoàng đế nội kinh"
+    ],
+    "dinh_nghia": "Kinh điển nền tảng; thầy nói con người có thể sống tới 125 tuổi theo sách này. {60:70}"
+   }
+  ]
+ }
+]

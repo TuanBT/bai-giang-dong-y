@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 3
 
+Phần 1: Nhập môn: dược tính, năm vị, bào chế
+
+Công dụng của các vị đắng, ngọt, cay, mặn, đạm; âm dương và đường đi lên xuống của thuốc.
+
 Video: https://www.youtube.com/watch?v=K746Vi0KVW8
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Vị đắng: tả hạ, làm cứng, làm khô
 
 [`00:00`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=0s) Thức ăn vốn có vị chua như rau, củ, quả nếu mang bản tính riêng. Với khả năng gạn lọc thu sáp và tống xuất, khi bị trơn tuột thì thu sáp để cầm lại.
 
@@ -21,6 +27,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:56`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=116s) Trong tình huống đó chúng ta sẽ ứng dụng khi giảm thần nông Trọng tâm thảo luận chính là dược tính, hiểu dược tính thì mới biết cách dùng.
 
+## Vị ngọt: bổ, hoà, hoãn
+
 [`02:07`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=127s) Tiếp theo là vị ngọt, các vị thuốc có vị ngọt có khả năng bồi bổ, có khả năng hòa hoãn và hoãn cấp giảm đau.
 
 [`02:19`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=139s) Cho nên các thuốc bổ của chúng ta phần lớn đều chứa vị ngọt ở bên trong mang tính tư bổ. Vị ngọt còn có tác dụng hòa, vậy hòa nghĩa là gì?
@@ -35,6 +43,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:31`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=211s) Làm cho hoãn lại đó chính là dược tính. Sau này thấy vị ngọt chúng ta có nhiều vị thuốc ngọt. Như cam thảo hay đường mạch nha đều mang vị ngọt.
 
+## Vị cay: phát tán, làm nhuận
+
 [`03:46`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=226s) Còn vị thuốc vị cay bản chất dược tính là có thể phát tán, giúp dược lực vận hành trong cơ thể trôi chảy không bị cản trở.
 
 [`04:00`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=240s) Có có đáp ứng chúng ta cần dùng. Phương pháp phát tán phát tán là gì? Ví dụ như cần phát biểu giải cơ. Bị cảm mạn tính hay cảm phong hàn, đau mình mẩy toàn thân.
@@ -46,6 +56,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`05:02`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=302s) Mà vị đắng lại làm cho khô táo, biến thấp thành táo. Phía trên thì khô rát, phía dưới lại bí kết, dược tính lại đối lập nhau.
 
 [`05:13`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=313s) Thì làm thế nào? Không sao cả, ta có thể phối ngũ chung, thêm vị thuốc điều hòa vào giữa. Vị cay sẽ phụ trách làm nhuận những vùng bị khô rát.
+
+## Vị mặn: làm mềm khối cứng
 
 [`05:26`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=326s) Đồng thời vị đắng sẽ đảm nhận việc thông tả hạ tiêu, hoàn toàn phối hợp cùng nhau được. Đây chính là lý do các vị thuốc có thể dùng kết hợp với nhau. Còn vị mặn, bất kỳ thứ gì có vị mặn như phụ tử chế long cốt mẫu lệ đều có vị rất mặn, vị mặn có công năng chính thứ nhất là nhuyễn kiên làm mềm các khối kết tụ kiên cứng.
 
@@ -60,6 +72,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`06:52`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=412s) Cho nên nước biển dùng để gây nôn, thanh diêm vị mặn gây buồn nôn. Nếu là người tốt thì bọc vào nang thuốc cho uống. Dùng thuốc như dùng binh, vũ khí trong tay sử dụng thế nào là tùy ở bác sĩ hạ thủ êm ái.
 
 [`07:05`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=425s) Để người bệnh không khó chịu hay trừng trị công khai kẻ xấu bằng thuốc đắng mặn. Cả hai cách đều được nhưng phản ứng khác nhau. Người thầy thuốc cần có chút y đức, chút ít là đủ rồi.
+
+## Vị đạm, và chuyện muối
 
 [`07:18`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=438s) Ngoài năm vị chua, đắng, ngọt, cay, mặn ra, chúng ta còn có vị đạm. Những rau củ ăn uống hàng ngày hầu hết thuộc vị đạm.
 
@@ -82,6 +96,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`09:22`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=562s) Trái lại nếu ăn muối biển hoặc thanh diêm thì lại giúp lợi niệu, tác dụng hoàn toàn khác. Dĩ nhiên các vị bảo vệ ăn nhiều muối biển lợi niệu có được không? Dùng quá liều hay ăn quá thiên lệch đều không tốt, ngũ vị bắt buộc phải cân bằng. Nếu bảo chỉ ăn cay cũng không tốt.
 
 [`09:41`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=581s) Ăn quá ngọt hay quá đắng đều không tốt cho nên chua, đắng, ngọt, cay, mặn phải hòa hợp. Chính vì ngũ vị cần điều hòa nên ẩm thực Trung Hoa mới nổi tiếng thế giới như món canh chua cay. Chẳng ai lại dùng vị đạm đơn điệu, người phương Tây thiếu bề dày văn hóa ẩm thực.
+
+## Thầy bàn về ăn uống, thuốc lá
 
 [`09:59`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=599s) Miếng bít tết nướng Nếu họ dùng muối biển tự nhiên thì đã không bị tích nước hạ thân nhưng họ lại toàn dùng muối nhân tạo.
 
@@ -106,6 +122,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:36`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=756s) Khi nào thích hợp sẽ công bố. Quốc gia muốn mạnh rất đơn giản, chỉ cần có thành tựu vượt trội. Nắm giữ độc quyền y học như vậy thì ai cũng phải tâm phục khẩu phục, đều phải nghe theo.
 
 [`12:52`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=772s) Ai mà chẳng sợ bệnh tật và cái chết, đúng không? Tôi hi vọng các vị học được bản lĩnh này, học trước 15 so với người ta.
+
+## Âm dương của thuốc: khí và vị
 
 [`13:05`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=785s) Mục thứ tư trong giáo trình của chúng ta là định nghĩa về âm dương. Sách Hoàng Đế Nội Kinh đã dạy, không biết âm dương thì không thể trị bệnh.
 
@@ -156,6 +174,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`18:56`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1136s) Những kiến thức các vị học rải rác sẽ được tổng hợp lại khi phân tích ca bệnh lâm sàng. Đau ở xương do phong hàn thấp kết hợp.
 
 [`19:08`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1148s) Ta kết hợp thuốc khu phong, khu hàn, trừ thấp chung một phương. Thêm vị thuốc hòa giải để các vị thuốc không xung đột nhau. Ứng dụng kinh phương trên lâm sàng sẽ rất nhanh và hiệu quả.
+
+## Thăng giáng phù trầm
 
 [`19:25`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1165s) Tiếp theo là tính tương thích thăng giáng phù trầm của vị thuốc quy luật. Thăng lên giáng, xuống phù nổi trầm chìm được định nghĩa ra sao?
 
@@ -215,6 +235,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`26:11`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1571s) Quy luật vừa rồi áp dụng cho thảo dược có rễ nằm trong đất. Tính từ ranh giới mặt đất, phần nửa trên của cây thảo dược phần nửa trên thăng lên, phần nửa dưới giáng xuống.
 
+## Bộ phận cây quyết định đường đi
+
 [`26:31`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1591s) Nửa trên có tính thăng phát, nửa dưới có tính trầm giáng, như vị sài hồ. Sài hồ lấy phần rễ nằm ở ranh giới nửa trên nửa dưới mặt đất, chuyên trị bệnh bán biểu bán lý.
 
 [`26:47`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1607s) Vạn rễ nửa trên nửa dưới đó là tốt nhất. Còn đối với các vị thuốc dùng cành nhánh của cây thì đều có tác dụng đi ra bốn chi, ví dụ như quế chi, cứ là cành nhánh thì sẽ đi ra tay chân.
@@ -234,6 +256,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:22`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1702s) Dùng cành nhánh thì đi vào bốn chi, dùng vỏ cây thì đi ra ngoài da. Như đỗ trọng dùng vỏ hay quế bì dùng vỏ.
 
 [`28:32`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1712s) Dùng phần lõi trung tâm thì đi vào tâm và nội tạng. Tác dụng hoàn toàn khác nhau. Ngoài ra vị thuốc thể chất nhẹ thì đi lên trên vào tâm phế.
+
+## Thuốc nhẹ, thuốc nặng và liều dùng
 
 [`28:45`](https://www.youtube.com/watch?v=K746Vi0KVW8&t=1725s) Thể chất nhẹ là khi cầm lên cân thử thấy nhẹ bẫng, cho nên tại sao Ma Hoàng không kê liều lớn ví dụ như Quế Chi.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 38
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Dâm dương hoắc (tiếp); hoàng cầm, cẩu tích, bạch mao căn, tử uyển, tử thảo, bại tương thảo và viêm ruột thừa.
+
 Video: https://www.youtube.com/watch?v=PNjUZmbllmk
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Dâm dương hoắc (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=0s) Dâm dương hoắc nổi tiếng ở chỗ, nam giới tuyệt dương không con, hay nữ giới tuyệt âm không con đều dùng được, giúp bổ thắt lưng gối và tăng cường sinh lực. Đây là một vị thuốc tư bổ rất tốt, một thảo dược vô cùng hữu hiệu.
 
@@ -40,6 +46,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`03:22`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=202s) Uống một chén thấy có hiệu quả thì dừng lại, không nên uống quá đà. Dương cường không hạ xuống được đến lúc xử lý sẽ rất phiền phức.
 
 [`03:34`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=214s) Vì vậy phải biết điểm dừng, một chén nhỏ là đủ, tuyệt đối không được uống quá liều. Nếu uống quá liều rồi ba ngày không hạ xuống được thì rất nguy hại. Quý vị phải hết sức cẩn trọng.
+
+## Vị thứ 175: hoàng cầm
 
 [`03:52`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=232s) Bây giờ chúng ta chuyển sang vị thuốc tiếp theo. Vị thuốc số 175. Vị 175 là hoàng cầm được dùng cực kỳ rộng rãi trong các cổ phương.
 
@@ -105,6 +113,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:45`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=705s) Khi kê đơn, liều lượng tùy thuộc vào thể trạng bệnh nhân. Trẻ em hoặc người nhỏ con dùng một chỉ, người lớn dùng ba bốn chỉ.
 
+## Vị thứ 176: cẩu tích
+
 [`11:56`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=716s) Thể trạng trung bình dùng hai chỉ, Hoàng Cầm không độc nên da dẻ rất an toàn. Vị thuốc tiếp theo Cầu Tích. Cầu Tích bộ phận dùng làm thuốc.
 
 [`12:14`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=734s) Vị thuốc này khi thái lát có mặt cắt giống sống lưng chó, ở giữa có dải màu vàng như cột sống, nên gọi là cẩu tích.
@@ -125,11 +135,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:38`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=878s) Hãy dựa vào các vị thuốc y học cổ truyền chính thống. Các vị thuốc trong Thần Nông Bản Thảo Kinh đều đã được các danh y ngàn đời kiểm chứng về hiệu quả tư bổ.
 
+## Vị thứ 177 (tên nghe không rõ)
+
 [`14:57`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=897s) Đảm bảo tính an toàn và hiệu quả điều trị cao. Vị thuốc số 177 177 Thục địa hoàng Vị thuốc này ngày nay ít khi được sử dụng lâm sàng.
 
 [`15:15`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=915s) Dù trị phong hàn thấp khớp xương nhưng do nguồn dược liệu khó thu hái nên hiện nay đã có nhiều vị thuốc thay thế.
 
 [`15:25`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=925s) Chữa đau viêm khớp do hàn thấp cử động khó khăn đều có thể linh hoạt dùng các vị thay thế hiệu quả tương đương.
+
+## Vị thứ 178: bạch mao căn
 
 [`15:37`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=937s) Quý vị chỉ cần tham khảo biết qua vị thuốc này. Vị thuốc tiếp theo rất quan trọng, vị số 178 Bạch Mao Can. Gọi là Mao Can hay Bạch Mao Can đều được.
 
@@ -165,6 +179,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:15`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1215s) Vị chứng hàn mà dùng thêm thuốc hàn lương sẽ làm trệ hàn nghiêm trọng hơn. Cần lưu ý quy luật hàn cực sinh nhiệt.
 
+## Vị thứ 179: tử uyển
+
 [`20:30`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1230s) Vị thuốc số 179 Tử Uyển. Vị thuốc này có tác dụng trừ đờm cực mạnh. Được dùng rất phổ biến để trị ho. Chủ trọng cảnh ứng dụng Tử Uyển rất rộng rãi, tính vị chủ yếu.
 
 [`20:59`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1259s) Là đắng, cay. Vị cay giúp phân tán phế khí, vị đắng giúp giáng khí tả hạ. Cay thì phát tán. Đắng thì giáng xuống.
@@ -176,6 +192,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`21:56`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1316s) Tử Uyển tính ấm nên trị chứng phế hàn gây ho. Cho hiệu quả trị liệu rất cao, bất kể bệnh danh Tây y là gì, lao phổi, viêm phế quản.
 
 [`22:06`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1326s) Cứ có chứng phế hàn ho hắng, ho ra máu đều có thể kê Tử Uyển. Liều dùng Tử Uyển phơi khô trọng lượng nhẹ.
+
+## Vị thứ 180: tử thảo (tử căn)
 
 [`22:25`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1345s) Dùng từ 1 2 chỉ, trường hợp nặng dùng ba chỉ. Liều ba chỉ rất an toàn. Vị thuốc số 180 Tử thảo. Đặc điểm nhận dạng Tử thảo.
 
@@ -204,6 +222,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:27`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1587s) Khi nguội sẽ tạo thành dạng cao dẻo bôi ngoài da rất tiện dụng. Trị lở loét chàm da hiệu quả, có thể kết hợp uống trong.
 
 [`26:37`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1597s) Với các vết mụn nhọt lở loét, sưng mụn nặng, dùng tử căn giúp thông thủy đạo, hoạt huyết hóa ứ. Làm lành vết thương và bài mủ tiêu nhọt.
+
+## Vị thứ 181: bại tương thảo
 
 [`26:50`](https://www.youtube.com/watch?v=PNjUZmbllmk&t=1610s) Vị thuốc tiếp theo. Vị thuốc này. Trong sách Bản Thảo gọi là Bại Tương Thảo. Tên dược liệu là Bại Tương Thảo. Đây là hình ảnh của Bại Tương Thảo.
 

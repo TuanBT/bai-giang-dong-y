@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 52
 
+Phần 10: Hạ kinh: công hạ, trục thuỷ, trục đờm
+
+Lê lô gây nôn; xạ can; thường sơn trị sốt rét; cam toại (thập táo thang, trục thuỷ, kiêng cam thảo); bạch liễm; thanh tương tử; bạch cập; mở đầu đại kích.
+
 Video: https://www.youtube.com/watch?v=lV9x1GvSWhM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Lê lô: thuốc gây nôn
 
 [`00:00`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=0s) Vị thuốc gây nôn chính là vị này. Vị thuốc này chủ trị nôn mửa là vị thuốc chính để gây nôn chất độc hại.
 
@@ -15,7 +21,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`01:01`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=61s) Ngoài ra nó có thể trị mủ máu tích tụ lâu năm, tiêu thấp nhiệt, giải độc và sát trùng. Trẻ em thời xưa nhiều giun sán nên đông y dùng nó sát trùng rất nhiều.
 
+## Vị 277: cầu vẫn
+
 [`01:19`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=79s) Tiếp theo là vị thứ 277. Đây là cầu vẫn, người thời nay đa phần không nhận ra đây là vị thuốc gì. Sau này chúng ta sẽ tìm hiểu sâu hơn để xác định rõ.
+
+## Vị 278: xạ can
 
 [`01:32`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=92s) Vị thứ 278 chính là xạ can. Từ này có âm đọc khác là diệp can. Xạ can là vị thuốc thường dùng trong kinh phương trị ho, Trương Trọng Cảnh rất hay dùng.
 
@@ -33,11 +43,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:37`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=217s) Liều thông thường từ 1 năm đến 3 tiền, chú ý phần kiêng kỵ. Người tỳ vị hư yếu, khí huyết hư không có thực nhiệt thì cấm dùng, do đó ho thực nhiệt như ho gà hay lao phổi mới sử dụng đến xạ can.
 
+## Vị 279 xà hàm; 280–281 thường sơn, thục tất
+
 [`03:54`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=234s) Đúng như vậy. Vị thứ 279 là Xà Hàm Xà Am Thảo, hiện ít dùng, hiệu thuốc khó mua. Quý vị chỉ cần biết vị này chủ trị rắn cắn, thanh nhiệt giải độc.
 
 [`04:24`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=264s) Vị thứ 280 tên là Thường Sơn, hiện nay cũng ít dùng và ít người nhận biết được. Vị thứ 281 gọi là Thục Thất.
 
 [`05:02`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=302s) Chữ Thất này trong Sơn Ngân gọi là Thục Thất. Vị này phân mầm của nó gọi là Thường Sơn Miêu, tức mầm cây Thường Sơn.
+
+## Thường sơn trị sốt rét
 
 [`05:13`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=313s) Nhắc đến Thường Sơn Miêu thì sẽ quen thuộc hơn, đây là vị thuốc. Chủ chốt Đông y thời xưa dùng để điều trị bệnh sốt rét.
 
@@ -55,6 +69,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:19`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=439s) Đông y đã biết điều này từ lâu, đã ghi trong Thần Nông Bản Thảo Kinh. Chẳng cần chờ đến Bản Thảo Cương Mục thời nhà Minh, tổ tiên chúng ta rất giỏi. Y học cổ truyền rất tuyệt vời như ngôi nhà lâu năm chưa trùng tu.
 
+## Vị 282: cam toại, chỉ một thang
+
 [`07:34`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=454s) Tu sửa lại là dùng tốt, tinh thần vô cùng uyên thâm. Vị thứ 282 là cam toại. Nếu ai cảm thấy thần kinh không bình thường, cứ thử lấy cam toại ra ăn xem.
 
 [`07:54`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=474s) Ăn xong là biết ngay dược tính của cam toại. Cam toại tính cực kỳ hung hãn, nhìn hình dáng của cam toại. Cam toại là vị thuốc tuấn hạ, có khả năng trục thủy cực mạnh.
@@ -66,6 +82,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:41`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=521s) Dùng một liều duy nhất. Cam toại có thể tán làm thuốc bột hoặc dùng trực tiếp dạng sinh dược. Nhưng đã dùng cam toại thì chỉ kê đúng một thang, uống xong dạng hôm sau tái khám.
 
 [`08:56`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=536s) Không đưa sẵn thang thứ hai, bệnh đỡ là dừng ngay, không uống tiếp. Vì dược tính của nó vô cùng hung hãn. Tác dụng cực nhanh, uống nửa tiếng là có hiệu quả, đây chính là thuốc tuấn hạ.
+
+## Cam toại với khiên ngưu tử: trị cổ trướng
 
 [`09:10`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=550s) Thuốc tuấn hạ. Trong Hoàng Đế Nội Kinh, dùng kê thất bạch chế với rượu trị chứng chướng bụng do tích nước. Đó là cách dùng đơn vị thuốc. Kê thất bạch có chút độc tính vì là phân gà.
 
@@ -79,9 +97,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`10:54`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=654s) Và đại tiện bệnh nhân sẽ vừa nôn vừa tả, tiểu tiện vọt ra, đại tiện xả nước, nôn ra nước và rất nhiều đờm nên họ không muốn uống thang thứ hai đâu, có cho cũng không dám uống, uống xong cả đêm đi tiểu. Xả nước liên tục, chỗ sưng phù lập tức tiêu tan.
 
+## Kiêng muối sau khi tống nước
+
 [`11:12`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=672s) Sau khi tiêu sưng, nếu cho ăn muối thì sưng phù sẽ quay lại ngay. Vì muối gây gánh nặng cho thận, giai đoạn này bắt buộc kiêng muối hoàn toàn.
 
 [`11:23`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=683s) Một chút muối cũng không được ăn. Dùng vị thuốc này mà không kiêng muối để nước tích tụ lại thì lúc này dùng cam toại phối hợp khiên ngưu tử cũng không thể tống nước ra được nữa. Cho nên chỉ có một cơ hội duy nhất, mọi người nhất định phải nhớ kỹ.
+
+## Cam toại, nguyên hoa, đại kích và thập táo thang
 
 [`11:47`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=707s) Đây là phương pháp trị cổ trướng tích thủy, thành y chương trọng cảnh. Dùng ba vị cam toại, nguyên hoa, đại kích. Bài này không trị cổ trướng bụng mà trị tích dịch lồng ngực, dịch màng phổi, cam toại còn trị tích dịch tử cung. Đại hoàng cam toại thang, bán hạ cam toại thang trị tích dịch lồng ngực hay thập táo thang trị tích dịch màng phổi, cách biện chứng và phối ngũ giảm đến bài đó tôi sẽ nói kỹ.
 
@@ -90,6 +112,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:32`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=752s) Vì tán bột không bị bỏ bã nếu dùng dạng bột. Mỗi gói chỉ dùng một tiễn, trong đó 1/3. Là bột cam toại, 1/3 nguyên hoa, 1/3 đại kích, đó là cách dùng thuốc bột.
 
 [`12:54`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=774s) Dùng thuốc bột thì chiêu với nước sắc hồng táo, liều bột rất nhỏ. Dùng thuốc sắc thì dùng sinh dược ba tiễn nếu lực tay nhẹ hơn.
+
+## Ca thập táo thang bốc sai liều
 
 [`13:06`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=786s) Không quyết đoán thì dùng hai tiễn. Tôi có một bệnh nhân người nước ngoài. Tôi kê bài thập táo thang vì ban đêm cô ấy ho dữ dội.
 
@@ -111,6 +135,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:09`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=909s) Bảo sang tây y rút dịch trước, tây y không hút ra được lại giới thiệu sang tôi. Thành ra tôi là cửa ải cuối cùng. Dùng một thang tống sạch dịch thủy, quý vị đừng sợ thập táo thang.
 
+## Cam toại: tính vị và phản ứng sau uống
+
 [`15:23`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=923s) Và cam toại là những vị thuốc trục thủy vô cùng tuyệt vời. Tính vị cam toại vị đắng ngọt, tính hàn, có độc là yếu dược để hành thủy.
 
 [`15:32`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=932s) Trị phù thũng, trướng bụng, nang tích thủy, cổ trướng, đờm ứ trệ, lợi đại tiểu tiện như ứ nước ở tinh hoàn, dùng phương thuốc khác không hiệu quả thì dùng cam toại nước sẽ hạ ngay.
@@ -131,6 +157,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:34`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1054s) Nếu tây y chưa chọc hút thì tống nước rất dễ, đã can thiệp rồi thì khó tống hơn. Đúng vậy. Kiêng kỵ, bệnh nhân thủy thũng cổ chướng phải cẩn trọng khi dùng.
 
+## Cam toại kỵ cam thảo; dùng sống
+
 [`17:55`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1075s) Cam Toại rất sợ Viễn Chí và Phản Cam Thảo. Cam Toại lấy sự nhanh dũng cho Cam Thảo vào làm chậm lại thì hại người.
 
 [`18:05`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1085s) Cam Toại chạy bên trong hành bệnh nhân khó chịu mà nước không ra được vì bị Cam Thảo chặn. Cho nên khi cần tác dụng nhanh tuyệt đối không dùng Cam Thảo. Bài này gọi là Thập Táo Thang, không gọi là Thập Cam Thang. Tuyệt đối không cho Cam Thảo, dùng Hồng Táo vì nôn tả mạnh làm tân dịch đường ruột tổn thương.
@@ -138,6 +166,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`18:24`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1104s) Khô kiệt dính niêm mạc dạ dày khó chịu nên cho hồng táo để bảo vệ. Tân dịch vị dạ dày không bị kiệt đi. Đây là vị thuốc cực kỳ húng hãn. Như vậy cam toại vừa thanh dịch thủy ở thượng tiêu như họng và phế vừa trị tích dịch tử cung, giãn màng phổi tùy thuộc vào cách phối ngũ.
 
 [`18:48`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1128s) Phối hợp cam toại và khiên ngưu tử trị cổ trướng tích dịch bụng. Phù thũng bán thân dưới đều có thể dùng. Nếu thấy cuộc sống nhàm chán thì thử uống chút cam toại xem, đảm bảo kịch tính ngay.
+
+## Bạch liễm
 
 [`19:07`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1147s) Dược lực mạnh khủng khiếp nhưng yên tâm không chết được đâu, chỉ bị mất nước thôi. Vị thứ 283 cam toại phải dùng sống, không được bào chế dùng sống.
 
@@ -148,6 +178,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:59`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1199s) Các bài thuốc dùng ngoài có mũi đỏ, phồng rộp. Tác dụng chính tiêu mủ trên da, sách Đại Minh ghi trị nhọt lưng, lao hạch.
 
 [`20:16`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1216s) Mụn nhọt trên mặt, trị rò, trị ra máu, vết thương do đao kiếm chém. Ngoại khoa rất dùng bạch liễm. Hình dáng cây bạch liễm như thế này. Hãy quan sát kỹ hình dáng của nó đây.
+
+## Vị 284: thanh tương tử
 
 [`20:42`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1242s) Vị thứ 284 gọi là thanh tương tử. Tên gọi thanh tương tử. Nó còn có tên khác là thảo quyết minh. Quý vị đã học quyết minh tử rồi, đây là thảo quyết minh rất tương đồng.
 
@@ -165,7 +197,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:46`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1366s) Thêm chút đường phèn lại càng ngon. Hôm nay chúng ta dừng ở đây, nghỉ giải lao một chút. Thanh thương tử. Thanh thương tử chính là thảo quyết minh. Ta có thạch quyết minh, quyết minh tử và thảo quyết minh.
 
+## Vị 285: toan khuẩn
+
 [`23:02`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1382s) Đó đều là các vị thuốc dùng trong nhãn khoa. Chúng ta tiếp tục. Vị thứ 285. Vị toan khuẩn hiện nay không còn ai dùng nữa. Học cổ y chỉ cần biết từng có vị này. Tiếp theo là Bạch cập.
+
+## Bạch cập: phế thổ huyết, chấn thương
 
 [`23:32`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1412s) Tên bạch cập. Trong nguyên văn bản kinh không có bộ thảo, ngày nay viết thêm bộ thảo vào. Bạch cập có bộ thảo hay không đều là một.
 
@@ -189,11 +225,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`25:51`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1551s) Trước khi uống Bạch Cập thì máu ứ và mô tổn thương đã đọng lại bên trong đúng không? Phải làm sạch máu ứ chứ không thể chỉ biết cầm máu. Cho nên Đông y phối hợp nhiều vị thuốc.
 
+## Phối ngũ bài trị tổn thương phế
+
 [`26:04`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1564s) Thêm vị gì? Ví dụ như đơn bì giúp hoạt huyết hóa ứ. Phế bị ráo khát, tân dịch thiếu hụt thì gia mạch môn bổ tân dịch.
 
 [`26:16`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1576s) Thêm xuyên khung để hoạt huyết giúp tuần hoàn mạch máu lưu thông, hóa giải huyết ứ. Như vậy là bài thuốc đã hình thành. Nếu ho ra đờm vàng thì gia đờm nam tinh, thiên nam tinh.
 
 [`26:33`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1593s) Nằm xuống ho dữ dội thì ra bản hạ, bài thuốc từ đó mà ra. Quý vị đã hiểu tại sao bài thuốc lập ra như thế. Liều lượng bao nhiêu tùy thuộc vóc dáng và mức độ bệnh. Hỏi, sau khi hết ho ra máu làm sao biết đã hoàn toàn khỏi bệnh.
+
+## Khi nào hết bệnh để dừng thuốc
 
 [`26:51`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1611s) Cần đến chẩn đoán hoàng đế nội kinh và mạch học, đơn giản nhất là đêm ngủ một mạch đến sáng. Từ 3:00 đến 5:00 sáng không bị thức giấc.
 
@@ -205,6 +245,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`27:36`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1656s) Chẩn đoán không có gì quá khó khăn. Ấn đốt sống thứ ba không đau, đêm ngủ ngon, hết ho là ngừng thuốc. Không mơ hồ uống tiếp, thuốc là để uống khi có bệnh.
 
+## Bạch cập: ngoài da và kiêng kỵ
+
 [`27:53`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1673s) Khi phế bị tổn thương hãy nhớ đến bạch cập. Bạch cập nhập phế chuyên trị tổn thương phế. Nó trị bệnh ngoài da mọc mụn nhọt rỉ máu mủ do vi khuẩn.
 
 [`28:08`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1688s) Trị mụn trứng cá trên mặt nhọt vùng kín. Vì là vị thuốc tính lạnh nên tất cả các chứng nhiệt đều chữa được. Đông y nói bạch cập trị phế thổ huyết, cầm ho ra máu thổ huyết.
@@ -212,6 +254,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`28:29`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1709s) Thuốc là loét cầm máu hiệu quả, tác dụng đã chứng minh qua lâm sàng. Kiêng kỵ khối u nhọt đã vỡ mủ hoại tử nặng.
 
 [`28:41`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1721s) Thì không nên dùng vị đắng tính lạnh như Bạch Cập. Khi ung nhọt đã vỡ mủ ta từng học vị Cát Cánh. Dùng Cát Cánh để bài nôn bài mủ.
+
+## Đại kích
 
 [`28:55`](https://www.youtube.com/watch?v=lV9x1GvSWhM&t=1735s) Bạch Cập dùng cho tổn thương phế, phế bị chấn thương. Trường hợp tai nạn giao thông chấn thương ngực rất hay dùng vị này. Vị Đại Kích.
 

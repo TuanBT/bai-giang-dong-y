@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 22
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Ngũ vị tử trị ho; tuyên phúc hoa, lan thảo, xà sàng tử, địa phu tử, cảnh thiên, nhân trần, đỗ nhược và sa sâm.
+
 Video: https://www.youtube.com/watch?v=FXT4TkF90JY
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ngũ vị tử (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=0s) Bắc ngũ vị tử có hạt bên trong màu đỏ, vỏ ngoài màu đen. Quý vị xem này, đây chính là vị thuốc ngũ vị tử.
 
@@ -49,6 +55,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:42`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=282s) Giúp giáng tâm dương xuống, làm khí không bốc ngược nên thường dùng chữa chứng ho lâu năm. Hoặc khí suyễn mãn tính, hễ bệnh nhân hít khí không sâu hay ho hắng ta đều dùng ngũ vị tử, không nhất thiết chỉ ho mới dùng, khí suyễn đều chữa được.
 
+## Vị thứ 72: tuyên phúc hoa (huyền hoa)
+
 [`05:01`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=301s) Bản thân nó lại không độc, vô cùng dễ sử dụng. Tiếp theo đến trang 63, vị thuốc thứ 72. Vị thuốc này Thời thần nông bản thảo kinh gọi là huyền hoa.
 
 [`05:24`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=324s) Hiện nay chúng ta gọi là tuyên phúc hoa. Tuyên phúc hoa là vị thuốc rất nổi tiếng trong cổ phương. Tuyên phúc hoa thường phối hợp cùng một vài vị thuốc khác trong bài thang để trị bệnh.
@@ -79,6 +87,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:38`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=518s) Tôi nắm rất rõ, uống một liều vào là êm ngay. Đây là vị thuốc chữa trào ngược dạ dày cực kỳ hiệu nghiệm. Đương nhiên nguyên nhân chính gây ợ chua trào ngược là do ăn nhiều đồ ngọt, đường trắng, tinh bột tinh chế, các sản phẩm từ sữa, đồ uống có ga, hoặc uống quá nhiều nước ngọt.
 
+## Vị thứ 73: lan thảo
+
 [`09:10`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=550s) Vị tiếp theo là lan thảo, trong vườn cảnh người ta trồng loại này rất nhiều. Lan thảo này có khả năng lợi thủy đạo, là một vị thuốc lợi niệu trong đông y.
 
 [`09:23`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=563s) Ta dùng lá của nó làm thuốc vị cay tính bình. Lan thảo chúng ta thu hái phần lá để nhập dược. Vị cay có tác dụng phát tán, các thuốc vị cay phần lớn đều có hiệu quả lợi tiểu, giải biểu và phát hãn.
@@ -104,6 +114,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:14`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=734s) Có thể giải độc ngộ độc thịt trâu, thịt ngựa bị ôi thiu. Thời này người ta vẫn dễ ăn phải thịt lợn bệnh ôi thiu.
 
 [`12:26`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=746s) Mua về không biết rồi ăn trúng lợn bệnh, ăn uống thời này rất vất vả vì phải cảnh giác. Xem tivi tức giận rồi vừa ăn vừa nuốt là điều rất không nên.
+
+## Vị thứ 74: xà sàng tử
 
 [`12:41`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=761s) Vừa ăn vừa bực tức rồi nạp thịt lợn bệnh vào người rất có hại. Vị thuốc thứ 74 Xà Sàng Tử. Vị Xà Sàng Tử này được Trương Trọng Cảnh dùng độc vị rất nhiều. Xà Sàng Tử.
 
@@ -141,6 +153,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:32`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1052s) Nếu bệnh nhân có chứng thận nhiệt. Biểu hiện nước tiểu vàng đậm, nhỏ giọt, mặt đỏ gây rực rỡ. Chân nóng quá mức rát bỏng chứ không phải ấm áp thông thường. Thận khí ngoại tiết, lúc này nếu muốn dùng thuốc ấm.
 
+## Vị thứ 75: địa phu tử
+
 [`17:52`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1072s) Phải chú ý phối hợp thêm các vị đắng thanh nhiệt, vị đắng năng tả nhiệt. Rất hoàn hảo. Vị thứ 75 địa phu tử.
 
 [`18:10`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1090s) Địa phu tử còn gọi là nhược trừ, tức là cây chổi rơm. Hạt rụng hết rồi thu hái cành già làm chổi quét nhà.
@@ -154,6 +168,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:34`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1174s) Chứng liệt dương. Cần lưu ý kiêng kỵ người già tiểu đêm nhiều lần. Đừng dùng địa phu tử vì bản chất nó hàn lương, dùng vào càng tiểu nhiều hơn. Người già tiểu đêm là do tiểu trường hư hàn.
 
 [`19:57`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1197s) Lúc này nên dùng ô dược, ngải diệp để trừ lý hàn ở tiểu trường. Tuyệt đối không dùng địa phu tử. Địa phu tử có thể sắc nước rửa mắt trị viêm nhiễm mắt rất tốt.
+
+## Vị thứ 76: cảnh thiên
 
 [`20:15`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1215s) Chuyên trị bệnh viêm nhiễm nhãn khoa. Vị này rất tốt, hiệu quả cao. Vị 76. Vị thuốc này gọi là Cảnh Thiên. Cảnh Thiên chủ yếu dùng trong ngoại khoa, nội khoa ít dùng. Đa số dùng đắp ngoài. Ta thu hái phần lá vị đắng ngọt chuyên trị.
 
@@ -176,6 +192,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`23:04`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1384s) Trung gian bào rút hết cả rồi. Giờ quý vị hiểu rồi, ta mua Cảnh Thiên Tán bột tặng cho đội cứu hỏa. Bảo họ dùng trị ong đốt cho người dân, thế có phải thiết thực hơn không?
 
 [`23:20`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1400s) Chúng ta nghỉ giải lao một chút rồi tiếp tục. Vào bài học, bạn học vừa rồi đặt câu hỏi rất hay. Cảnh Thiên chính là Hồng Cảnh Thiên ngày nay, bản chất là một.
+
+## Vị thứ 77: nhân trần
 
 [`23:42`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1422s) Chỉ khác tên thêm chữ Hồng, đây là vị thuốc trị ong đốt, bọ cạp cắn hàng đầu. Vị thứ 77 Nhân trần, Nhân trần cao.
 
@@ -203,9 +221,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`27:13`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1633s) Thấy da dẻ phát hoàng là nghĩ ngay đến nhân trần, nhân trần. Tất nhiên không phải chỉ kê mỗi độc vị nhân trần mà phối hợp trong bài thuốc. Nhân trần là vị thuốc thoái hoàng vô cùng quan trọng, gặp viêm gan cấp tính, viêm gan B hay sỏi mật phàm thấy phát hoàng ta đều ứng dụng nhân trần, được dùng rất nhiều trên lâm sàng.
 
+## Vị thứ 78: đỗ nhược
+
 [`27:42`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1662s) Đến vị thứ 78 Đỗ nhược, Đỗ hành. Vị thuốc này ngày nay cực kỳ ít người sử dụng. Vị này trước kia dùng trị bệnh nghẹn họng.
 
 [`28:03`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1683s) Sưng tuyến giáp, nay ta có rất nhiều vị thuốc khác thay thế. Vị này giờ ít dùng, quý vị đọc tham khảo là được.
+
+## Vị thứ 79: sa sâm
 
 [`28:16`](https://www.youtube.com/watch?v=FXT4TkF90JY&t=1696s) Trong Thần nông bản thảo kinh có nhiều vị thuốc nay không còn ai nhận diện nổi. Vị thứ 79 Sa sâm. Vị thuốc này Vị thuốc này là phải sử dụng rất nhiều vì họ sẽ dùng đất khác nên họ lấy này gọi là bạch sâm có tác dụng thành bổ phế khí.
 

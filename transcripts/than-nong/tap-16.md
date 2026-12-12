@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 16
 
+Phần 3: Thượng kinh: các vị bổ chính; Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Phần cuối trạch tả; viễn chí, long đởm thảo và phần đầu tế tân.
+
 Video: https://www.youtube.com/watch?v=eaeFneVop8A
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Trạch tả (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=eaeFneVop8A&t=0s) Quý vị hãy nhìn vào yếu tố trọng tâm ở vị thuốc này, đó chính là tính chất xả nước của Trạch Tả. Nó có khả năng đi vào kinh thận, đào thải nước cũ, sinh ra nước mới, lợi tiểu, tiêu thũng và chỉ khát.
 
@@ -55,6 +61,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:04`](https://www.youtube.com/watch?v=eaeFneVop8A&t=364s) Như thế là được. Bản thân bột trạch có vị ngọt nhạt, phảng phất chút vị mặn, nếu quý vị bảo. Thưa thầy, khi xào rau tôi không nêm muối nữa mà cho bột trạch tả vào có được không?
 
+## Các bài thuốc có trạch tả
+
 [`06:18`](https://www.youtube.com/watch?v=eaeFneVop8A&t=378s) Được chứ, rau sẽ có vị mặn nhẹ, ăn cũng rất ngon. Quý vị xem bài thuốc nổi tiếng có dùng trạch tả, đó là bài Thao Tác Ẩm. Bài này chuyên trị chứng phù thũng toàn thân. Khi nước tích tụ lan rộng ra toàn cơ thể, giống như lũ lụt tràn lan khắp nơi, phải đào mương khơi dòng để thoát nước.
 
 [`06:37`](https://www.youtube.com/watch?v=eaeFneVop8A&t=397s) Bài gồm trạch tả, thương lục, xích tiểu đậu, khương hoạt, đại phúc bì, kiều mộc, mộc thông, tần giao, phục linh, binh lang và sinh khương. Đây là một phương thuốc có hiệu quả rất cao để trị chứng phù thũng, thủy khí tích tụ toàn thân.
@@ -82,6 +90,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`09:33`](https://www.youtube.com/watch?v=eaeFneVop8A&t=573s) Nếu cha tính tính nóng nảy, cố chấp, ngày nào cũng uống rượu khiến dạ dày khó chịu chúng ta dùng thuốc hành khí giúp giải tỏa uất kết, quý vị xem.
 
 [`09:45`](https://www.youtube.com/watch?v=eaeFneVop8A&t=585s) Các bệnh tai biến hay tai biến mạch máu nào cũng từ những thói quen này ra cả. Chính là từ những nguyên nhân đó mà thành bệnh.
+
+## Vị thứ 39: viễn chí
 
 [`09:54`](https://www.youtube.com/watch?v=eaeFneVop8A&t=594s) Còn về phương pháp bào chế phía sau, quý vị có thể tự mình tham khảo thêm. Vị thuốc thứ 39 Vị viễn trí này cực kỳ vĩ.
 
@@ -147,6 +157,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:56`](https://www.youtube.com/watch?v=eaeFneVop8A&t=1076s) Nếu quốc gia đứng ra thành lập trung tâm điều trị bệnh tim bằng Đông y, tôi sẽ cung cấp ngay các phương thuốc hiệu nghiệm để sản xuất. Bệnh nhân sẽ phục hồi nhanh chóng, không cần phải mổ phanh ngực, ai nấy đều sẽ khỏe mạnh. Chỉ riêng việc xuất khẩu các bài thuốc này ra thế giới cũng đủ mang lại nguồn lợi kinh tế to lớn.
 
+## Vị thứ 40: long đởm thảo
+
 [`18:12`](https://www.youtube.com/watch?v=eaeFneVop8A&t=1092s) Chúng ta chỉ cần bán giá hợp lý, rẻ hơn thuốc Tây là được rồi, đúng không nào? Tiếp theo, chúng ta đến với vị thuốc thứ 40, Long đờm thảo. - Những vị thuốc như là Độc thảo, Sài hồ được có sử dụng rất nhiều trong điều trị các bệnh lý về can đờm, long đờm.
 
 [`18:33`](https://www.youtube.com/watch?v=eaeFneVop8A&t=1113s) Long đờm thảo. Quý vị nghe tên Long đờm đừng tưởng là mật của con rồng nhé. Làm gì có mật rồng, đây là tên của một loại thảo dược. Vị của nó cực kỳ đắng và chát, tính lại đại hàn.
@@ -210,6 +222,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:06`](https://www.youtube.com/watch?v=eaeFneVop8A&t=1566s) Đây là nguyên tắc căn bản nhất khi dùng thuốc lạnh. Khi dùng đúng bệnh bệnh nhân sẽ đỡ nhiều nhưng chưa khỏi hẳn, đó là do liều lượng chưa đủ.
 
 [`26:25`](https://www.youtube.com/watch?v=eaeFneVop8A&t=1585s) Do quý vị dùng chưa đủ liều. Lúc đó chỉ cần tăng liều lượng lên là được. Không sao cả vì thuốc không có độc tính, chỉ là quá liều một chút. Nếu bệnh nhân bảo bác sĩ ơi tôi hết viêm hết đau rồi, nhưng sao lại bắt đầu có hiện tượng hơi sóng tiểu?
+
+## Vị thứ 41: tế tân
 
 [`26:33`](https://www.youtube.com/watch?v=eaeFneVop8A&t=1593s) Đó là do dùng thuốc loại hơi quá tay. Không sao cả, chúng ta có nhiều vị thuốc để điều chỉnh bình hòa trở lại. Hôm nay chúng ta bắt đầu học vị thuốc thứ 41 Tế Tân.
 

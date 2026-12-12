@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 21
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Tục đoạn nối xương; lậu lô, doanh thực, thiên danh tinh, quyết minh tử, đan sâm, thiến thảo, phi liêm và ngũ vị tử.
+
 Video: https://www.youtube.com/watch?v=9OstCMYTvok
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Tục đoạn (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=9OstCMYTvok&t=0s) Thuốc này có thể sắc hoặc giải tả. Khi xương bị gãy mà có viêm nhiễm, vị thuốc này vừa có thể thanh nhiệt, táo thấp, vừa thu liễm vết thương, lại làm cho xương cốt mọc lại cứng cáp, cơ bắp săn chắc. Do đó trong thương khoa, hễ gãy xương là chúng ta đều dùng tục đoạn.
 
@@ -59,6 +65,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:41`](https://www.youtube.com/watch?v=9OstCMYTvok&t=401s) Sau này khi dùng tục đoạn phối hợp với đương quy, ngưu tất, nhục quế, diên hồ sách, kê đơn sẽ tự nhiên thành cấu trúc như vậy mà không cần học vẹt, quý vị tự khắc sẽ biết vận dụng. Đơn thuốc tự nhiên sẽ hoàn chỉnh như thế. Vị thuốc thứ 64 chính là lậu lô.
 
+## Vị thứ 64: lậu lô
+
 [`07:05`](https://www.youtube.com/watch?v=9OstCMYTvok&t=425s) Vị lậu lô này Là vị thuốc có tính lạc. là vị thuốc có tính lạnh. Dược tính thuộc hàn, vị đắng mặn, cả rễ và mầm cây đều dùng làm thuốc.
 
 [`07:32`](https://www.youtube.com/watch?v=9OstCMYTvok&t=452s) Vị này cũng dùng trong ngoại thương, trĩ sang và kết hợp các thuốc. Hoạt huyết hóa ứ do vị thuốc rất mặn nên quy vào kinh thận.
@@ -87,6 +95,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`10:25`](https://www.youtube.com/watch?v=9OstCMYTvok&t=625s) Nghĩa là dùng thuốc đông y để bồi bổ chính khí bên trong. Lúc này lậu lô là vị thuốc đắng lạnh nên không được dùng, chỉ viêm tuyến vú.
 
+## Vị thứ 65: doanh thực
+
 [`10:37`](https://www.youtube.com/watch?v=9OstCMYTvok&t=637s) Hoặc bạch đới thuộc nhiệt chứng mới nên dùng lậu lô. Vị thuốc thứ 65 doanh thực, vị này có công dụng rất đặc biệt.
 
 [`10:51`](https://www.youtube.com/watch?v=9OstCMYTvok&t=651s) Doanh thực chính là hạt của cây hoa tường vi. Về chủ trị, doanh thực dùng cho mụn nhọt ngoài da. Vết thương sưng mủ, doanh thực có vị chua.
@@ -107,6 +117,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`12:54`](https://www.youtube.com/watch?v=9OstCMYTvok&t=774s) Thuốc bôi ngoài cho hiệu quả rất tuyệt vời. Về kiêng kỵ nếu Bên trong ứ nước có thể phối hợp đại hoàng, doanh thực chủ yếu dùng ngoài.
 
+## Vị thứ 66: thiên danh tinh
+
 [`13:12`](https://www.youtube.com/watch?v=9OstCMYTvok&t=792s) Đặc biệt tôi thường dùng cho tổn thương khoang miệng và bệnh tình dục. Ngoài ra cũng có các bài thuốc uống trong. Vị thuốc thứ 66 trong Thần Nông Bản Thảo Kinh Thiên Danh Tinh.
 
 [`13:42`](https://www.youtube.com/watch?v=9OstCMYTvok&t=822s) Thiên Danh Tinh là một vị thuốc phổ biến dễ kiếm rẻ tiền, thuốc có vị ngọt hơi đắng. Dược tính không có độc, thuốc thượng phẩm đều không độc, trị chứng vùng bụng.
@@ -120,6 +132,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`15:03`](https://www.youtube.com/watch?v=9OstCMYTvok&t=903s) Thương rất cứng, bề mặt gồ ghề thô ráp. Đa số bệnh nhân không thấy đau nếu bề mặt trơn nhẵn, khối u di động.
 
 [`15:15`](https://www.youtube.com/watch?v=9OstCMYTvok&t=915s) Và gây đau thì thường là lành tính. Đây là quy tắc kinh nghiệm chẩn đoán rất thực tế. Thiên Danh Tinh có thể gia giảm phối hợp thêm vào đơn thuốc chứ không dùng làm chủ dược, đây là vị thuốc phụ hỗ trợ.
+
+## Vị thứ 67: quyết minh tử
 
 [`15:38`](https://www.youtube.com/watch?v=9OstCMYTvok&t=938s) Vị tục đoạn mới chính là đại dược. Vị thứ 67 trong Thần Nông Bản Thảo Kinh, Quyết Minh Tử. Quyết Minh Tử có ứng dụng lâm sàng vô cùng rộng rãi.
 
@@ -136,6 +150,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`17:09`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1029s) Ta có thể sao quyết minh tử hãm trà uống hàng ngày. Ở nhà ngoài dùng trà xanh, quý vị cũng có thể dùng trà quyết minh tử đãi khách.
 
 [`17:21`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1041s) Thuốc sao xong bảo quản không lo hư hỏng. Nó hỗ trợ thị lực cực kỳ hiệu quả. Từ linh thai nhận định quyết minh tử ngoài sáng mắt còn ích tinh, tráng dương, tăng cường tinh khí.
+
+## Vị thứ 68: đan sâm
 
 [`17:45`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1065s) Quyết minh tử còn dùng bôi ngoài khi bị rắn rết, côn trùng cắn hoặc dính gai độc. Tổn thương do côn trùng chích đều dùng tốt. Vị thứ 68 là một đại dược quan trọng, đan sâm.
 
@@ -175,6 +191,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:44`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1364s) Phía sau là quyết minh tử hãm trà uống rất tốt. Thuốc không có độc tính, hoàn toàn an toàn khi sử dụng. Còn đan sâm có hình dáng màu đỏ sẫm như thế này.
 
+## Vị thứ 69: thiến thảo
+
 [`23:09`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1389s) Vị thuốc thứ 69 Vị thứ 69 thiên căn. Khi kê đơn thuốc quý vị ghi thiên căn hay thiên thảo đều được. Vị thuốc này đã từng xuất hiện trong Hoàng Đế Nội Kinh.
 
 [`23:35`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1415s) Thông thường nếu tình trạng bệnh chưa rõ ràng bệnh nhân chưa đau bụng dữ dội mà chưa nắm chắc nguyên nhân thực sự thông thường chúng ta sẽ kê thiên thảo. Thiên thảo lực hoạt huyết hóa ứ rất mạnh, phạm vi ứng dụng lại rộng rãi.
@@ -205,11 +223,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`27:28`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1648s) Đó là nét đặc sắc của thuật ngữ Đông y. Đông y có nhiều cách gọi tên độc đáo như thế. Ai thấy tóc bạc có thể làm cao thiến thảo sinh địa uống thử, rất bổ dưỡng.
 
+## Vị thứ 70: phi liêm
+
 [`27:41`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1661s) Tiếp theo vị thứ 70 Phi liêm. Vị này Trương Trọng Cảnh không dùng tới nhưng không phải thuốc không tốt. Chỉ là ngày nay ít dùng.
 
 [`27:58`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1678s) Phi liêm chủ yếu ứng dụng điều trị các bệnh ngoài da và trị ong đốt cây. Phi liêm mọc hoang rất nhiều và rẻ tiền, công dụng khu phong thấp, chỉ thống, sát trùng ngoài da, trị ong đốt và côn trùng cắn khi dùng đắp ngoài da.
 
 [`28:28`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1708s) Có thể giã cây tươi vắt lấy nước cốt bôi lên hoặc sấy khô tán mịn bôi ngoài. Cả hai cách đều hiệu quả tốt.
+
+## Vị thứ 71: ngũ vị tử
 
 [`28:50`](https://www.youtube.com/watch?v=9OstCMYTvok&t=1730s) Vị Phù Liêm này bản thân tôi ít khi sử dụng. Vị thứ 71 trọng yếu dược Ngũ Vị Tử được dùng vô cùng phổ biến.
 

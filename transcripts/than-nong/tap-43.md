@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 43
 
+Phần 8: Trung kinh: chi tử, hậu phác, sừng và côn trùng
+
+Hậu phác và chỉ thực; tần bì, sơn thù du, tử vi, long nhãn, trư linh, vị 217 (tên nghe không chắc), tùng la, vệ mộc.
+
 Video: https://www.youtube.com/watch?v=kEsyROY9iyo
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Hậu phác và chỉ thực
 
 [`00:00`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=0s) Vỏ hậu phác khi xẻ ra có vị nhẹ hơn phần lõi, cho nên vị thuốc này đi vào tỳ và vị. Điểm khác biệt là hậu phác thiên về phần vỏ.
 
@@ -57,6 +63,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:06`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=426s) Cho nên nếu gặp người sắc mặt đỏ gay bị táo bón, kèm trung tiện liên tục, quý vị chỉ cần dùng Hậu Phác chỉ thực Đại Hoàng là đủ, nếu không trung tiện tức bộ ba này chưa đủ lực, phải ra thêm Mang Tiêu, phép ra giảm đơn thuốc đơn giản như vậy.
 
+## Vị thứ 212: tần bì
+
 [`07:31`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=451s) Vị thuốc số 212 Tần Bì. Tần Bì và Tần Giao thường đi thành một cặp hay dùng chung với nhau. Vị Tần Bì. Tần Bì rất nổi tiếng khi dùng ngoài, quý vị sắc ba bát còn một bát.
 
 [`08:06`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=486s) Sắc xong dùng vải sạch lọc toàn bộ bã và cạn đi. Dùng nước này rửa mắt trị sưng đau, ngứa ngáy, đỏ rát rất tốt.
@@ -68,6 +76,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:51`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=531s) Trên lâm sàng Tần Bì được dùng nhiều trị bệnh ngoài da và chứng hoàng đản, vàng da. Chủ yếu là để trừ nhiệt, thuốc chữa nhiệt chứng.
 
 [`09:11`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=551s) Nếu là hàn chứng thì không dùng Tần Bì. Trương Trọng Cảnh cũng sử dụng Tần Bì, khi giảng đến bài thuốc đó tôi sẽ phân tích sâu hơn.
+
+## Vị thứ 213: sơn thù du
 
 [`09:23`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=563s) Trong sách ghi rất rõ công dụng của Tần Bì. Vị số 213 Tần Giao Tần Giao Có tác dụng tư âm trợ dương, dưỡng huyết sáp tinh là vị thuốc tư bổ.
 
@@ -113,6 +123,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:23`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=923s) Sơn thù du vị ngon, dễ uống hơn nhiều vị thuốc khác. Dùng sống hay chế chín đều tốt. Đông y còn ứng dụng linh hoạt, ví dụ bệnh nhân bị tiêu chảy.
 
+## Tử vi (lăng tiêu hoa)
+
 [`15:42`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=942s) Dùng các thuốc sáp niệu cầm tiêu chảy không khỏi, ta chuyển sang phép lợi tiểu. Nhìn hình dáng vị tử vi này. Ta thấy ngay đây là vị thuốc hành huyết thông ứ, chuyên trị phụ khoa, kinh nguyệt không đều.
 
 [`16:01`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=961s) Vì dùng phần hoa nên vị thuốc này đi ra biểu bì, chữa bệnh về mũi và da. Nhờ khả năng hành huyết thông ứ, thuốc dùng rất tốt cho bệnh u vú, khối u ở vú.
@@ -121,11 +133,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:27`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=987s) Hay dùng trong phụ khoa. Đại minh ghi trị mũi đỏ, nhiệt độc phong phong chẩn. Tôi xin đính chính thêm để trị sẹo lồi sau phẫu thuật trên da.
 
+## Vị thứ 218: long nhãn
+
 [`16:43`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1003s) Ta dùng bạch cương tàm để uống trong. Dùng bạch cương tàm giúp làm mờ sẹo, dưỡng da rất đẹp. Vị 218 long nhãn, sơn thù du và long nhãn.
 
 [`17:02`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1022s) Đều là thuốc tư âm bồi bổ long nhãn. Nằm trong thần nông bản thảo kinh, bản quy ty thang. Dùng long nhãn để bổ huyết.
 
 [`17:18`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1038s) Long nhãn khô nếm vị ngọt, tính bình rất ngon, hãm trà uống hàng ngày rất tốt. Long nhãn tư dưỡng tốt, ích tỳ sinh cơ bắp vì vị ngọt.
+
+## Trư linh (lẫn trong ghi âm)
 
 [`17:30`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1050s) Trong cổ phương là vị thuốc lợi niệu, tuy nhiên tác dụng lợi niệu của đông y. Khác tây y, thuốc lợi tiểu tây y yêu cầu uống nhiều nước, còn đông y lợi niệu lại giúp giảm khát. Người bị tiêu khát dùng trư linh sẽ bớt khát, cho nên trị tiêu khát vẫn dùng trư linh.
 
@@ -147,6 +163,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:51`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1191s) Sỏi thận ta phối hợp Trương Linh với Hoạt Thạch. Dùng vị làm mềm chất cứng phối ngũ Trương Linh trạch. Nếu sỏi sắc nhọn cọ xát làm rách niệu đạo gây đi tiểu ra máu.
 
+## Trư linh thang; vị thứ 217 (tên nghe không chắc, ít dùng)
+
 [`20:08`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1208s) Ta ra thêm A Giao vào tạo thành bài Trương Linh Thang nổi tiếng. Vị 217 Bạch Cập, ít dùng nên lướt qua. Vị 218 Long Nhãn, Sơn Thủ Du và Long Nhãn.
 
 [`20:26`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1226s) Đều là thuốc tư âm, bồi bổ Long Nhãn. Nằm trong Thần Nông Bản Thảo Kinh, bài Quy Tỳ Thang. Dùng Long Nhãn để bổ huyết.
@@ -165,11 +183,17 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:23`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1343s) Giúp dưỡng tâm an thần, chị em phụ nữ khí huyết hư yếu. Da dẻ kém tươi tắn nên dùng long nhãn. Liều lượng hai ba chỉ, có thể dùng linh hoạt vì đây cũng như thực phẩm.
 
+## Vị thứ 219: tùng la
+
 [`22:42`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1362s) Sắc thuốc xong có thể ăn cả phần cạn long nhãn rất ngon. Vị 219 Tùng La, thuốc dũng thổ gây nôn. Hiện nay ít dùng thuốc gây nôn vì có thể tự nhiên hơn như kích thích họng hoặc ấn huyệt nội quan. Tùng La giúp nôn đờm tích tụ, lâm sàng hiện ít dùng.
+
+## Vị thứ 220: vệ mộc
 
 [`23:06`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1386s) Vị 220 Vệ Mộc. Dùng trong phụ khoa để điều kinh chỉ thống, chữa đau bụng kinh. Vị Đương Sáp tính hàn, tác dụng điều kinh chỉ thống.
 
 [`23:24`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1404s) Dù không phải vị chủ lực như Bạch Thược, Đan Bì hay Đương Quy nhưng có tác dụng phá túc huyết, thông kinh nguyệt, giải uốn kết rất tốt. Vì tính hàn nên thuốc dùng cho nhiệt chứng.
+
+## Long nhãn (đoạn nhắc lại)
 
 [`23:41`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1421s) Bài Quy Tỳ Thang dùng long nhãn để bổ huyết. Long nhãn bổ huyết rất hiệu quả. Long nhãn khô có vị ngọt. Rất dễ sử dụng.
 
@@ -190,6 +214,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:37`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1597s) Phụ nữ khí huyết suy nhược. Sắc mặt kém tươi tắn đều nên dùng long nhãn để bổ huyết. Giúp ích khí nở cơ bắp, khai vị kiện tỳ.
 
 [`26:55`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1615s) Ứng dụng rất hiệu quả. Liều lượng sử dụng khá linh hoạt. Vì là thực phẩm bổ dưỡng, dùng từ hai đến ba chỉ tùy nhu cầu.
+
+## Tùng la và vệ mộc (đoạn nhắc lại)
 
 [`27:19`](https://www.youtube.com/watch?v=kEsyROY9iyo&t=1639s) Sắc thuốc xong có thể vớt quả long nhãn ra ăn trực tiếp. Vị 219 Tùng la vị thuốc giúp thổ gây nôn. Hiện nay ít dùng vì có nhiều phương pháp khác nhẹ nhàng hơn.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 42
 
+Phần 8: Trung kinh: chi tử, hậu phác, sừng và côn trùng
+
+Hết trúc diệp; ngô thù du (cầm nôn hư hàn, nôn nghén); chi tử; chỉ thực và chỉ xác.
+
 Video: https://www.youtube.com/watch?v=MyGcAV4b-h8
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Trúc diệp (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=0s) Vị thuốc tôi thích dùng nhất chính là Trúc Diệp với liều ba tiền. Ví dụ như dùng Thiên Hoa Phấn không mang lại hiệu quả tốt. Hoặc phối hợp Cát Căn với Thiên Hoa Phấn liều năm tiền. Vị Trúc Diệp này giúp kéo tân dịch lên trên.
 
@@ -20,6 +26,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:33`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=93s) Trong nhóm thuốc tính hàn chúng ta chia ra nhiều loại hàn với tính chất rất khác nhau. Trúc Diệp là vị thuốc hàn nhưng đặc tính của nó hoàn toàn khác biệt so với Hoàng Liên hay Hoàng Cầm. Nếu không phân tích dựa trên các cổ phương kinh điển thì sẽ rất khó để phân biệt rõ ràng sự khác nhau này.
 
 [`01:52`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=112s) Khi giảm đến phương thang ta sẽ thấy rõ Trương Trọng Cảnh chọn Hoàng Cầm, Hoàng Liên ở bài này chứ không dùng Trúc Diệp. Nhưng trong phụ khoa ông lại chọn Diệp chứ không dùng Hoàng Cầm, Hoàng Liên. Điều đó chứa được ý nghĩa sâu xa.
+
+## Vị thứ 207: ngô thù du
 
 [`02:15`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=135s) Tiếp theo là vị thuốc thứ 207. Vị ngô thủ du này được ứng dụng. Vị Ngô Thù Du này được ứng dụng vô cùng rộng rãi trong kinh phương.
 
@@ -143,6 +151,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:20`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1040s) Ngô Thù Du đi kèm Can Khương. Là cặp đôi thường xuyên xuất hiện cùng nhau trong phương thang. Như Tân Di đi với Thương Nhĩ Tử, Quế Chi đi với Bạch Thược luôn theo cặp.
 
+## Nôn nghén và nhân sâm bán hạ can khương thang
+
 [`17:38`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1058s) Đây là phương thuốc rất nổi tiếng để trị nôn mửa, trấn định nôn nghịch. Đương nhiên điều kiện là bệnh nhân phải thuộc chứng hư hàn. Có thai phụ chạy đến bảo, thầy ơi, hiện tại tôi đang mang thai 5 tháng.
 
 [`17:53`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1073s) Mà nôn mửa suốt 5 tháng qua, ngày nào cũng ôm bồn cầu thì sống sao nổi. Mang thai sinh con là thiên chức, nôn mửa dữ dội như vậy phải làm sao?
@@ -162,6 +172,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:46`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1186s) Thai nghén nôn mửa, nếu nghĩ không thông, bạn tìm tây y, nghĩ thông suốt bạn tìm đông y, tùy bạn lựa chọn. Phương thuốc này đã được sử dụng suốt 1800 năm, chỉ với ba vị thuốc.
 
 [`20:00`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1200s) Tôi đã nói rồi, sau này các vị kê đơn không cần học vẹt. Tự nhiên giơ tay là có phương thuốc thích hợp ngay. Kê đơn không nên học thuộc lòng quá cứng nhắc.
+
+## Vị thứ 208: chi tử (dành dành)
 
 [`20:11`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1211s) Tạm nghỉ một chút, tiết sau chúng ta giảng bài 208. Bài 208 vị thuốc chi Ai cũng biết hoa Chi Tử rất đẹp, đúng không nào?
 
@@ -197,7 +209,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:32`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1472s) Từ Đạt Thái giải thích rất hay, chỉ tử chuyên thanh vị nhiệt, tả hỏa cực mạnh khi hỏa quá thích. Cả thực hỏa lẫn hư hỏa đều có thể dùng chỉ tử, liều dùng từ một tiền đến ba tiền đều được. Nhưng chỉ tử rất đắng.
 
+## Phụ nhi và vô cô (không còn nhận diện)
+
 [`24:49`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1489s) Vị thuốc phụ nhi và vô cô ở đoạn sau không ai còn nhận diện được nguyên dạng thảo dược thực sự của nó nữa.
+
+## Chỉ thực và chỉ xác
 
 [`25:03`](https://www.youtube.com/watch?v=MyGcAV4b-h8&t=1503s) Tuy nhiên trong bản thảo vẫn giữ nguyên nên chúng ta không xóa bỏ, giữ nguyên trong sách. Xin mời các vị xem vị thứ 20 chỉ thực.
 

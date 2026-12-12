@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 32
 
+Phần 6: Trung kinh: khoáng vật
+
+Cách dùng hùng hoàng; thạch lưu huỳnh (bổ dương, trị phù, bỏng) và cảnh báo ngộ độc; thư hoàng; kim dịch đan của Cát Hồng.
+
 Video: https://www.youtube.com/watch?v=BiTNxAoJeFA
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Hùng hoàng (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=0s) Đừng uống tùy tiện, chỉ khi cấp bách mới dùng. Lát nữa tôi sẽ giới thiệu vị ba đậu này đáng sợ ra sao. Sức tấn công của nó rất mạnh, khi phối hợp ba đậu với Hùng Hoàng, còn Uất Kim là vị thuốc hòa hoãn. Có thể làm cho khí tán khai ra, khi phun vào cổ họng thuốc sẽ đả thông một đường.
 
@@ -16,6 +22,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`01:02`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=62s) Hoàn toàn có thể kết hợp sử dụng cùng nhau. Vị thuốc đầu tiên trong Trung Kinh chính là Hùng Hoàng. Khi dùng Hùng Hoàng làm thuốc theo đường uống, vì Hùng Hoàng có vị cay đắng tính rất nhiệt nên sau khi sắc xong thuốc thang chỉ cần rắc một chút xíu Hùng Hoàng vào rồi uống.
 
 [`01:24`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=84s) Liều lượng không phải một lượng hay hai lượng mà chỉ một phân, hai phân, tuyệt đối không dùng tới năm phân hay một tiền. Chỉ hòa một chút xíu vào thuốc rồi uống, khi sử dụng nhất định phải là trong bụng có ký sinh trùng hoặc trường hợp bị trúng độc chúng ta mới dùng đường uống, như khi bị rắn độc cắn.
+
+## Vị thứ 144: thạch lưu huỳnh
 
 [`01:48`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=108s) Trường hợp rất nghiêm trọng mới cho uống trong. Vị thuốc thứ hai trong Trung Kinh chính là Lưu Huỳnh, tức Thạch Lưu Huỳnh. Ngay từ đầu Bản Thảo Kinh tôi đã nói, những vị thuốc thực sự chữa trị bệnh tật nằm ở Trung Kinh.
 
@@ -151,6 +159,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:33`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1113s) Nguồn nước ở Cao Hùng ô nhiễm kim loại. Người dân uống vào gây bí tiểu dùng lưu huỳnh vào. Ai uống cũng giải phóng được nước tiểu.
 
+## Vị thứ 145: thư hoàng
+
 [`18:53`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1133s) Đó là vị thứ 144, vị thuốc thứ 145 là thư hoàng. Thư hoàng và hùng hoàng có nguồn gốc sản xuất giống nhau. Ta hay dùng hùng hoàng chứ ít dùng thư hoàng. Công năng của thư hoàng tương tự hùng hoàng nhưng không thể uống. Chỉ được dùng ngoài da để sát trùng, diệt nấm.
 
 [`19:18`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1158s) Chữa các loại mụn nhọt mọc trên đầu. Rất hiệu quả. Về lưu huỳnh, y học hiện đại phương Tây cũng chế thành cao lưu huỳnh để đắp lên vết thương.
@@ -158,6 +168,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:33`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1173s) Đông y dùng bột lưu huỳnh rắc lên vết bỏng rất tốt vì lưu huỳnh sinh ra từ miệng núi lửa. Nó khống chế được nhiệt hỏa.
 
 [`19:47`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1187s) Tây y làm dạng cao xử lý vết bỏng, tiết học sau chúng ta sẽ tiếp tục. Ở tiết học trước chúng ta đã tìm hiểu vị thứ 144 là thạch lưu huỳnh.
+
+## Lưu huỳnh khác sinh phụ tử, nhục quế
 
 [`19:59`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1199s) Tôi xin bổ sung lưu huỳnh là vị thuốc tôi rất hay dùng trong lâm sàng. Hiện nay trong giới Đông y chẳng mấy ai dám sử dụng.
 
@@ -197,6 +209,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:53`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1433s) Tôi xin nhấn mạnh lại, dùng sống là để công kiên phá khối u cứng. Bào chế chín rồi là để tư bổ. Để tư bổ và củng cố dương khí thì lực lượng mạnh nhất chính là thạch lưu huỳnh, các bệnh suy giảm tinh khí. Nam giới thiếu tinh trùng, tinh yếu, liệt dương vô sinh hay nữ giới, hiếm muộn bất dựng, cả nam lẫn nữ đều dùng được.
 
+## Kim dịch đan của Cát Hồng
+
 [`24:19`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1459s) Ngày xưa có một vị tiên nhân trong truyền thuyết, tên là gì nhỉ? Cát Hồng đúng không? Ông ấy viết cuốn sách gì? Cuốn Bảo Pháp Tử, ai chẳng muốn luyện tiên thuật làm thần tiên. Trong cuốn Bảo Pháp Tử có giới thiệu bài thuốc Kim Dịch Đan.
 
 [`24:41`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1481s) Kim trong kim loại vàng. Kim Dịch Đan chính là nói về lưu huỳnh. Phương pháp luyện đơn vị thuốc thạch lưu huỳnh độc vị.
@@ -216,6 +230,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`26:24`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1584s) Thật tiếc là bây giờ ít ai biết cách sử dụng vị thuốc này. Quý vị có thể tự thử chế biến kim dịch đả theo phương pháp này xem sao, cứ yên tâm. Dù là lưu huỳnh chế hay sống, hễ bị trúng độc lưu huỳnh thì ăn thịt vịt vào sẽ giải độc rất nhanh.
 
 [`26:44`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1604s) Mua một bát súp thịt vịt ăn vào là khỏi ngay. Thiên nhiên vạn vật vốn tương sinh tương khắc, đó là thạch lưu huỳnh. Tiết trước tôi có đề cập tới các hãng dược phương Tây.
+
+## Lưu huỳnh trị bỏng
 
 [`26:56`](https://www.youtube.com/watch?v=BiTNxAoJeFA&t=1616s) Phối hợp lưu huỳnh với chất nền thành dạng cao để đắp lên vết thương. Quý vị ghi nhớ, khi xử lý vết thương ngoài da lúc bị bỏng da tạo thành những phỏng nước rất to.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 27
 
+Phần 5: Thượng kinh: cây, động vật và vị ngọt
+
+Trần bì và thanh bì; huyết dư thán (tóc); long cốt; xạ hương; ngưu hoàng; mỡ gấu (nay bị cấm).
+
 Video: https://www.youtube.com/watch?v=8khERiNsnVE
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Trần bì (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=8khERiNsnVE&t=0s) Khi tỳ vị bị thực tích khó tiêu, quý vì có thể dùng trần bì để giáng khí thông trệ. Lý do chúng ta nhấn mạnh công năng giáng khí rất đơn giản. Khi quán tưởng đường đi của khí từ dạ dày xuống tiểu tràng rồi đại tràng, thức ăn nạp vào cơ thể sẽ đi một đường thẳng từ thực quản xuống.
 
@@ -51,6 +57,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:19`](https://www.youtube.com/watch?v=8khERiNsnVE&t=319s) Cho nên khi thấy bụng bị tích thủy, cơ nhục teo xơ hay toàn thân bị phù thũng chúng ta đều áp dụng phương pháp kiện tỳ để điều trị và vị thuốc trần bì chính là một dược liệu kiện tỳ rất hiệu quả.
 
+## Vị thứ 112: huyết dư thán (tóc)
+
 [`05:37`](https://www.youtube.com/watch?v=8khERiNsnVE&t=337s) Vị thuốc tiếp theo gọi là huyết dư thán, tức là tóc của con người. Tóc thì ở đâu cũng có nhưng lưu ý tuyệt đối không dùng tóc giả là bằng sợi hóa học.
 
 [`05:47`](https://www.youtube.com/watch?v=8khERiNsnVE&t=347s) Dĩ nhiên nếu tóc giả đó làm từ tóc thật của người thì vẫn sử dụng được. Tóc tuy ban đầu có mùi hôi rất khó chịu.
@@ -76,6 +84,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:45`](https://www.youtube.com/watch?v=8khERiNsnVE&t=525s) Uống vào chỉ sau vài phút là thấy tác dụng ngay. Đây là một vị thuốc ứng dụng rất dũng mãnh, rất hiệu nghiệm. Chu Đan Khê ghi nhận tóc nung thán giúp tiêu ứ huyết, cầm máu lưỡi và tư âm cực nhanh.
 
 [`08:59`](https://www.youtube.com/watch?v=8khERiNsnVE&t=539s) Tác dụng tư âm diễn ra rất mau lẹ bởi vì tóc vốn được tạo thành từ dư khí của huyết. Dược tính vị can ôn cay và ấm, kết hợp với vị đắng.
+
+## Vị thứ 113: long cốt
 
 [`09:18`](https://www.youtube.com/watch?v=8khERiNsnVE&t=558s) Mời quý vị xem tiếp ở trang 113. Trang 113. Vị thuốc thứ 113. Vị thuốc Long Cốt. Long Cốt thực chất là một loại hóa thạch động vật.
 
@@ -118,6 +128,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`14:22`](https://www.youtube.com/watch?v=8khERiNsnVE&t=862s) Long Cốt chính là vị thuốc chủ chốt để trị chứng bụng dưới đập nảy này. Khi thấy bệnh nhân tâm thần hoảng loạn, thần trí bất an hoặc bị vã mồ hôi trộm tôi đều ứng dụng vị Long Cốt.
 
 [`14:40`](https://www.youtube.com/watch?v=8khERiNsnVE&t=880s) Đặc biệt là các chứng đạo hãn, di tinh hay lo âu hoảng sợ. Sử dụng Long Cốt mang lại hiệu quả rất cao. Các y gia nam phái cũng dùng Long Cốt để thu liễm tiềm dương.
+
+## Vị thứ 114: xạ hương
 
 [`14:58`](https://www.youtube.com/watch?v=8khERiNsnVE&t=898s) Vị thuốc thứ 114 là Xạ Hương. Xạ Hương từ xưa tới nay luôn nổi tiếng. Là vị thuốc có hương thơm vô cùng đặc biệt.
 
@@ -197,6 +209,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`24:12`](https://www.youtube.com/watch?v=8khERiNsnVE&t=1452s) Dùng các cách khử mùi thông thường cũng không hiệu quả. Trong điều trị bệnh nặng, dùng Ba Đậu, Tỳ Sương, Hùng Hoàng. Ta thường lấy Cổ Phương làm nền tảng để ngũ xạ hương.
 
+## Vị thứ 115: ngưu hoàng
+
 [`24:31`](https://www.youtube.com/watch?v=8khERiNsnVE&t=1471s) Vị thuốc thứ 115, Ngưu Hoàng. Bài thuốc Ngưu Hoàng Thanh Tâm Hoàn của nhà thuốc Đồng Nhân Đường rất nổi tiếng từ xưa tới nay.
 
 [`24:45`](https://www.youtube.com/watch?v=8khERiNsnVE&t=1485s) Trong Cổ Phương Chương Trọng Cảnh không dùng Ngưu Hoàng. Ngưu Hoàng thực chất là sỏi mật của con bò bị bệnh. Danh y Mộng Hiền thời Tân Phương gia có nói xạ hương trừ được bách bệnh, trị tất cả các loại ác khí trong cơ thể. Ác khí chính là các bệnh chứng nghiêm trọng, tức bệnh ý nặng.
@@ -224,6 +238,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:28`](https://www.youtube.com/watch?v=8khERiNsnVE&t=1648s) Nam phái hay dùng Ngưu Hoàng làm vị thuốc thanh nhiệt hàn lương để trị chứng co giật. Điển dạng trên lâm sàng. Ngày xưa bài Ngưu Hoàng Thanh Tâm Hoàn bán rất chạy vì trẻ nhỏ bị sốt cao, co giật, viêm họng, viêm amidan, hay trẻ em bị co giật nổi mẩn đỏ ngoài da đều sử dụng.
 
 [`27:58`](https://www.youtube.com/watch?v=8khERiNsnVE&t=1678s) Ngưu Hoàng để điều trị liều dùng bình thường từ 5 phân đến 1 tiền. Khi có được Ngưu Hoàng trong tay, quý vị hòa trực tiếp vào nước thuốc uống hoặc hòa trực tiếp bột sinh dược. Bản thân tôi ít khi kê Ngưu Hoàng vì mùi rất nồng.
+
+## Vị thứ 116: hùng chỉ (mỡ gấu)
 
 [`28:24`](https://www.youtube.com/watch?v=8khERiNsnVE&t=1704s) Vị thuốc thứ 116 Hùng Trĩ Mỡ Gấu. Vị này hiện đã cấm theo luật bảo vệ động vật. Là lớp mỡ của loài gấu. Có lần công an bắt giữ hơn trăm cặp tay gấu, nghĩ xem đã tàn sát biết bao nhiêu con gấu. Việc giết gấu, lấy tay gấu thật quá tàn nhẫn, bản thân tôi hầu như chưa từng kê vị thuốc này.
 

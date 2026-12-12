@@ -13,7 +13,7 @@ def build(built):
     for c in COURSES.values():
         lessons = built[c["id"]]
         hours = round(sum(l["thoi_luong"] for l in lessons) / 3600)
-        kind = "Có chuyên đề, ý chính và thuật ngữ" if c["bien_soan"] else "Lời giảng kèm video, có tìm kiếm"
+        kind = c["the_trang_chu"] if c["bien_soan"] else "Lời giảng kèm video, có tìm kiếm"
         cards.append(
             f'<a class="course" href="{c["thu_muc"]}index.html"><span class="seal" aria-hidden="true">{c["an"]}</span>'
             f'<div><h2>{esc(c["ten"])}</h2><p>{esc(c["mo_ta"])}.</p>'

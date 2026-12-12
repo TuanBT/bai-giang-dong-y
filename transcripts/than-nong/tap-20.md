@@ -1,15 +1,23 @@
 # Thần Nông Bản Thảo Kinh, tập 20
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Hoàng kỳ cho phù và thai sản; nhục thung dung, phòng phong, bồ hoàng, hương bồ và tục đoạn.
+
 Video: https://www.youtube.com/watch?v=nqgKxeM_zLM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Hoàng kỳ (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=0s) Trường hợp dịch thủy tích tụ làm tắc nghẽn thủy đạo, mủ hoại tử hay tích thủy ở vùng bụng đều có thể dùng Hoàng Kỳ. Vị thuốc này có khả năng giải trừ tích thủy rất mạnh mẽ.
 
 [`00:12`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=12s) Về phương diện này, các danh gia như Nhật Hoa Tử có nói, Hoàng Kỳ có đặc tính thẩm thấu rất sâu. Đối với các bệnh lý ở vùng họng như tôi từng chia sẻ trong phần châm cứu, toàn bộ vùng họng chính là hội hải của khí. Tất cả các vị thuốc hành khí đều có thể ứng dụng khi họng sưng đau như viêm amidan hoặc khi xuất hiện khối cứng, khối u vùng họng hay viêm tuyến mang tai.
 
 [`00:44`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=44s) Những trường hợp này đều cần dùng thuốc hành khí mà Hoàng Kỳ chính là vị thuốc hành khí rất hay, tương tự Mộc Hương. Mộc Hương cũng chính là một vị thuốc hành khí. Nó giúp cho khí cơ trong cơ thể được lưu thông trôi chảy.
+
+## Hoàng kỳ và thai sản
 
 [`00:59`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=59s) Nhật Hoa Tử nói rằng, phụ nữ gặp các bệnh trước và sau sinh hay kinh nguyệt không đều, Hoàng Kỳ đều chữa được. Quan niệm của Đông y về việc sinh nở của người phụ nữ là trong suốt thai kỳ, người thầy thuốc sẽ tìm cách điều chỉnh cơ thể khiến cho khí hư nhưng huyết lại vượng, duy trì trạng thái khí hư huyết vượng cho thai phụ.
 
@@ -41,6 +49,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`05:31`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=331s) Đặc tính này của cơ thể hoàn toàn tương đồng với dược tính của hoàng kỳ. Xem tiếp trang 54 dòng thứ ba, Đường Tông Hải khẳng định hoàng kỳ là lương dược của tam tiêu, giúp thoát lý đạt biểu. Cho nên trong các trường hợp cơ thể bị tích thủy, nhất định phải trọng dụng hoàng kỳ.
 
+## Hoàng kỳ trị phù và hoàng hãn
+
 [`05:50`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=350s) Thủy thũng do thực chứng thì chưa chắc cần dùng, ví như Chư linh thang hay Ngũ linh tán đã trục thủy ra rồi. Nhưng đối với chứng phù thũng do hư chứng, cơ thể suy nhược tích nước thì bắt buộc phải dùng hoàng kỳ liều cao. Có thể dùng từ năm chỉ cho tới một lạng, thậm chí đến ba lạng cũng không sao cả.
 
 [`06:06`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=366s) Từ trước đến nay, chưa từng có ai tử vong vì dùng hoàng kỳ, nước thuốc có màu vàng thuộc thổ mà thổ thì khắc chế được thủy. Bởi vậy đây là một vị thuốc nhận được sự ưu ái rất lớn từ thiên nhiên. Kết luận của Đường Tông Hải là hoàng kỳ cùng với quế bì đều đi vào kinh tỳ và thông lợi tam tiêu.
@@ -66,6 +76,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:52`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=532s) Nhờ tính chất đi ra bề mặt cơ thể để chủ trị thủy dịch nên khi bệnh nhân than phiền toàn thân bị sưng phù tích thủy đó chính là tín hiệu cho thấy cần phải trọng dụng vị thuốc hoàng kỳ. Về phương pháp điều trị chi tiết các vị có thể tham khảo thêm trong tài liệu.
 
 [`09:14`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=554s) Đến đây chư vị đã hiểu rõ khi phế khí hư suy. Khi cơ thể bị phù thũng hay tích dịch đều có thể dùng hoàng kỳ, phụ nữ sắp sinh dùng cũng rất tốt.
+
+## Vị thứ 59: nhục thung dung
 
 [`09:27`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=567s) Đây là một vị thuốc vô cùng giá trị trong lâm sàng. Đến vị thuốc thứ 59. Nguyên văn trong bản thảo ghi là nhục tùng dung, nếu viết chữ này ra đơn thuốc tiệm thuốc sẽ bảo các vị viết sai chữ. Hiện nay chúng ta thường gọi là nhục tùng dung.
 
@@ -147,6 +159,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:12`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1152s) Nếu vị mặn chưa đủ lực làm bền vững thận khí, thêm chút vị đắng sẽ tạo ra công lực rất mạnh. Thầy thuốc có thể gia giảm để tạo ra tác dụng bổ mạnh, bổ trung bình hay bổ nhẹ tùy trường hợp.
 
+## Vị thứ 60: phòng phong
+
 [`19:21`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1161s) Người làm thầy thuốc phải có ý đức, tuyệt đối không được dùng kiến thức để gây hại người khác. Tôi chia sẻ những kỹ thuật phối ngũ này là để các vị hiểu sâu về cơ chế phối ngũ. thuốc thứ 60 phòng phong.
 
 [`19:35`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1175s) Phòng phong là một vị thuốc rất nổi tiếng và được dùng phổ biến trong Kim Phương. Thuốc được ứng dụng nhiều trong các bài trị phong thấp, đau nhức xương khớp. Phòng phong có công năng trừ phong mạnh mẽ, vị cay ngọt, tính ấm.
@@ -201,6 +215,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`26:02`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1562s) Khí hương thơm tính ấm đi vào tỳ giúp phát tán phong hàn ở phần cơ. Nhận biết cơ thịt có mùi thơm rất đơn giản khi nướng thịt các loài động vật sẽ tỏa ra mùi thơm ngào ngạt vì bản chất của cơ thịt thuộc tỳ thổ mang hương vị thơm. Tác động của nhiệt độ nướng sẽ làm hương vị tự nhiên đó phát tán ra ngoài.
 
+## Vị thứ 61: bồ hoàng
+
 [`26:24`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1584s) Hiểu được lý luận này sẽ giúp vận dụng vị thuốc một cách tinh tế. Vị thuốc thứ 61 là Bồ Hoàng. Các vị có thể quan sát mẫu dược liệu Bồ Hoàng đang được truyền tay nhau.
 
 [`26:35`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1595s) Bồ Hoàng được ứng dụng rộng rãi trong cả nội khoa lẫn ngoại khoa. Bản chất của Bồ Hoàng chính là phấn hoa của cây thủy đao cỏ nến.
@@ -217,9 +233,13 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`28:07`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1687s) Thời chiến tranh ngày trước, binh lính thường mang theo bột Bồ Hoàng bên mình. Khi bị thương do dao chém gươm đâm, chỉ cần rắc bột Bồ Hoàng lên là vết thương dừng máu ngay.
 
+## Vị thứ 62: hương bồ
+
 [`28:20`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1700s) Hiệu quả cầm máu rất vượt trội. Vị thuốc thứ 62 là Hương Bồ. Hương Bồ và Bồ Hoàng có tính chất khá tương đồng, nhưng hiện nay chủ yếu dùng bồ hoàng. Ít khi sử dụng hương bồ trong các đơn thuốc hiện đại.
 
 [`28:43`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1723s) Cả hai vị thuốc này đều thuộc nhóm hoạt huyết hóa ứ, thanh nhiệt giải độc, chỉ cần ghi nhớ các đặc tính cốt lõi này là đủ vận dụng. Vị thuốc thứ 63 là tục đoạn.
+
+## Vị thứ 63: tục đoạn
 
 [`28:56`](https://www.youtube.com/watch?v=nqgKxeM_zLM&t=1736s) Tục đoạn là vị thuốc được chúng ta sử dụng với tần suất rất cao trong lâm sàng. Trương Trọng Cảnh ít dùng vị này, nhưng trong thương khoa hiện đại thì tục đoạn là chủ dược.
 

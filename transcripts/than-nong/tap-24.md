@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 24
 
+Phần 4: Thượng kinh: cỏ, thông kinh lạc, quế
+
+Phần cuối quế chi; nhục quế và mệnh môn hoả; tùng tử cùng các phần của cây thông.
+
 Video: https://www.youtube.com/watch?v=zrNkabwjGEM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Quế chi (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=0s) Ví dụ như trái tim của quý vị nằm ở đây, tim ở bên này, máu đi vào rồi đi ra. Rồi đến một ngày nọ.
 
@@ -28,6 +34,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`02:28`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=148s) Liều quế chi của chúng ta phải giảm bớt đi bởi vì quế chi không thể chỉ huyết tức không thể cầm máu, nó có tính tân cam phát tán nên không thể cầm máu. Bệnh nhân đang xuất huyết, chảy máu ồ ạt mà quý vị lại cho thêm quế chi thì chẳng khác nào đổ dầu vào lửa, máu sẽ chảy ra nhiều hơn bởi vì nó là vị thuốc tân cam phát tán, không phải thuốc thu liễm giữ máu.
 
 [`02:43`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=163s) Quý vị phải thêm các vị thuốc liễm huyết. Thuốc chỉ huyết cầm máu đúng không? Phía trước có rất nhiều vị như tục đoạn chẳng hạn đều là thuốc cầm máu rất tốt.
+
+## Vị thứ 93: nhục quế (khuẩn quế)
 
 [`02:56`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=176s) Loại thuốc này khi bào chế không cần cầu kỳ, quý vị bỏ bớt phần vỏ thô bên ngoài đi là được. Tiếp theo xin mời quý vị nhìn vị thuốc này khuẩn quế tức nhục quế.
 
@@ -89,6 +97,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`11:02`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=662s) Loại đắt tiền quý vị cứ xin thêm vài gói mang theo người để cấp cứu. Tôi luôn nhấn mạnh người phương Tây uống được mà người mình uống Đông y lại bảo không được, bảo Đông y không hiệu quả. Trong khi người Tây đem làm thức uống hàng ngày. Bản thân uống cà phê rắc quế nhưng lại bảo Đông y không tốt, thật vớ vẩn.
 
+## Phân biệt nhục quế, quế chi, quế bì
+
 [`11:24`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=684s) Như vậy, cho nên khi dùng nhục quế ở đây, điều quan trọng nhất là mọi người phải phân biệt rõ khi nào dùng nhục quế, khi nào dùng quế chi, khi nào dùng quế bì, nhục quế vào thận tạng chữa mệnh môn hỏa suy.
 
 [`11:42`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=702s) Còn quế bì thì chủ trị vùng thượng thân vì là vỏ nên đi lên trên. Quế chi chủ trị huyết mạch không thông. Như trường hợp tê tay tê chân thì dùng quế chi.
@@ -98,6 +108,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`12:16`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=736s) Trong sách của Đường Đông Hải, đoạn sau có nói Quế Chi là vị thuốc ôn huyết. Trọng điểm phần này chúng ta vừa giới thiệu xong rồi. Trong phần phụ lục có ghi nó chữa ngũ lao thất thương, phá được tất cả các khối cứng. Trưng hà đều là các khối u cứng, khối u ung thư.
 
 [`12:34`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=754s) Nó có khả năng phá khối tiêu huyết trệ, trị đau khớp, nối liền gân xương. Cho nên khi gặp chứng phong thấp đau khớp, các vị học đến đây chắc đã hiểu rồi. Vị Bạch Truật này quý vị đã biết chưa? Bạch Truật là để trừ thấp. Đúng không nào? Còn Quế Chi đi vào cơ thịt để trừ phong.
+
+## Phối ngũ trị phong hàn thấp tý
 
 [`12:57`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=777s) Nó trừ được phong, Bạch Truật trừ thấp, Quế Chi trừ phong, thế còn hàn thì sao? Nếu hàn ngưng trệ ở các khớp gây đau đớn dữ dội, tức chứng phong hàn thấp tý, ta kê thuốc trừ hàn. Kê thuốc trừ phong, kê thuốc trừ thấp, phối hợp lại sẽ thành một đơn thuốc rất hay.
 
@@ -117,6 +129,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`14:54`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=894s) Vì vậy quý vị phải thật thạo biện chứng. Cho nên khi giới thiệu Thương Hàn Kim Quỹ, tôi sẽ quay lại nói về Lục Kinh biện chứng. Kết hợp với châm cứu, rồi sau đó phân tích các ca bệnh thực tế, làm sao để phối hợp châm cứu và dùng thuốc, bệnh nhân vừa bước vào, chẩn đoán xong, châm cứu xong, rồi kê thêm bài Kim Phương, không một ai là không khỏi.
 
+## Biện chứng, không theo chỉ số xét nghiệm
+
 [`15:14`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=914s) Hiệu quả đó là tuyệt vời nhất. Còn đa số các thầy đông y hiện nay ở bên ngoài hay ở đại lục, họ không biện chứng luận trị mà lại nhìn vào kết quả xét nghiệm máu để luận trị. Thấy cholesterol cao quá, chỉ số triglyceride cao quá, hay chỉ số PSA tầm soát ung thư tuyến tiền liệt cao quá là bốc đơn chữa tuyến tiền liệt hay chữa mỡ máu.
 
 [`15:41`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=941s) Đông y chính thống không làm như vậy, dù là chỉ số PSA gì đi nữa ta cũng bỏ qua, gạt hết tên bệnh sang một bên, hoàn toàn dựa vào biện chứng luận trị. Cho nên ở đây chúng ta toàn giảng về trị chứng. Hãy suy nghĩ xem vị Quế Chi chúng ta vừa nói.
@@ -135,11 +149,15 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`17:32`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1052s) Vì sao? Quý vị có thể kê thêm thuốc khác để dọn sạch đại tiện ra ngoài rồi mới dùng nhục quế, ta phối hợp thuốc thanh đại tiện vào.
 
+## Bốn điều giữ cho người bệnh nặng
+
 [`17:40`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1060s) Khi điều trị bệnh trên lâm sàng, chúng ta nhất định phải chú trọng tân trần đại tạng, tức là trao đổi chất, cái gọi là tân trần đại tạng, tức cái mới đi vào thì cái cũ phải đi ra, ăn vào thì trong vòng 24 giờ nhất định phải đào thải ra ngoài, đúng không?
 
 [`17:52`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1072s) Nếu ăn vào mà 48 giờ vẫn chưa thải ra thì thứ đó đọng lại trong cơ thể chính là chất độc. Quý vị đang chữa ung thư cho họ mà độc tố vẫn nằm, ứ đọng bên trong thì quý vị phải đồng thời đẩy độc tố đó ra. Hai việc này phải tiến hành song song, cho nên bất luận trong người họ là bệnh gì, nguyên tắc lớn nhất khi điều trị, thứ nhất là giữ cho đại tiểu tiện luôn thông suốt, thứ hai là giữ cho khẩu vị ăn ngon, thứ ba là tìm mọi cách giúp bệnh nhân ngủ được, thứ tư là làm cho tinh thần họ thoải mái.
 
 [`18:15`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1095s) Làm được thế là quý vị đã thắng rồi. Tôi nghĩ chỉ cần như vậy là đã cầm chắc chiến thắng. Còn làm cách nào thì tùy thuộc vào khả năng suy nghĩ của quý vị.
+
+## Dương dược nâng nhọt và đầu vú thụt
 
 [`18:25`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1105s) Cho nên rất nhiều danh gia Kim Phương ngày xưa đều dùng nhục quế để trị các khối u cứng. Trần Tuyển có nói, vị này giúp dẫn huyết hóa mủ tiêu nhọt khi mủ không mọc vỡ ra được. Đại đa số các vị dương dược loại nhục quế này đều thuộc dương dược.
 
@@ -162,6 +180,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`20:28`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1228s) Đúng là qua đời theo cách như vậy. Người thông minh thì không dẫm vào vết xe đổ, phải rút ra bài học từ thực tế. Nếu quý vị cũng bị tiểu đường như vậy mà vẫn đi theo con đường của cụ Tưởng Kinh Quốc thì quý vị chính là bản sao thứ hai của cụ ấy rồi.
 
 [`20:39`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1239s) Vẫn có bao kẻ khờ dại hằng ngày xếp hàng nhận thuốc tây, họ nhất quyết muốn chết theo cách cụ Tưởng Kinh Quốc đã chết. Đã muốn tìm đến cái chết như vậy thì chịu thôi. Đó là chết vì thiếu hiểu biết, trong khi đông y có rất nhiều phương pháp có thể chữa khỏi hoàn toàn, chắc chắn chữa khỏi được.
+
+## Vị thứ 94: tùng tử (các phần của cây thông)
 
 [`20:57`](https://www.youtube.com/watch?v=zrNkabwjGEM&t=1257s) Quý vị đều đã biết nhục quế, quế chi, quế bì. Vị được dùng nhiều nhất là quế chi, sau đó là nhục quế. Tiếp theo đây vị thuốc thứ 94 chính là tùng tử. Vị tùng tử này công dụng cũng rất phong phú, chúng ta sẽ để dành sang buổi học tiếp theo để giới thiệu chi tiết với quý vị.
 

@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 7
 
+Phần 2: Thượng kinh: thuốc đá
+
+Đan sa, vân mẫu, ngọc, nhũ đá, phèn và diêm tiêu: nhóm thuốc đá đầu sách.
+
 Video: https://www.youtube.com/watch?v=KCZfUr34v0Y
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Đan sa: liều dùng
 
 [`00:00`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=0s) Cách ra tay của các bậc lão sư phụ vốn là như vậy, hàng trăm hàng ngàn năm qua đều dùng như thế, tự nhiên có ông chuyên gia vệ sinh ở đâu nhảy ra bảo, trong đan sa có thủy ngân nên không thể dùng. Thứ nhất, liều nhỏ không gây hại, thứ hai lượng ít như vậy sao lại không dùng được?
 
@@ -26,6 +32,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`02:04`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=124s) Tại sao khi liệt kê bản thảo, chúng ta lại đưa vào chú giải của nhiều học phái? Đó là để quý vị thấy. Kiến thức này đã lưu truyền cả ngàn năm qua, bây giờ nếu quý vị đem đi phân tích hóa học nửa ngày trời vẫn không biết công năng thực sự, nhưng qua chú giải ngàn năm của các danh gia rút ra điểm chung giữa họ thì đó chính là bản chất dược tính của vị thuốc.
 
 [`02:27`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=147s) Cho nên đây là trọng điểm của chúng ta. Các sách bản thảo thường được ghi chép như thế. Ví như Biệt Lục nói, Đan Sa có thể thông huyết mạch, chỉ phiền khát, tiêu khát, ích tinh thần. Vì sao lại như vậy? Bởi bản thân Đan Sa vốn không có độc, nó có thể trấn tĩnh tâm thần một khi tinh thần đã vững vàng.
+
+## Bệnh “truyền thi” và thói quen gia đình
 
 [`02:46`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=166s) Tinh thần tốt lên thì tự nhiên nhiều bệnh tật cũng theo đó mà xua tan. Danh y Trân Quyền có nói, Đan Sa chữa chính tâm, trúng phong, trừ truyền thi và lao ký. Ở đây có hai chữ truyền thi. Vì sao Đông y ngày xưa lại dùng hai chữ truyền thi? Đó là chỉ loại bệnh lây truyền qua các thế hệ.
 
@@ -57,6 +65,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`06:26`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=386s) Đó là do môi trường tạo ra, vì vậy một là thói quen ăn uống sinh hoạt kế thừa từ cha mẹ. Hai là yếu tố môi trường sống dưới một mái nhà nên mắc chung loại bệnh. Gọi là truyền thi hay lây truyền bệnh tật do hoàn cảnh.
 
+## Đan sa dùng ngoài; cấm kỵ
+
 [`06:42`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=402s) Ở đây danh y Đại Minh có nói chu sa có thể dùng ngoài da rất tốt. Rất nhiều vị thuốc Đông y có thể dùng ngoài da ngày xưa chu sa.
 
 [`06:53`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=413s) Vì có màu đỏ rất đẹp nên phụ nữ xưa thoa lên môi làm son. Hoặc chấm lên tay như khi trẻ nhỏ bị giật mình kinh hãi.
@@ -74,6 +84,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:34`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=514s) Quý vị xem các hãng dược phẩm Tây y thao túng đến mức nào. Tác hại của các loại thuốc đó quý vị thấy rõ rồi đấy.
 
 [`08:41`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=521s) Những nội dung ghi chép ở giữa đây, quý vị có thể tham khảo qua. Đây là phương pháp bào chế Chu Sa, phía sau có ghi phương pháp thủy phi. Quý vị sẽ thấy vị thuốc này cần phải qua thủy phi, cách thức chi tiết nằm ở phần này.
+
+## Vị thứ 2: vân mẫu
 
 [`08:59`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=539s) Vị thuốc thứ hai là Vân Mẫu. Trên tay tôi đang có mẫu thực tế, đây chính là Vân Mẫu. Tôi đưa mẫu thực tế cho quý vị xem. Chu Sa màu đỏ thì dễ thấy trên thị trường.
 
@@ -129,6 +141,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:44`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=944s) Chúng ta có rất nhiều món ăn bổ dưỡng ngon lành, không việc gì phải lạm dụng đá khoáng. Thỉnh thoảng dùng một ít để bồi bổ cơ thể thì được.
 
+## Vị thứ 3: ngọc
+
 [`15:57`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=957s) Đừng dùng thay cơm bữa hàng ngày. Vị tiếp theo là ngọc tuyền, tức là ngọc. Ngày xưa có thuật ăn ngọc, thực ngọc. Phương pháp ăn ngọc như thế nào?
 
 [`16:15`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=975s) Nguyên văn thần nông bản thảo kinh ghi ngọc vị ngọt, tính bình, chữa ngũ tạng trăm bệnh. Sách ghi chữa ngũ tạng trăm bệnh vì khoáng vật có tính trọng trấn, dược lực rất nặng.
@@ -161,6 +175,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`19:12`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1152s) Rửa sạch ngọc thô, cho vào hũ gốm hoặc nồi sắt đun nóng. Đun cho ngọc rực đỏ lên thì để nguội rồi đập nát.
 
+## Vị thứ 4: thạch trung nhũ (nhũ đá)
+
 [`19:24`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1164s) Lúc này ngọc tan thành bột mịn mới uống được. Cách dùng các vị thuốc nhóm kim thạch đều tương tự như thế. Vị thuốc thứ tư là thạch trung nhũ nhũ đá.
 
 [`19:44`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1184s) Thạch trung nhũ mọc trong hang động, rủ từ trần hang xuống. Chúng ta lấy loại rủ từ trần hang xuống chứ không lấy loại mọc từ dưới đất lên.
@@ -189,6 +205,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`22:44`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1364s) Tính dũng mãnh này bao gồm cả vân mẫu, ngọc, thạch trung nhũ. Tất cả đều phải qua nung luyện đoán chế. Qua lửa rồi tính chất mới dịu bớt, tuyệt đối không dùng sống, dùng sống lực công phá rất mạnh. Đặc tính rủ xuống thuộc kim giúp trấn định phế khí.
 
+## Vị thứ 5: phàn thạch (phèn)
+
 [`23:04`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1384s) Tất cả đều phải qua nung rồi mới dùng. Vị thứ năm là phàn thạch phèn. Cùng là phàn thạch nhưng màu sắc khác nhau sẽ có tên gọi khác nhau.
 
 [`23:22`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1402s) Loại màu trắng gọi là minh phàn. Minh phàn là phèn chua trong suốt chiếu sáng. Dạng nguyên bản khai quật ngoài tự nhiên đúng như thế này.
@@ -212,6 +230,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:38`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1538s) Nhờ xạ hương dẫn đường khô phàn sẽ cuốn sạch đờm mủ ra ngoài, vừa xịt vào là hắt hơi liên tục. Tống hết đờm mủ tích tụ ra ngoài, đó là bài xạ hương phàn thạch tán.
 
 [`25:50`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1550s) Chữa chứng nghẹt họng, viêm họng cấp, nuốt khó. Dùng bài này rất hiệu quả. Dùng bài này rất hiệu quả. Phần đàm phàn phía sau sẽ có bài giới thiệu riêng.
+
+## Vị thứ 6: tiêu thạch (diêm tiêu)
 
 [`26:19`](https://www.youtube.com/watch?v=KCZfUr34v0Y&t=1579s) Vị thứ sáu là tiêu thạch diêm tiêu. Tiêu thạch khác với mang tiêu, tiêu thạch đang nói ở đây là loại diêm tiêu ngày xưa dùng thuốc nổ, có khả năng phát nổ.
 

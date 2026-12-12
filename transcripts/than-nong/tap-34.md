@@ -1,15 +1,23 @@
 # Thần Nông Bản Thảo Kinh, tập 34
 
+Phần 6: Trung kinh: khoáng vật; Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Dương khởi thạch, thiết lạc, can khương (gừng khô), cát căn (sắn dây) và cát cốc; thầy bàn về nhịn ăn khi bị ung thư.
+
 Video: https://www.youtube.com/watch?v=Sf5vDp-eZIk
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Ngưng thuỷ thạch (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=0s) Vị của nó rất mặn, mặn vô cùng. Nhưng chúng tôi ít khi dùng tới, vị này chỉ khát hay lợi thủy tiêu thũng, ta có rất nhiều vị thuốc khác. Bản thân tôi ít khi dùng vị này, quý vị cũng có thể dùng thử. Sở dĩ tôi ít dùng là vì nó quá mặn.
 
 [`00:16`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=16s) Mặn đến mức khó nuốt, những thứ quá mặn như nước biển ngoài khơi, nếm thử một ngụm là thấy mặn chát. Nước biển khiến người ta nôn mửa, quý vị sẽ nôn ra ngay vì quá mặn, đôi khi không nuốt nổi.
 
 [`00:28`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=28s) Nhưng cái mặn này khác với vị mặn trong đông y, thường dùng để công kiên. Vị mặn công kiên chắc chắn nuốt được. Còn cái mặn này lại quá gắt, giống như nước ót làm đậu phụ hay nước xà phòng, rất buồn nôn.
+
+## Vị thứ 150: dương khởi thạch
 
 [`00:43`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=43s) Thứ nhất Vị thứ 150 Đây là vị thuốc chúng ta rất hay dùng và là loại thuốc mang tính dương mà tôi ưa thích nhất.
 
@@ -35,7 +43,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:20`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=260s) Xin mời xem trang 114. Chống chỉ định của Dương Khởi Thạch là người không thuộc chứng hư hàn. Nếu trong người có chút dương hỏa hay hỏa nhiệt dù là hư hỏa hay thực hỏa hễ có hỏa có nhiệt thì đều không nên dùng.
 
+## Vị thứ 151–152: khổng công nghiệt, ân nghiệt
+
 [`04:45`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=285s) Ta dùng thuốc tư bổ tráng dương tốt nhất là khi gặp chứng thuần hư, chứng thuần hư thuần hàn. Vị 151 và 152 là Khổng Công Nhiệt và Ân Nhiệt, hai vị này ta rất ít khi dùng. Ngày nay hầu như không còn ai sử dụng chúng nữa. Hai vị này không quá quan trọng nhưng quý vị có thể tìm hiểu thêm để ứng dụng nếu cần vì chúng xuất hiện trong Thần Nông Bản Thảo Kinh.
+
+## Vị thứ 153: thiết tinh (thiết lạc)
 
 [`05:14`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=314s) Lý do không dùng không phải vì chúng không tốt mà vì ta đã có những vị thuốc khác tốt hơn, Trương Trọng Cảnh cũng không dùng đến. Vị thứ 153 Thiết Tinh.
 
@@ -61,7 +73,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`08:00`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=480s) Rất tốt. Tất cả ba phân thuốc trong Kim Phương và Hoàng Đế Nội Kinh đều ứng dụng tốt, hiệu quả rất nhanh chóng, rất nhanh.
 
+## Vị thứ 154–156: lý thạch và hai vị ít dùng
+
 [`08:19`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=499s) Vị 154, 155, 156, ba vị này gồm Lý Thạch, Thường Thạch, Phụ Thạch chúng ta ít khi dùng tới, không phổ biến. Quý vị có thể tham khảo thêm như Lý Thạch.
+
+## Vị thứ 157: can khương
 
 [`08:30`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=510s) Nói về phá tích tụ, trừ tam trùng thì ta có vô số vị thuốc khác thay thế. Nhưng đến vị thứ 157 Can Khương Gừng Khô chúng ta lại dùng cực kỳ nhiều. Can Khương Can Khương này khác hoàn toàn với Sinh Khương, gừng tươi. Sinh Khương là củ gừng già quý vị mua ngoài chợ về nấu ăn.
 
@@ -121,7 +137,11 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:31`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=991s) Dùng Cát Khương đều giúp khí hóa nước. Liều lượng thường dùng là hai chỉ, ba chỉ. Thường tôi bắt đầu với liều hai chỉ, ít khi kê ba chỉ vì thuốc rất cay. Nhưng lúc cấp cứu bắt buộc phải dùng liều cao, còn bình thường bệnh nhân đến khám xin đơn dưỡng bệnh mà làm họ cay xé lưỡi thì không nên, chỉ cần hai chỉ là đủ.
 
+## Vị thứ 158 (tên nghe không rõ)
+
 [`16:57`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1017s) Vị thứ 158 là Trạch Nhị Thạch. Vị này hiện nay ít dùng, nhưng vị 159 lại dùng rất nhiều. Hầu hết các vị thuốc trong Kinh Phương đều nằm ở trung phẩm và hạ phẩm như tôi đã nói.
+
+## Cát căn (sắn dây)
 
 [`17:22`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1042s) Vị 161 Cát Căn. Cát Căn là rễ cây sắn dây, loại dây leo đâm rễ sâu dưới đất. Rễ của nó bám dưới gốc các cây cổ thụ cao vút. Dây Cát Căn leo bám vào thân cây vươn lên rất cao. Từ gốc rễ lên tới ngọn dài hàng chục thước.
 
@@ -135,6 +155,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`18:49`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1129s) Đó chính là lúc dùng Cát căn. Đã đến lúc dùng Cát căn rồi. Vì gáy bị cứng, đường cột sống chạy đến gáy có hai nhánh kinh bàng quang hai bên, nhiều kinh lạc quấn quanh đốc mạch lên đỉnh đầu, cho nên chứng gáy cứng là chỉ định chính của Cát căn.
 
+## Xem mẫu khoáng vật, can khương, cát căn
+
 [`19:12`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1152s) Tiết sau tôi sẽ giải thích sâu hơn về Cát căn, giờ ta nghỉ giải lao ít phút. Đầu tiên, mời xem đây là thạch cao, tinh thể của nó như thế này.
 
 [`19:22`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1162s) Quý vị chuyển tay nhau xem, đây là từ thạch tự nhiên đã đập nhỏ, vẫn còn lực hút từ tính, còn đây là ngưng thủy thạch, sinh ra từ các lớp muối dưới lòng đất.
@@ -142,6 +164,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`19:38`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1178s) Còn đây là dương khởi thạch. Khi dùng các khoáng vật làm thuốc như thế này, ta đập vụn rồi bọc vào túi vải cho vào nồi sắc, đây là Cát khương.
 
 [`19:54`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1194s) Trông giống gừng tươi phơi khô nhưng thực ra là gừng rất già, trồng 3 năm mới thu hoạch. Củ gừng già 3 năm thái ra chính là loại này, còn đây là Cát căn.
+
+## Cát căn thang và chứng cương kính
 
 [`20:05`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1205s) Cát căn thái lát có màu rất đẹp, phái Kinh phương dùng cực kỳ nhiều. Ta có bài thuốc nổi tiếng tên là Cát căn thang. Bây giờ chủ trị đầu tiên Cát Căn chính là chứng hạn cường, tức cứng gáy.
 
@@ -186,6 +210,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`25:16`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1516s) Kinh Phương có bài thuốc nền, Cát Căn được gia thêm vào bài thuốc đó. Phải phối hợp bài thuốc nền mới phát huy tác dụng.
 
 [`25:27`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1527s) Đừng nghĩ trị cương kính là dùng độc vị Cát Căn, có vị dùng độc vị được như Sinh Địa Lục, nhưng Cát Căn dùng một mình không đủ lực.
+
+## Cát cốc và cát phấn: nhịn ăn
 
 [`25:35`](https://www.youtube.com/watch?v=Sf5vDp-eZIk&t=1535s) Vì Cát Căn sinh tân dịch nên đương nhiên trị được tiêu khát đại nhiệt. Đến vị thứ 160 Cát Cốc. Dùng sống giúp giải độc rượu lâu ngày, chế thành Cát Phấn sao lên có thể nhịn ăn mà không đói. Khái niệm nhịn ăn không đói thời xưa chính là phương pháp Bích Cốc Luyện Đạo.
 

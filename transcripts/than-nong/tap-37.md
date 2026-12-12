@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 37
 
+Phần 7: Trung kinh: giải biểu, sinh tân, thanh nhiệt
+
+Hết tần giao; bách hợp, tri mẫu, bối mẫu, bạch chỉ, dâm dương hoắc; cách phân biệt hàn thực và nhiệt thực.
+
 Video: https://www.youtube.com/watch?v=AamZ-l5HqRE
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Tần giao (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=0s) Nếu trị viêm khớp, hiệu quả của Tần giao tuyệt đối không bằng Ô đầu. Nhưng nếu quý vị bị đau nhức, viêm khớp do phong thấp ở vùng sống lưng tuột mạch đốc, quý vị dùng Tần giao hiệu quả lại vượt trội hơn cả Ô đầu.
 
@@ -26,6 +32,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`02:21`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=141s) Quý vị hãy ghi nhớ, sau này thấy người say rượu, nghiện rượu, người bị Hoàng Đản hay người bị đứt gân, đau lưng, chúng ta đều có thể dùng Tần Giao.
 
 [`02:31`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=151s) Vị thuốc này rất tốt. Ừm. Đây là hình dáng thực tế quý vị Tần Giao. Xin mời quý vị quan sát kỹ. Hiện tại Tần Giao có dạng như thế này, ở đây có một gói nữa.
+
+## Vị thứ 170: bách hợp
 
 [`03:01`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=181s) Xin mời quý vị chuyền tay nhau xem. Còn đây là Củ Mạch, đây là Huyền Sâm. Tức Hắc Sâm, quý vị cùng chuyền tay xem nhé. Vị thứ 170 là Bạch Hợp.
 
@@ -64,6 +72,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`07:12`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=432s) Trường hợp này là chứng hàn nên không sử dụng, chỉ dùng cho chứng nhiệt. Loại chứng nhiệt mới thích hợp. Vị bách hợp này chúng ta sử dụng rất nhiều trên lâm sàng, liều lượng thì 10 g, 20 g hay 30 g đều được. Thuốc sắc xong quý vị có thể vớt bách hợp ra ăn trực tiếp.
 
 [`07:34`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=454s) Quế chi thì không ai ăn xác quế chi. Cam thảo ngọt nhưng cũng không ai ăn bã, còn bách hợp thì có thể gắp ra ăn như ăn hạt sen vậy.
+
+## Vị thứ 171: tri mẫu
 
 [`07:43`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=463s) Quý vị hoàn toàn có thể gắp ra ăn. Vị rất ngon. Tiếp theo. Chi Mẫu là vị thuốc kinh phương. Chi mẫu là vị thuốc kinh phương được quý vị sử dụng rất phổ biến. Xin mời quan sát hình dáng tri mẫu. Quý vị cùng chuyển tay nhau xem nhé. Bản thân tri mẫu.
 
@@ -131,6 +141,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`16:02`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=962s) Việc chữa bệnh bắt buộc phải tùy người, tùy thời điểm và tùy hoàn cảnh. Về cấm kỵ, vì chi mẫu là vị thuốc thanh mát giải nhiệt nên các bệnh thuộc chứng hư hàn tuyệt đối không được sử dụng.
 
+## Vị thứ 172: bối mẫu
+
 [`16:20`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=980s) Rất đơn giản. Vị thứ 172 đây là bối mẫu. Trước khi giới thiệu bối mẫu, tôi xin chia sẻ một kinh nghiệm thực tế.
 
 [`16:48`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1008s) Bối mẫu khi đem tán thành bột thật mịn dùng lưới lọc mịn loại bỏ hoàn toàn phần xơ. Thu được lớp bột bối mẫu nguyên chất cực kì mịn màng.
@@ -163,6 +175,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`20:36`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1236s) Giả sử rơi vào tình huống sinh tồn nơi hoang dã sau một sự cố, quý vị phải tự tìm cách tồn tại, hái thảo dược nếm thử thấy vị cay đắng sắc trắng là quý vị có thể đoán biết công năng thanh phế trừ đờm của nó.
 
+## Vị thứ 173: bạch chỉ
+
 [`20:54`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1254s) Đây là hình ảnh củ bối mẫu nguyên bản. Xin mời quý vị quan sát kỹ. Vị thứ 173 là bạch chỉ. Bạch chỉ từ xưa đã là vị thuốc dưỡng nhan làm đẹp nổi tiếng, đồng thời là chủ dược trị chứng đau đầu kinh dương minh giao vùng trán.
 
 [`21:24`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1284s) Xin mời quý vị quan sát mẫu bạch chỉ này. Đau đầu kinh dương minh. Tức là đau ở vùng trán. Đau trán thuộc kinh dương minh đa phần xuất phát từ nguyên nhân là vị. Nếu châm cứu giỏi, quý vị châm huyệt trung quản là bệnh nhân đã hết đau trán ngay, chưa cần phải tìm tới vị bạch chỉ.
@@ -182,6 +196,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`23:30`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1410s) Đường Dung Xuyên giải thích Bạch Chỉ mùi thơm vị cay, sắc trắng nhập phế. Tính lại chủ thăng nên thăng tán phong hàn ở phế và Dương Minh rất mạnh.
 
 [`23:42`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1422s) Trên lâm sàng, Bạch Chỉ chứa nhiều tinh dầu giúp dưỡng ẩm da. Kê khoảng 5 chỉ 15 g Bạch Chỉ vào đơn thuốc. Sẽ giúp làn da mẹ vợ anh Bận trở nên bị màng hồng hào và tươi trẻ. Ngoài uống trong, Bạch Chỉ còn dùng ngoài đắp mặt.
+
+## Vị thứ 174: dâm dương hoắc
 
 [`24:03`](https://www.youtube.com/watch?v=AamZ-l5HqRE&t=1443s) Phối hợp với bột đậu xanh ý dĩ tạo thành bài ngọc cơ tán dưỡng nham rất nổi tiếng. Vị thứ 174 là Dâm Dương Hoắc.
 

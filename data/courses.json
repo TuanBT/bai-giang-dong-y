@@ -11,7 +11,69 @@
   "nguon": "https://www.youtube.com/@Coyky/videos",
   "tep_video": "videos.json",
   "bien_soan": true,
-  "prompt": "Bài giảng Đông y về Hoàng Đế Nội Kinh của thầy Ni Hải Hạ. Hoàng Đế hỏi, Kỳ Bá đáp. Âm dương, ngũ hành, khí huyết, tạng phủ, kinh lạc, châm cứu, Tố Vấn, Linh Khu, Thượng Cổ Thiên Chân Luận, thái dương, thiếu âm, quyết âm, tỳ vị, tam tiêu."
+  "prompt": "Bài giảng Đông y về Hoàng Đế Nội Kinh của thầy Ni Hải Hạ. Hoàng Đế hỏi, Kỳ Bá đáp. Âm dương, ngũ hành, khí huyết, tạng phủ, kinh lạc, châm cứu, Tố Vấn, Linh Khu, Thượng Cổ Thiên Chân Luận, thái dương, thiếu âm, quyết âm, tỳ vị, tam tiêu.",
+  "du_lieu": "",
+  "chep_loi": "",
+  "tep_tim_kiem": "search-index.js",
+  "tep_tong_hop": "TONG-HOP.md",
+  "phan": {
+   "ten": "Thiên",
+   "slug": "theo-thien",
+   "neo": "thien",
+   "tieu_de": "Tóm tắt 19 thiên",
+   "the": "Đi theo trình tự sách Tố Vấn.",
+   "tab": "Theo thiên",
+   "doc": "Đọc tóm tắt thiên →",
+   "han": true
+  },
+  "ban_do": [
+   [
+    "Nền tảng lý luận",
+    [
+     "am-duong",
+     "ngu-hanh"
+    ]
+   ],
+   [
+    "Cơ thể",
+    [
+     "tang-phu",
+     "kinh-lac"
+    ]
+   ],
+   [
+    "Bệnh sinh ra",
+    [
+     "nguyen-nhan"
+    ]
+   ],
+   [
+    "Nhận ra bệnh",
+    [
+     "vong-van",
+     "mach"
+    ]
+   ],
+   [
+    "Chữa và giữ gìn",
+    [
+     "tri-phap",
+     "duong-sinh"
+    ]
+   ]
+  ],
+  "cot_loi": "Mười một điều cốt lõi",
+  "cot_loi_tieu_de": "11 điều cốt lõi",
+  "tong_quan": [
+   "Khoá giảng đi tới đâu",
+   "Lập trường riêng của người giảng"
+  ],
+  "khong_dinh_nghia": [
+   "Bệnh chứng",
+   "Vị thuốc"
+  ],
+  "the_trang_chu": "Có chuyên đề, ý chính và thuật ngữ",
+  "tra_cuu_mo_ta": "Thuật ngữ và tìm trong toàn bộ nội dung."
  },
  {
   "id": "than-nong",
@@ -24,7 +86,63 @@
   "tieu_de": "Thần Nông Bản Thảo Kinh",
   "nguon": "https://www.youtube.com/playlist?list=PLfcKviJWADw4",
   "tep_video": "than-nong/videos.json",
-  "bien_soan": false,
-  "prompt": "Bài giảng Đông y về Thần Nông Bản Thảo Kinh của thầy Nghê Hải Hạ. Thượng phẩm, trung phẩm, hạ phẩm, quân thần tá sứ, tính vị, hàn nhiệt ôn lương, nhân sâm, cam thảo, hoàng kỳ, phục linh, quế chi, ma hoàng, đại hoàng, phụ tử, bán hạ, thược dược, khí huyết, tạng phủ."
+  "bien_soan": true,
+  "prompt": "Bài giảng Đông y về Thần Nông Bản Thảo Kinh của thầy Nghê Hải Hạ. Thượng phẩm, trung phẩm, hạ phẩm, quân thần tá sứ, tính vị, hàn nhiệt ôn lương, nhân sâm, cam thảo, hoàng kỳ, phục linh, quế chi, ma hoàng, đại hoàng, phụ tử, bán hạ, thược dược, khí huyết, tạng phủ.",
+  "du_lieu": "than-nong/",
+  "chep_loi": "than-nong/",
+  "tep_tim_kiem": "search-than-nong.js",
+  "tep_tong_hop": "TONG-HOP-THAN-NONG.md",
+  "phan": {
+   "ten": "Phần",
+   "slug": "theo-phan",
+   "neo": "phan",
+   "tieu_de": "Tóm tắt theo phần",
+   "the": "Đi theo trình tự sách.",
+   "tab": "Theo phần",
+   "doc": "Đọc tóm tắt phần →",
+   "han": false
+  },
+  "ban_do": [
+   [
+    "Nền tảng dược học",
+    [
+     "tinh-vi",
+     "phoi-ngu",
+     "bao-che"
+    ]
+   ],
+   [
+    "Các nhóm thuốc",
+    [
+     "thuoc-bo",
+     "giai-bieu-thanh-nhiet",
+     "on-duong",
+     "hoat-huyet",
+     "cong-ha",
+     "khoang-dong-vat"
+    ]
+   ],
+   [
+    "An toàn",
+    [
+     "doc-tinh"
+    ]
+   ]
+  ],
+  "cot_loi": "Những điều cốt lõi",
+  "cot_loi_tieu_de": "Những điều cốt lõi",
+  "tong_quan": [
+   "Khoá giảng đi tới đâu",
+   "Lập trường riêng của người giảng"
+  ],
+  "khong_dinh_nghia": [],
+  "chia_chu_cai": [
+   "Vị thuốc"
+  ],
+  "liet_ke_trong_bai": [
+   "Vị thuốc"
+  ],
+  "the_trang_chu": "Có chuyên đề, ý chính và tra cứu vị thuốc",
+  "tra_cuu_mo_ta": "Vị thuốc, thuật ngữ và tìm trong toàn bộ nội dung."
  }
 ]

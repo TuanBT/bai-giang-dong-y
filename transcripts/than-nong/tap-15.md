@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 15
 
+Phần 3: Thượng kinh: các vị bổ chính
+
+Phần cuối mộc hương; hoài sơn, ý dĩ và trạch tả.
+
 Video: https://www.youtube.com/watch?v=qp8Lj0TX6WM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Mộc hương (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=0s) Mộc hương giúp hành khí, giống như khối băng bên trong được khí làm bồi hoàn lại động năng. Nó giúp điều hòa tỳ vị, tiêu trừ trệ tích và tịch trừ tà khí.
 
@@ -67,6 +73,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:14`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=434s) Bởi mộc hương không có độc tính, tính ôn. Trong thần nông bản thảo kinh có nêu nguyên lý thuốc có tính ôn nhiệt không dùng cho bệnh thuộc ôn nhiệt, phải là chứng nội hàn mới được dùng.
 
+## Bánh thuốc chườm ngoài
+
 [`07:31`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=451s) Quý vị cần lưu ý điểm này. Mời quý vị lật sang trang 39 dòng thứ tư từ dưới lên. Hàn khí quanh rốn đau nhức kết hòn không tan dùng mộc hương bình.
 
 [`07:45`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=465s) Lấy sinh địa kết hợp với mộc hương giã làm bánh thuốc chườm nóng. Như trường hợp vú có khối u cứng chưa vỡ mủ.
@@ -92,6 +100,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`10:23`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=623s) Làm bánh thuốc đắp ngoài chườm nóng vô cùng an toàn. Không gây tác dụng phụ hay làm bệnh tình xấu đi. Phương pháp nào có lợi cho bệnh nhân và an toàn thì chúng ta đều nên áp dụng. Y gia đường Dung Xuyên phân tích rất sâu sắc về tác dụng lý khí của mộc hương.
 
 [`10:47`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=647s) Ông chỉ ra hương khí của mộc hương quy vào tỳ tỳ chủ hương, vị cay đắp mộc khí. Hưởng thụ lấy cái ôn hòa của mộc khí. Cho nên mộc hương điều hòa khí của tam tiêu cực kỳ hiệu quả.
+
+## Vị thứ 36: hoài sơn (thự dự)
 
 [`11:03`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=663s) Trên lâm sàng điều trị ung thư dạ dày, ung thư đại tràng hay ung thư tụy tôi đều ứng dụng mộc hương. Vị thứ 36 là tự dự.
 
@@ -142,6 +152,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`16:59`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=1019s) Ngoài phế và tỳ, bất kỳ vị thuốc nào có vị chua đều quy can, ngũ vị chua, đắng, ngọt, cay, mặn ứng với can, tâm, tỳ, phế, thận. Căn cứ vào vị thuốc ta biết ngay hướng đi của dược lực, nghiên cứu Đông y.
 
 [`17:12`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=1032s) Không nhất thiết phải vào phòng thí nghiệm phân tích chất này chất nọ, chỉ cần quan sát màu sắc, nếm vị và mùi hương là đã nắm được dược tính cốt lõi.
+
+## Vị thứ 37: ý dĩ
 
 [`17:25`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=1045s) Vị thứ 37 Ý Dĩ Nhân Ý Dĩ Nhân cũng là vị thuốc rất quen thuộc. Ta vẫn dùng làm lương thực hàng ngày như nấu cháo Ý Dĩ, chè Ý Dĩ đậu xanh.
 
@@ -200,6 +212,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`24:15`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=1455s) Thường xuyên ăn Ý Dĩ sẽ giúp tiêu trừ các mụn thịt đó. Muốn tăng hiệu quả trừ thấp, quý vị có thể nấu Ý Dĩ với đậu xanh và chút đường phèn.
 
 [`24:28`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=1468s) Đó là món ăn bài thuốc tuyệt vời. Mời quý vị xem nhận định của Đường Dung Xuyên. Đường Dung Xuyên cho rằng Ý Dĩ vị ngọt đạm, không bổ cũng không sáp, chuyên về thẩm lợi. Phàm các vị thuốc vị đạm khí mỏng đều có xu hướng đi xuống và thẩm lợi, Ý Dĩ khí rất mỏng.
+
+## Vị thứ 38: trạch tả
 
 [`24:49`](https://www.youtube.com/watch?v=qp8Lj0TX6WM&t=1489s) Người không thấy mùi vị đậm đà. Thuộc loại dương trung chi âm, có khả năng lợi tiểu tiện rất mạnh. Vị thuốc tiếp theo là Trạch Tả.
 

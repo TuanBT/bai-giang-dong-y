@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 10
 
+Phần 2: Thượng kinh: thuốc đá; Phần 3: Thượng kinh: các vị bổ chính
+
+Thạch xương bồ, cúc hoa, nhân sâm, cùng phần cuối của xích thạch chi và hai khoáng chữa mắt.
+
 Video: https://www.youtube.com/watch?v=IEwFeuAVJ60
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Xích thạch chi (tiếp)
 
 [`00:00`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=0s) Miệng không khép lại được cứ há ra, ta phải dùng vị thuốc có tính thu liễm. Trẻ nhỏ ra mồ hôi trộm nhiều, ta dùng vị chua để thu liễm. Cần phải thu liễm mồ hôi trộm hay như trẻ em, người già đi tiểu không cầm được, tiểu đêm nhiều lần. Nửa giờ đi tiểu một lần, chứng niệu tần rất nặng, chúng ta cũng dùng vị thuốc vị chua để thu liễm.
 
@@ -37,6 +43,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`03:26`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=206s) Về phương pháp bào chế, sau này người ta thường tẩm giấm rồi sao lên. Làm vậy sẽ tăng cường hiệu lực thu liễm, đạt tác dụng tối đa.
 
+## Vị thứ 17, 18: bạch thanh, biển thanh
+
 [`03:36`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=216s) Tiếp theo, chúng ta sang vị thuốc thứ 17. Vị thứ 17 có tên là bạch thanh. Vị bạch thanh này hiện đã tuyệt tích, rất hiếm khi sử dụng, nhưng Thần Nông Bản Thảo Kinh ghi chép tính vị ngọt bình, giúp sáng mắt, thông chín khiếu.
 
 [`03:56`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=236s) Các vị thuốc nhóm kim đá như không thanh, bạch thanh, tàng thanh đều sinh ra trong các mỏ đồng, cho nên nếu đi tìm Bạch Thanh, ta vẫn có thể tìm thấy. Nhìn vào khoáng thạch, Không Thạch hay Tàng Thạch đều dễ nhận ra có loại sắc trắng. Nằm trong mỏ đồng chính là Bạch Thanh.
@@ -52,6 +60,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`05:17`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=317s) Tại sao phải tinh chế? Tức là phải nung thật đỏ, đập nát, nghiền thật mịn. Rồi hòa vào nước, dùng phương pháp thủy phi cho lơ lửng trong nước.
 
 [`05:28`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=328s) Bỏ phần cặn lắng ở đáy, lấy phần nước đó làm thuốc nhỏ mắt. Như Tàng Thanh, Bạch Thanh, Biển Thanh đều chế thành thuốc nhỏ mắt, giúp giảm đau mắt rất tốt. Như tôi đã nói ở trước, Lô Cam Thạch cũng làm theo cách này được.
+
+## Vị thứ 19: thạch xương bồ
 
 [`05:47`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=347s) Vị thứ 19 là Thạch Xương Bồ. Thạch Xương Bồ có công dụng rất rộng rãi. Trước kia ta cần xác định trên thị trường có hai loại. Một là Thạch Xương Bồ, hai là Thủy Xương Bồ. Loại chúng ta dùng ở đây là cửu tiết Thạch Xương Bồ. Ở đây ta bàn về Thạch Xương Bồ, không phải Thủy Xương Bồ.
 
@@ -125,6 +135,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`15:35`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=935s) Muốn chữa sâu hơn phải tính tới tạng phế vì phế khai khiếu ra mũi. Nếu phế hàn ra thêm Can khương để trừ hàn ở phế.
 
+## Vị thứ 20: cúc hoa
+
 [`15:46`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=946s) Nếu phế quá nhiệt ra Hạnh nhân, Mạch môn đông để thanh phế nhiệt. Tiếp theo là vị thuốc thứ 20. Cúc hoa. Trở lại vấn đề trước, nếu bệnh nhân bị bệnh tim ta không dùng Tân di vì Tân di trị mũi mà trọng dụng Thạch xương bồ để khai tâm khiếu, thông chín khiếu.
 
 [`16:17`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=977s) Thạch xương bồ là vị thuốc cực kỳ hữu dụng. Quý vị xem chú giải bên dưới, nghẹt mũi lâu ngày ảnh hưởng tới não.
@@ -156,6 +168,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`20:17`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=1217s) Thường ra cúc hoa khi chảy nước mắt nhiều, đau đầu do can phong nhiệt. Phong Phong bốc lên trên, cúc hoa quy kinh can nên hay được dùng.
 
 [`20:29`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=1229s) Đặc biệt giỏi về giải độc. Tuy không có hàng cúc tươi, chúng ta hoàn toàn có thể tự trồng. Lá tươi giã nát đắp trực tiếp lên vết thương để giải độc.
+
+## Vị thứ 21: nhân sâm
 
 [`20:54`](https://www.youtube.com/watch?v=IEwFeuAVJ60&t=1254s) Nhưng bắt buộc phải dùng lá tươi. Vị thuốc thứ 21 nhân sâm. Nhân sâm là vị thuốc gây tranh cãi hàng ngàn năm nay.
 

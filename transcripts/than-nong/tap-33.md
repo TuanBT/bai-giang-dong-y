@@ -1,9 +1,15 @@
 # Thần Nông Bản Thảo Kinh, tập 33
 
+Phần 6: Trung kinh: khoáng vật
+
+Liều cấp cứu của lưu huỳnh; thư hoàng, thuỷ ngân; thạch cao và bài Bạch hổ; từ thạch (nam châm); ngưng thuỷ thạch.
+
 Video: https://www.youtube.com/watch?v=OehYgPX4aBM
 Nguồn chữ: phụ đề tự động của YouTube
 
 > Chữ chép tự động từ video nên có thể sai. Nội dung để tham khảo, không thay thế việc khám và chữa bệnh.
+
+## Liều cấp cứu của lưu huỳnh
 
 [`00:00`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=0s) Thuốc cấp cứu kỳ diệu này thực ra dùng ngoài da cũng mang lại hiệu quả rất tốt. Ngoài ra như tôi vừa nói, đơn thuốc của Cát Hồng dùng Lưu Hoàng để kích hoạt Mệnh Môn Hỏa có khả năng cấp cứu cực mạnh. Trong các bài thuốc của chúng ta khi bệnh nhân rơi vào tình trạng nguy cấp, chân tay hoàn toàn kiệt sức, ta phải dùng đến Lưu Hoàng với liều lượng rất nặng.
 
@@ -14,6 +20,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`00:40`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=40s) Tức là dùng hẳn 3 lượng. Với một đơn thuốc nặng như vậy, ngoài các vị thuốc khác thì Lưu Hoàng tăng thêm 3000% bệnh nhân sẽ có cơ hội được cứu sống, chắc chắn sẽ cứu được bởi người bệnh đã cận kề cái chết thì đâu còn gì để mất nên cứ tự tin dùng hẳn 3 lượng Lưu Hoàng so với liều 3 tiền ban đầu.
 
 [`00:57`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=57s) Chỉ một liều nặng này là có thể kéo hồn từ cõi chết trở về vì người bệnh lúc đó không còn thời gian để chờ đợi nữa. Các loại ung thư đã phát tán rộng, toàn thân cứng ngắc, làm 12 tạng phủ hoàn toàn bế tắc. Ta lấy ngay một ít Xạ Hương hợp lực cùng Lưu Hoàng tạo nên sức công phá cực kỳ mạnh mẽ.
+
+## Vị thứ 145: thư hoàng (từ hoàng)
 
 [`01:14`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=74s) Về liều lượng cụ thể khi xả bên Thương Hàn Luận tôi sẽ phân tích kỹ hơn với các vị. Tiếp theo là Từ Hoàng, vị trước chúng ta vừa học là Lưu Hoàng. Vị này có thể tăng liều lên gấp 3 lần, thậm chí gấp 10 lần cũng không sao, trong lúc cấp cứu cứ táo bạo mà dùng.
 
@@ -41,6 +49,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`04:29`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=269s) Chẳng lẽ không vực nổi dương khí dậy, nếu vẫn không được thì đành phải từ bỏ. Lúc đó chỉ còn cách khuyên người bệnh đi xuất gia vì đây đã là những vị thuốc có lực công phá mạnh nhất rồi. Những vị mạnh mẽ nhất.
 
+## Vị thứ 146: thuỷ ngân
+
 [`04:45`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=285s) Công năng của Tử Hoàng và Hùng Hoàng cơ bản là như vậy, chúng ta không cần lặp lại nữa. Vị thuốc thứ 146 là Thủy Ngân.
 
 [`04:54`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=294s) Trong Đông y các vị thuốc khoáng vật có dược lực vô cùng mạnh và độc tính cao tiêu biểu là Thủy Ngân. Thủy Ngân ở đây chủ yếu dùng ngoài da mặc dù trong lịch sử cũng có lúc được dùng để uống.
@@ -65,6 +75,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`07:23`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=443s) Các vị cứ thử xem, rốt cuộc vẫn phải tìm đến đông y chúng ta. Nếu người ta không chịu tiếp thu thì tôi sẽ không truyền dạy rộng rãi, chỉ truyền lại cho các học trò trong giáo đường mà thôi.
 
+## Bạch hổ, thanh long, chu tước trong cổ phương
+
 [`07:39`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=459s) Vị thuốc thứ 147 có tên gọi là thạch cao. Thạch cao trong các cổ phương của kinh phương thường được tôn vinh là bạch hổ, chính là bạch hổ.
 
 [`07:55`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=475s) Còn ma hoàng thì chúng ta gọi là thanh long bởi vì nước sắc có màu xanh. Vị hồng táo này tức đại táo. Chúng ta gọi là chu tước.
@@ -74,6 +86,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`08:31`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=511s) Đó là vì hồng táo khi phối ngũ với các vị thuốc cực mạnh sẽ đóng vai trò bảo vệ niêm mạc dạ dày tránh cho vị khí bị kích ứng quá mức cho nên mới phải dùng đến hồng táo. Hồng táo mang màu đỏ nên ứng với hình tượng chu tước tương ứng với phương nam trong ngũ hành.
 
 [`08:44`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=524s) Ngay tại phòng khám của tôi ở Florida, vị trí tôi ngồi làm việc chính là khu vực đại diện cho chu tước, ý muốn nói với bệnh nhân rằng nếu cần dùng những vị thuốc bảo vệ cơ thể thì hãy tìm đến tôi.
+
+## Vị thứ 147: thạch cao
 
 [`08:57`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=537s) Hôm nay chúng ta bắt đầu tìm hiểu sâu về một vị thuốc quan trọng. Đó chính là thạch cao, thạch cao. Còn có một tên gọi khác là hàn thủy thạch. Bản thân vị thạch cao này có sắc trắng tinh khiết.
 
@@ -193,6 +207,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 
 [`23:12`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=1392s) Bởi vậy việc khám chữa bệnh là một trải nghiệm vô cùng thú vị và đầy thách thức. Vì thế các vị đừng e ngại khi phải sử dụng thạch cao.
 
+## Vị thứ 148: từ thạch
+
 [`23:24`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=1404s) Chỉ cần nhớ khi kê đơn thạch cao là phải bọc trong túi vải bông. Vị thuốc thứ 148 là tử thạch. Tên gọi của vị thuốc này được đặt rất hay.
 
 [`23:39`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=1419s) Không đơn thuần. Là mô tả một viên đá mà chữ tử ở đây biểu thị tình thương của người mẹ. Viên đá này có từ tính hút sắt. Kim loại sắt bị nam hút chặt vào giống như đứa con nhìn thấy mẹ là lập tức chạy lại ôm chặt lấy mẹ không rời.
@@ -224,6 +240,8 @@ Nguồn chữ: phụ đề tự động của YouTube
 [`27:23`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=1643s) Từ thạch đều chữa được nhờ tính chất trầm nặng chuyên về giáng xuống, đặc tính giáng xuống này mang lại rất nhiều giá trị trị liệu kèm theo.
 
 [`27:33`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=1653s) Ngày xưa người ta còn dùng từ thạch để ngâm rượu thuốc vì từ thạch là vị thuốc củng cố thận khí, tráng dương rất tốt. Đồng thời giúp thận khí quy về nguồn cội, thận chính là gốc rễ của khí. Gốc rễ của nguồn khí trong cơ thể nên nó rất thường được sử dụng.
+
+## Vị thứ 149: ngưng thuỷ thạch
 
 [`28:00`](https://www.youtube.com/watch?v=OehYgPX4aBM&t=1680s) Về phương pháp chế biến từ thạch, các vị có thể tự tham khảo trong tài liệu. Vị thuốc 149 là ngưng thủy thạch. Ngưng thủy thạch này có vị cay tính hàn, vị thuốc này vốn sinh ra ở những vùng đất mặn tại các ruộng muối tự nhiên.
 
