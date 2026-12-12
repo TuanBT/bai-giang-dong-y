@@ -84,13 +84,18 @@ def page(title, body, depth=0, active="", scripts=(), *, course):
                  f'{SITE_NAME}</a>')
         menu = ""
     body_tag = "<body>" if here else '<body class="home">'
-    tags = "".join(f'<script src="{root}assets/{s}" defer></script>' for s in scripts)
+    tags = "".join(f'<script src="{root}assets/{s}" defer></script>' for s in (*scripts, "pwa.js"))
     return f"""<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
+<meta name="theme-color" content="#f7f2e7">
+<link rel="manifest" href="{root}manifest.webmanifest">
+<link rel="icon" type="image/png" href="{root}assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Bài giảng Đông y">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script src="{root}assets/theme.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Lora:wght@600;700&display=swap">

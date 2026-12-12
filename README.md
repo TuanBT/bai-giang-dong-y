@@ -5,7 +5,7 @@ Các bộ bài giảng từ kênh [Cổ Y Ký](https://www.youtube.com/@Coyky), 
 | Bộ | Quy mô | Trên web | Phần biên soạn (mục lục, ý chính, chuyên đề, thuật ngữ) |
 | --- | --- | --- | --- |
 | Hoàng Đế Nội Kinh | 29 bài, khoảng 14 giờ | thư mục `noi-kinh/` | có |
-| [Thần Nông Bản Thảo Kinh](https://www.youtube.com/playlist?list=PLfcKviJWADw4) | 60 tập, khoảng 30 giờ | thư mục `than-nong/` | chưa, mới có lời giảng kèm video và tìm kiếm |
+| [Thần Nông Bản Thảo Kinh](https://www.youtube.com/playlist?list=PLfcKviJWADw4) | 60 tập, khoảng 30 giờ | thư mục `than-nong/` | có: 10 chuyên đề, mục lục và ý chính của 60 tập, 606 mục tra cứu (vị thuốc, bài thuốc, bệnh chứng...) |
 
 **Xem web:** <https://tuanbt.github.io/bai-giang-dong-y/>
 
@@ -17,7 +17,7 @@ Các bộ bài giảng từ kênh [Cổ Y Ký](https://www.youtube.com/@Coyky), 
 
 | Thư mục | Nội dung |
 | --- | --- |
-| `docs/` | Trang web tĩnh. `index.html` là trang chủ liệt kê các bộ; mỗi bộ một thư mục (`noi-kinh/`, `than-nong/`...); `assets/` dùng chung. Nội Kinh có Bắt đầu, Chuyên đề, Bài giảng (trang từng bài kèm video), Tra cứu (thuật ngữ và tìm kiếm có hoặc không dấu); bộ chưa biên soạn chỉ có các tập kèm video và tra cứu lời giảng. Đường dẫn cũ của Nội Kinh (`docs/bai/05.html`...) là trang chuyển hướng sang `noi-kinh/` |
+| `docs/` | Trang web tĩnh. `index.html` là trang chủ liệt kê các bộ; mỗi bộ một thư mục (`noi-kinh/`, `than-nong/`...); `assets/` dùng chung. Bộ đã biên soạn (Nội Kinh, Thần Nông) có Bắt đầu, Chuyên đề, Bài giảng (trang từng bài kèm video), Tra cứu (thuật ngữ và tìm kiếm có hoặc không dấu); bộ chưa biên soạn chỉ có các tập kèm video và tra cứu lời giảng. `manifest.webmanifest`, `sw.js` và `assets/icons/` để cài trang như app (xem dưới) Đường dẫn cũ của Nội Kinh (`docs/bai/05.html`...) là trang chuyển hướng sang `noi-kinh/` |
 | `TONG-HOP.md` | Toàn bộ phần chuyên đề và ý chính trong một file |
 | `transcripts/` | Bản chữ từng bài (Markdown, mỗi đoạn có liên kết tới đúng mốc video); bộ khác Nội Kinh ở thư mục con, ví dụ `transcripts/than-nong/` |
 | `data/` | `courses.json` (khai báo các bộ giảng), dữ liệu gốc (phụ đề, kết quả Whisper), danh sách video từng bộ và phần biên soạn của Nội Kinh (các mục trong bài, thiên, thuật ngữ, sửa lỗi) |
@@ -32,6 +32,14 @@ python3 -m http.server 8000 -d docs
 ```
 
 rồi vào <http://localhost:8000>.
+
+## Cài như app
+
+Trang là PWA: Chrome, Edge (máy tính, Android) hiện nút cài ở thanh địa chỉ, hoặc nút "Cài về máy" ở chân trang. Safari trên iPhone, iPad: Chia sẻ, rồi "Thêm vào Màn hình chính". Sau khi cài, trang mở trong cửa sổ riêng.
+
+- Trang nào đã mở một lần thì đọc lại được khi mất mạng. Trang chưa mở sẽ báo "Chưa có mạng". Video và phông chữ Google vẫn cần mạng.
+- `docs/sw.js` ưu tiên mạng nên nội dung mới hiện ngay; chỉ khi mạng hỏng hoặc chậm quá 4 giây mới dùng bản đã lưu. Đổi cách lưu thì đổi số ở `CACHE` trong `sw.js`.
+- `docs/manifest.webmanifest` do `scripts/home.py` dựng lại mỗi lần chạy `build.py`. Biểu tượng vẽ bằng `scripts/make_icons.py` (cần Pillow, chỉ chạy khi đổi hình).
 
 ## Nguồn chữ
 
@@ -50,7 +58,8 @@ chưa được người có chuyên môn rà soát.
 
 ## Chuyên đề
 
-[Đọc trên web](https://tuanbt.github.io/bai-giang-dong-y/noi-kinh/chuyen-de.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
+Nội Kinh: [đọc trên web](https://tuanbt.github.io/bai-giang-dong-y/noi-kinh/chuyen-de.html) hoặc trong [TONG-HOP.md](TONG-HOP.md).
+Thần Nông: [đọc trên web](https://tuanbt.github.io/bai-giang-dong-y/than-nong/chuyen-de.html) hoặc trong [TONG-HOP-THAN-NONG.md](TONG-HOP-THAN-NONG.md); dữ liệu ở `data/than-nong/tonghop/`, cùng cấu trúc như bảng dưới.
 
 | File trong `data/tonghop/` | Nội dung |
 | --- | --- |
